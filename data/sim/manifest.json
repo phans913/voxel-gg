@@ -1,0 +1,153 @@
+{
+  "schemaVersion": "voxelsim-next.v3",
+  "edition": "OBT 1.11.1 r101",
+  "releaseSha256": "401cc1cceea6c31402c55e1eec635257ba7d6b19f2053a620797727624c51e2a",
+  "seed": 11010000,
+  "boundarySeed": 11010001,
+  "scenario": "B-high-density",
+  "policy": {
+    "supportMin": 1,
+    "totalUniqueFormations": 27405,
+    "eligibleSupportGe1": 18550,
+    "baseBuildsPerFormation": 16,
+    "expandedTopPct": 10,
+    "expandedBuildsPerFormation": 32,
+    "topCutRatio": 0.25,
+    "minValidBuilds": 4,
+    "topPoolSize": 100,
+    "worldBossWindowSec": 180,
+    "worldBossId": "wb_vargon",
+    "worldBossStep": 7,
+    "worldBossInvincible": true,
+    "worldBossSupportScoring": "total-contrib-amp-plus-self-dps",
+    "riftInvincible": false,
+    "entrySymmetry": {
+      "enabled": true,
+      "physical": {
+        "count": 18,
+        "heroes": [
+          "estea",
+          "chloe",
+          "narang",
+          "moyongseol",
+          "yuri",
+          "seodohee",
+          "baekriyeon",
+          "citrina",
+          "cecilia",
+          "noah",
+          "eliarnes",
+          "yuhaneul",
+          "batty",
+          "edes",
+          "ami",
+          "goeunha",
+          "jupiter",
+          "hayeon"
+        ],
+        "physicalAttack": 22303,
+        "magicAttack": 2659,
+        "physicalArea": 51,
+        "magicArea": 32
+      },
+      "magic": {
+        "count": 12,
+        "heroes": [
+          "ruri",
+          "rozelin",
+          "historie",
+          "dangnarin",
+          "ophelia",
+          "elise",
+          "suu",
+          "lulu",
+          "pina",
+          "luna",
+          "sia",
+          "alice"
+        ],
+        "magicAttack": 22303,
+        "physicalAttack": 2659,
+        "magicArea": 51,
+        "physicalArea": 32
+      },
+      "aliceSpecial": {
+        "heroId": "alice",
+        "rule": "cdr_to_mag (stat_block::recalc): 75% CDR -> 0% CDR, magicAttack = 22303 * 1.75",
+        "magicAttack": 39030.25,
+        "physicalAttack": 2659,
+        "cooldownReductionPct": 0,
+        "minCdRatio": 0.25
+      }
+    },
+    "exhaustiveLegalSkillCombos": 1190
+  },
+  "counts": {
+    "screenedIndividualBuilds": 614154240,
+    "rift4Runs": 326480,
+    "rift3ControlRuns": 80794,
+    "worldSoloRuns": 904,
+    "worldDuoRuns": 3864,
+    "skillComboRuns": 4130,
+    "boundaryRuns": 72,
+    "totalSimRuns": 416244,
+    "haltedRuns": 0,
+    "goldenGodotRuns": 48
+  },
+  "throughput": {
+    "workers": 24,
+    "wallSeconds": 1199.41,
+    "aggregationSeconds": 3.3,
+    "runsPerSecond": 347,
+    "passSeconds": {
+      "worldBoss": 12.28,
+      "rift4Base": 953.16,
+      "rift4Expand": 136.58,
+      "rift3Controls": 85.7,
+      "skillCombos": 7.82,
+      "boundary": 1.51
+    }
+  },
+  "goldenSummary": {
+    "totalPairs": 12,
+    "totalCases": 48,
+    "medianDpsErrPct": 19.15,
+    "medianWorldDpsErrPct": 18.47,
+    "medianRiftDpsErrPct": 24.13,
+    "medianSustainErrPp": 1.44,
+    "outcomeMatchRatePct": 89.58,
+    "legacyS1S4": {
+      "totalCases": 36,
+      "worldCases": 27,
+      "riftCases": 9,
+      "outcomeMatches": 31,
+      "outcomeMatchRatePct": 86.11,
+      "medianDpsErrPct": 25.55,
+      "medianWorldDpsErrPct": 25.63,
+      "medianRiftDpsErrPct": 24.13,
+      "medianRiftTimeErrPct": 20.9,
+      "medianSustainErrPp": 2.97
+    },
+    "s5S8Ab": {
+      "totalCases": 12,
+      "worldCases": 12,
+      "riftCases": 0,
+      "outcomeMatches": 12,
+      "outcomeMatchRatePct": 100,
+      "medianDpsErrPct": 7.6,
+      "medianWorldDpsErrPct": 7.6,
+      "medianRiftDpsErrPct": null,
+      "medianRiftTimeErrPct": null,
+      "medianSustainErrPp": 0
+    }
+  },
+  "fileHashes": {
+    "heroes-summary.json": "fe8974b0b7b329fa4c51b0bc29c93da4c9898c526425f7769fef3cb2da9b33a5",
+    "parties-s1plus-index.json": "c0287bf08eda2d798e4a4ee219dda8d7ee66c4030671a25a771b19341a5e866f",
+    "parties-top500-detail.json": "4d4eb1fbaf651c40d9bd38980243d8187e10a5d851df33cd2afe4abe55d63a3d",
+    "boss-rankings.json": "3b49e9ac0a97c8b638987b4afbfbb8891dab0777fa909555ed52d8d9eec6a5c3",
+    "golden-calibration.json": "93923212b944d855ca9a5692d621f07cbb8ffa755a776bd2052e8bf92a79d3d2",
+    "evidence-ledger/summary.json": "193bcfbd0b7eb496ab01e5e0f8c98d85727bc20f624e744482e0f8a8363345d0"
+  },
+  "generatedAt": "2026-12-06T07:16:00.464Z"
+}

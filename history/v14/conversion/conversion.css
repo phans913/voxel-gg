@@ -1,0 +1,44 @@
+.conversion-masthead { display: flex; align-items: center; justify-content: space-between; min-height: 3.7rem; }
+.conversion-masthead > a:last-child { font-size: .9rem; color: var(--sub); }
+.conversion { max-width: 54rem; margin-block: clamp(1.3rem, 4vw, 2.6rem) 4rem; }
+.conversion h1 { margin: 0 0 1rem; font-size: clamp(1.7rem, 4vw, 2.4rem); }
+.conversion h2, .conversion legend { font-weight: 750; }
+.conversion h2 { margin: 0 0 .9rem; font-size: 1.25rem; }
+.conversion [hidden] { display: none; }
+.conversion-tabs { display: flex; margin-bottom: 1rem; border-bottom: 1px solid var(--line); }
+.conversion-tabs a { padding: .65rem clamp(.35rem, 2vw, 1rem); color: var(--sub); text-align: center; font-weight: 650; }
+.conversion-tabs a[aria-current] { color: var(--blue); box-shadow: inset 0 -3px var(--blue); }
+.conversion-card { margin-block: .8rem; padding: clamp(.9rem, 3vw, 1.5rem); background: var(--paper); border: 1px solid var(--line); border-radius: .4rem; }
+.conversion-fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); gap: .65rem 1rem; }
+.conversion label { display: flex; flex-direction: column; align-items: stretch; gap: .25rem; font-size: .9rem; }
+.conversion select, .conversion input, .conversion button { min-height: 2.65rem; max-width: 100%; min-width: 0; padding: .4rem .55rem; font: inherit; border: 1px solid var(--line); border-radius: .25rem; background: var(--paper); color: var(--ink); }
+.conversion fieldset { margin: 1.1rem 0; padding: .6rem 0 0; border: 0; border-top: 1px solid var(--line); }
+.conversion legend { padding-inline-end: .65rem; }
+.conversion-actions { display: flex; align-items: end; gap: .75rem; flex-wrap: wrap; }
+.conversion-actions label { flex: 1 1 13rem; }
+.conversion button { padding-inline: 1rem; background: var(--blue); color: white; font-weight: 700; cursor: pointer; }
+.conversion button:disabled { background: var(--line); color: var(--ink); cursor: default; }
+.conversion .secondary { background: var(--paper); color: var(--blue); border-color: var(--line); }
+.conversion .option-line { margin: 0 0 .75rem; padding-bottom: .65rem; border-bottom: 1px solid var(--line); }
+.conversion .option-line button { justify-self: start; align-self: end; }
+.conversion .gear-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; }
+.conversion .gear-pair fieldset { min-width: 0; }
+.conversion .gear-pair .option-line { grid-template-columns: minmax(0, 1fr); }
+.conversion .gear-pair .option-line button { min-height: 2rem; }
+.conversion #maximum > label { max-width: 15rem; }
+.conversion table { width: 100%; border-collapse: collapse; margin-block: .7rem; font-variant-numeric: tabular-nums; }
+.conversion th, .conversion td { text-align: start; padding: .45rem; border-bottom: 1px solid var(--line); overflow-wrap: anywhere; }
+.conversion .cut-output { margin: .8rem 0; }
+.conversion .dps-scroll { overflow-x: auto; }
+.conversion .dps-scroll table { min-width: 28rem; font-variant-numeric: tabular-nums; }
+.conversion .dps-scroll td { white-space: nowrap; }
+.conversion .dps-scroll .candidate { border-top: 2px solid var(--line); }
+.conversion .dps-scroll small { display: block; color: var(--sub); }
+.conversion summary { cursor: pointer; font-weight: 650; }
+.conversion details { margin-top: .85rem; border-top: 1px solid var(--line); padding-top: .7rem; }
+.conversion dl { display: grid; grid-template-columns: minmax(5rem, auto) 1fr; gap: .4rem .9rem; }
+.conversion dd { margin: 0; overflow-wrap: anywhere; }
+@media (max-width: 31rem) {
+  .conversion-tabs a { flex: 1; }
+  .conversion-actions button { width: 100%; }
+}

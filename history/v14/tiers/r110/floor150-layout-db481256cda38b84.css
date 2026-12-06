@@ -1,0 +1,31 @@
+
+.floor150-panel{min-width:0;max-width:100%;overflow-wrap:anywhere}
+.floor150-panel .entry-section{min-width:0}
+.floor150-panel .comparison-scroll{overflow-x:auto;max-width:100%;margin:.75rem 0}
+.floor150-panel .comparison{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.floor150-panel .comparison th,.floor150-panel .comparison td{padding:.48rem .6rem;border-bottom:1px solid var(--line,#dbe2ea);text-align:right}
+.floor150-panel .comparison th:first-child,.floor150-panel .comparison td:first-child{text-align:left}
+.floor150-panel .comparison th{white-space:nowrap}
+.floor150-panel .comparison td{overflow-wrap:normal}
+.floor150-panel .measurement-conditions{margin:.7rem 0}
+.floor150-panel .investment-loadout{margin:.65rem 0}
+.floor150-panel .ranked-select,.floor150-panel select{max-width:100%}
+.floor150-panel .floor-id{font-family:monospace}
+@media(max-width:600px){
+  .floor150-panel .comparison th,.floor150-panel .comparison td{padding:.44rem .32rem}
+  .floor-metrics .comparison{min-width:0;display:block}
+  .floor-metrics thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+  .floor-metrics tbody{display:block}
+  .floor-metrics tbody tr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+  .floor150-panel .floor-metrics td{display:block;text-align:left;background:#f3f6fa;padding:.4rem .6rem;font-size:1rem;font-weight:700}
+  .floor-metrics td::before{display:block;content:attr(data-label);font-size:.75rem;font-weight:500;color:#435772}
+  .floor150-panel .ranked-select{width:100%;display:grid;grid-template-columns:minmax(0,1fr);height:auto}
+  .floor150-panel .ranked-select select{width:100%}
+  .floor-effect-table .comparison{display:block;min-width:0}
+  .floor-effect-table thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+  .floor-effect-table tbody{display:grid;gap:.5rem}
+  .floor-effect-table tbody tr{display:block;border:1px solid var(--line,#dbe2ea)}
+  .floor150-panel .floor-effect-table td{display:flex;justify-content:space-between;gap:.4rem;align-items:baseline;white-space:normal;padding:.32rem .45rem}
+  .floor-effect-table td:not(:first-child)::before{content:attr(data-label);color:#435772;text-align:left;flex:none}
+  .floor150-panel .floor-effect-table td:first-child{font-weight:700;background:#f3f6fa}
+}

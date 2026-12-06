@@ -1,0 +1,154 @@
+{
+  "schemaVersion": "allout-spec.v1",
+  "release": {
+    "dir": "Voxelpia_OBT_v1.11.1_r101/client/releases/102-340ecf2453934a2e935a659bf932fe68",
+    "gameVersion": "1.11.2",
+    "packOrder": [
+      "Voxelpia.pck",
+      "patches/P101.pck",
+      "patches/P102.pck"
+    ],
+    "combatBalanceDiffFromR101": "없음 (P102.pck는 출격 직후 이탈 크래시 수정 및 크레딧 문구만 변경)"
+  },
+  "sources": {
+    "alloutDef": "scripts/run/allout_def.gdc",
+    "alloutManager": "scripts/run/allout_manager.gdc",
+    "alloutStore": "scripts/core/allout_store.gdc",
+    "aspect": "scripts/combat/aspect.gdc",
+    "damageCalc": "scripts/combat/damage_calc.gdc",
+    "combatant": "scripts/combat/combatant.gdc",
+    "enemy": "scripts/enemy/enemy.gdc",
+    "riftManager": "scripts/run/rift_manager.gdc",
+    "riftGen": "scripts/run/rift_gen.gdc",
+    "wbConst": "scripts/raid/wb_const.gdc",
+    "battle": "scripts/stage/battle.gdc"
+  },
+  "unlockAndEntry": {
+    "unlockCondition": "Meta.rift_unlocked() (악몽 50스테이지 클리어) AND GameState.owned.size() >= 8",
+    "dailyClearRewardLimit": 3,
+    "defeatConsumesDailyLimit": false,
+    "partyCount": 2,
+    "partySizeMin": 1,
+    "partySizeMax": 4,
+    "disjointPartiesRequired": true,
+    "disjointRuleMessage": "같은 동료를 두 번 편성할 수 없습니다 (allout_store.gdc:L63-74)",
+    "weekdaySchedule": {
+      "mon": ["a"],
+      "tue": ["b"],
+      "wed": ["c"],
+      "thu": ["d"],
+      "fri": ["e"],
+      "sat": ["a", "b", "c", "d", "e"],
+      "sun": ["a", "b", "c", "d", "e"]
+    }
+  },
+  "aspectRules": {
+    "strongMult": 0.5,
+    "weakMult": 1.5,
+    "neutralMult": 1.0,
+    "normalModeStrongMult": 0.7,
+    "normalModeWeakMult": 1.3,
+    "enemyOverride": "해당 라운드의 모든 적(일반/엘리트/보스)에 Aspect.apply_pair(stats, current_pair()) 일괄 적용 (enemy.gdc:L323-324)",
+    "enemyAttackAspect": "pair[0] (강점 특성으로 아군을 공격; 아군의 asp_res_<aspect> 및 asp_res_all 적용, aspect.gdc:L86-91,L170)",
+    "aspectEliteDisabled": true,
+    "aspectEliteRule": "enemy.gdc:L251-254 — allout 모드에서 elite_kind == 'aspect' 추첨 시 제외 후 타 엘리트 종류 재추첨",
+    "aspectVulnRule": "combatant.gdc:L475-476,L759-765,L1798-1856 — hit.vulnerable_aspect는 적의 asp_res_<aspect>를 음수로 적용(Aspect.mult_info에서 1.0 - res로 증폭), hit.aspect_vuln은 해당 특성 공격자 피해 증폭(max)"
+  },
+  "stages": [
+    {
+      "id": "a",
+      "name": "피의 사냥터",
+      "weekday": "월",
+      "rounds": [
+        { "round": 1, "slotKey": "a_r1", "strong": "strife", "weak": "psionic", "strongName": "투쟁", "weakName": "이능" },
+        { "round": 2, "slotKey": "a_r2", "strong": "nature", "weak": "holy", "strongName": "자연", "weakName": "신성" }
+      ]
+    },
+    {
+      "id": "b",
+      "name": "불타는 성소",
+      "weekday": "화",
+      "rounds": [
+        { "round": 1, "slotKey": "b_r1", "strong": "element", "weak": "strife", "strongName": "원소", "weakName": "투쟁" },
+        { "round": 2, "slotKey": "b_r2", "strong": "holy", "weak": "psionic", "strongName": "신성", "weakName": "이능" }
+      ]
+    },
+    {
+      "id": "c",
+      "name": "속삭이는 숲",
+      "weekday": "수",
+      "rounds": [
+        { "round": 1, "slotKey": "c_r1", "strong": "nature", "weak": "element", "strongName": "자연", "weakName": "원소" },
+        { "round": 2, "slotKey": "c_r2", "strong": "psionic", "weak": "strife", "strongName": "이능", "weakName": "투쟁" }
+      ]
+    },
+    {
+      "id": "d",
+      "name": "무너진 대성당",
+      "weekday": "목",
+      "rounds": [
+        { "round": 1, "slotKey": "d_r1", "strong": "holy", "weak": "nature", "strongName": "신성", "weakName": "자연" },
+        { "round": 2, "slotKey": "d_r2", "strong": "strife", "weak": "element", "strongName": "투쟁", "weakName": "원소" }
+      ]
+    },
+    {
+      "id": "e",
+      "name": "별이 지는 바다",
+      "weekday": "금",
+      "rounds": [
+        { "round": 1, "slotKey": "e_r1", "strong": "psionic", "weak": "holy", "strongName": "이능", "weakName": "신성" },
+        { "round": 2, "slotKey": "e_r2", "strong": "element", "weak": "nature", "strongName": "원소", "weakName": "자연" }
+      ]
+    }
+  ],
+  "steps": [
+    { "step": 0, "tier": "평온", "name": "일반", "label": "평온 / 일반", "riftStage": 1, "enemyLevel": 70, "hpMult": 1.0, "atkMult": 1.0, "coins": 10, "firstClearCoins": 60 },
+    { "step": 1, "tier": "평온", "name": "어려움", "label": "평온 / 어려움", "riftStage": 6, "enemyLevel": 80, "hpMult": 1.0, "atkMult": 1.0, "coins": 15, "firstClearCoins": 90 },
+    { "step": 2, "tier": "평온", "name": "악몽", "label": "평온 / 악몽", "riftStage": 11, "enemyLevel": 90, "hpMult": 1.0, "atkMult": 1.0, "coins": 20, "firstClearCoins": 120 },
+    { "step": 3, "tier": "왜곡", "name": "일반", "label": "왜곡 / 일반", "riftStage": 16, "enemyLevel": 99, "hpMult": 1.0, "atkMult": 1.0, "coins": 30, "firstClearCoins": 180 },
+    { "step": 4, "tier": "왜곡", "name": "어려움", "label": "왜곡 / 어려움", "riftStage": 40, "enemyLevel": 99, "hpMult": 5.07236695, "atkMult": 2.28332849, "coins": 40, "firstClearCoins": 240 },
+    { "step": 5, "tier": "왜곡", "name": "악몽", "label": "왜곡 / 악몽", "riftStage": 70, "enemyLevel": 99, "hpMult": 38.61215499, "atkMult": 6.40971783, "coins": 50, "firstClearCoins": 300 },
+    { "step": 6, "tier": "왜곡", "name": "지옥", "label": "왜곡 / 지옥", "riftStage": 90, "enemyLevel": 99, "hpMult": 149.41736646, "atkMult": 12.75447110, "coins": 65, "firstClearCoins": 390 },
+    { "step": 7, "tier": "왜곡", "name": "불가능", "label": "왜곡 / 불가능", "riftStage": 100, "enemyLevel": 99, "hpMult": 293.92550131, "atkMult": 17.99147349, "coins": 80, "firstClearCoins": 480 }
+  ],
+  "combatRulesStep7": {
+    "baseClass": "AlloutManager extends RiftManager",
+    "evaluationStep": 7,
+    "evaluationStepLabel": "왜곡 / 불가능 (적 세기 = 대균열 100단계)",
+    "enemyLevel": 99,
+    "roundTimeLimitSec": 300.0,
+    "bossSpawnClockSec": 180.0,
+    "packIntervalSec": 6.0,
+    "totalPacks": 30,
+    "packBase": 12,
+    "partyMult4Players": 2.0,
+    "packSize4Players": 24,
+    "waveCap": 40,
+    "refillRatio": 0.25,
+    "refillThreshold4Players": 6,
+    "revivePenaltySec": 10.0,
+    "eliteRateStep7": 0.4,
+    "bossPoolCount": 12,
+    "bossNoRepeatBetweenRounds": true,
+    "layoutNoRepeatBetweenRounds": true,
+    "roundBossBenchmark": {
+      "id": "rift_boots",
+      "name": "발자국 도둑 한켤레",
+      "baseHp": 22500.0,
+      "step7MaxHp": 2974893842.4682617,
+      "step7PhysAtk": 26982.404708862305,
+      "step7MagAtk": 26982.404708862305,
+      "step7Defense": 1440.0,
+      "step7Mres": 1080.0
+    },
+    "clearCondition": "보스 처치 및 잔여 적 0명 (각 라운드 독립 300초 이내 클리어 필요, 1라운드 → 2라운드 연속 성공 시 최종 클리어)",
+    "defeatCondition": "제한시간 초과(elapsed + revives * 10 > 300) 또는 파티 전원 사망"
+  },
+  "heroesByAspect": {
+    "strife": ["estea", "yuri", "noah", "eliarnes", "edes", "goeunha"],
+    "element": ["moyongseol", "seodohee", "citrina", "suu", "yuhaneul", "alice"],
+    "nature": ["chloe", "narang", "dangnarin", "baekriyeon", "pina"],
+    "holy": ["rozelin", "ophelia", "cecilia", "luna", "jupiter", "hayeon"],
+    "psionic": ["ruri", "historie", "elise", "lulu", "batty", "ami", "sia"]
+  }
+}

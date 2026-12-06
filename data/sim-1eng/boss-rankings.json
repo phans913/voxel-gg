@@ -1,0 +1,5546 @@
+{
+  "boss": {
+    "id": "wb_vargon",
+    "name": "이능의 초월자 바르곤",
+    "step": 7,
+    "difficultyName": "왜곡 / 불가능",
+    "level": 99,
+    "maxHp": 55000000000,
+    "defense": 256,
+    "mres": 50,
+    "windowSec": 180,
+    "neutralAspect": true
+  },
+  "dealers": [
+    {
+      "id": "sia",
+      "name": "시아",
+      "role": "dps",
+      "roleText": "이능 / 원거리 / 공격 (마법)",
+      "aspectId": "psionic",
+      "aspectName": "이능",
+      "rift": {
+        "rank": 14,
+        "tier": "B",
+        "voxelScore": 41.82,
+        "top100Count": 6,
+        "top100RatePct": 6,
+        "top100Rank": 13,
+        "dps": {
+          "value": 14025941.36,
+          "rank": 5,
+          "tier": "A",
+          "validFormations": 2114,
+          "adoptedRows": 9128,
+          "triedRows": 36512
+        },
+        "sustain": {
+          "value": 70.76,
+          "rank": 16,
+          "tier": "B",
+          "validFormations": 2114,
+          "adoptedRows": 9128,
+          "triedRows": 36512
+        },
+        "amp": {
+          "value": 4.65,
+          "rank": 18,
+          "tier": "B",
+          "settingName": "마총 오베론 · 값싼 거울",
+          "memberBuildId": "92665a7facbaf8e6c590aae5",
+          "validPairs": 16904,
+          "validFormations": 2113,
+          "reason": null
+        },
+        "partyScore": {
+          "clearRatePct": 0,
+          "avgClearTimeSec": null,
+          "avgPartyDps": 26914710.59,
+          "validFormations": 2114
+        },
+        "repBuildId": "32ed73cdd78d7986c097dd09",
+        "repSkills": [
+          "sia_s1",
+          "sia_s2",
+          "sia_s3",
+          "sia_s4"
+        ],
+        "repBranches": [
+          "A",
+          "AB",
+          "B",
+          "AB"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_sniper_curse",
+            "name": "깊은 저주",
+            "grade": 8
+          }
+        ]
+      },
+      "worldBoss": {
+        "role": "dps",
+        "rank": 1,
+        "tier": "S",
+        "voxelScore": 100,
+        "metricValue": 4648135.15,
+        "metricUnit": "dps",
+        "bestSoloDps": 4648135.15,
+        "avgAmpPct": null,
+        "commonDealersCount": null,
+        "repBuildId": "9990e6ccbec5af01bcc8e434",
+        "repSkills": [
+          "sia_s2",
+          "sia_s5",
+          "sia_s6",
+          "sia_s4"
+        ],
+        "repBranches": [
+          "AB",
+          "A",
+          "B",
+          "AB"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_sniper_oberon",
+            "name": "오베론의 눈",
+            "grade": 8
+          }
+        ],
+        "bestPairId": "wb_sia_historie_895394e0",
+        "aspectRank": 1
+      }
+    },
+    {
+      "id": "alice",
+      "name": "앨리스",
+      "role": "dps",
+      "roleText": "원소 / 원거리 / 공격 (마법)",
+      "aspectId": "element",
+      "aspectName": "원소",
+      "rift": {
+        "rank": 20,
+        "tier": "C",
+        "voxelScore": 35.94,
+        "top100Count": 8,
+        "top100RatePct": 8,
+        "top100Rank": 10,
+        "dps": {
+          "value": 9237087.7,
+          "rank": 18,
+          "tier": "B",
+          "validFormations": 2114,
+          "adoptedRows": 9512,
+          "triedRows": 38048
+        },
+        "sustain": {
+          "value": 70.68,
+          "rank": 17,
+          "tier": "B",
+          "validFormations": 2114,
+          "adoptedRows": 9512,
+          "triedRows": 38048
+        },
+        "amp": {
+          "value": 4.67,
+          "rank": 17,
+          "tier": "B",
+          "settingName": "앨리스의 이름으로 명한다 · 월식 굴절",
+          "memberBuildId": "fb5fc32aeb49d7b96f6c5fdd",
+          "validPairs": 16912,
+          "validFormations": 2114,
+          "reason": null
+        },
+        "partyScore": {
+          "clearRatePct": 0,
+          "avgClearTimeSec": null,
+          "avgPartyDps": 25234813.92,
+          "validFormations": 2114
+        },
+        "repBuildId": "4fed6380dc589b8d2948b456",
+        "repSkills": [
+          "alice_s1",
+          "alice_s2",
+          "alice_s3",
+          "alice_s4"
+        ],
+        "repBranches": [
+          "0",
+          "A",
+          "0",
+          "0"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_moonstaff_decree",
+            "name": "회피 조항",
+            "grade": 8
+          }
+        ]
+      },
+      "worldBoss": {
+        "role": "dps",
+        "rank": 2,
+        "tier": "S",
+        "voxelScore": 95.53,
+        "metricValue": 4440366.74,
+        "metricUnit": "dps",
+        "bestSoloDps": 4440366.74,
+        "avgAmpPct": null,
+        "commonDealersCount": null,
+        "repBuildId": "3a5a3415324929880a94a0d1",
+        "repSkills": [
+          "alice_s1",
+          "alice_s2",
+          "alice_s7",
+          "alice_s8"
+        ],
+        "repBranches": [
+          "0",
+          "A",
+          "0",
+          "0"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_moonstaff_escape",
+            "name": "궤도 이탈 사격",
+            "grade": 8
+          }
+        ],
+        "bestPairId": "wb_alice_batty_b782a71b",
+        "aspectRank": 1
+      }
+    },
+    {
+      "id": "hayeon",
+      "name": "하연",
+      "role": "dps",
+      "roleText": "신성 / 근거리 / 공격 (물리)",
+      "aspectId": "holy",
+      "aspectName": "신성",
+      "rift": {
+        "rank": 4,
+        "tier": "S",
+        "voxelScore": 68.91,
+        "top100Count": 49,
+        "top100RatePct": 49,
+        "top100Rank": 3,
+        "dps": {
+          "value": 10716710.29,
+          "rank": 12,
+          "tier": "B",
+          "validFormations": 2114,
+          "adoptedRows": 10967,
+          "triedRows": 43856
+        },
+        "sustain": {
+          "value": 69.13,
+          "rank": 21,
+          "tier": "C",
+          "validFormations": 2114,
+          "adoptedRows": 10964,
+          "triedRows": 43856
+        },
+        "amp": {
+          "value": 13.62,
+          "rank": 9,
+          "tier": "A",
+          "settingName": "각성 · 군주의 연회",
+          "memberBuildId": "6395b359defa725c6a4cce6e",
+          "validPairs": 16912,
+          "validFormations": 2114,
+          "reason": null
+        },
+        "partyScore": {
+          "clearRatePct": 0,
+          "avgClearTimeSec": null,
+          "avgPartyDps": 26334412.34,
+          "validFormations": 2114
+        },
+        "repBuildId": "638bc0a415c2820807203809",
+        "repSkills": [
+          "hayeon_s1",
+          "hayeon_s5",
+          "hayeon_s6",
+          "hayeon_s8"
+        ],
+        "repBranches": [
+          "A",
+          "0",
+          "B",
+          "0"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_demonblade_ruin",
+            "name": "파멸의 부름",
+            "grade": 8
+          }
+        ]
+      },
+      "worldBoss": {
+        "role": "dps",
+        "rank": 3,
+        "tier": "S",
+        "voxelScore": 94.63,
+        "metricValue": 4398745.35,
+        "metricUnit": "dps",
+        "bestSoloDps": 4398745.35,
+        "avgAmpPct": null,
+        "commonDealersCount": null,
+        "repBuildId": "3c82a2b7620e377c1f1f154f",
+        "repSkills": [
+          "hayeon_s1",
+          "hayeon_s2",
+          "hayeon_s3",
+          "hayeon_s8"
+        ],
+        "repBranches": [
+          "A",
+          "0",
+          "0",
+          "0"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_demonblade_ruin",
+            "name": "파멸의 부름",
+            "grade": 8
+          }
+        ],
+        "bestPairId": "wb_hayeon_batty_b782a71b",
+        "aspectRank": 1
+      }
+    },
+    {
+      "id": "eliarnes",
+      "name": "엘리아르네스",
+      "role": "dps",
+      "roleText": "근거리 / 연격 딜러 (물리)",
+      "aspectId": "strife",
+      "aspectName": "투쟁",
+      "rift": {
+        "rank": 17,
+        "tier": "B",
+        "voxelScore": 37.44,
+        "top100Count": 8,
+        "top100RatePct": 8,
+        "top100Rank": 10,
+        "dps": {
+          "value": 10516111.25,
+          "rank": 14,
+          "tier": "B",
+          "validFormations": 2114,
+          "adoptedRows": 9236,
+          "triedRows": 36944
+        },
+        "sustain": {
+          "value": 67.37,
+          "rank": 24,
+          "tier": "C",
+          "validFormations": 2114,
+          "adoptedRows": 9236,
+          "triedRows": 36944
+        },
+        "amp": {
+          "value": 5.23,
+          "rank": 15,
+          "tier": "B",
+          "settingName": "천변만화 · 금 간 자리",
+          "memberBuildId": "0b2ce29d90ee4b7df56203ad",
+          "validPairs": 15600,
+          "validFormations": 1950,
+          "reason": null
+        },
+        "partyScore": {
+          "clearRatePct": 0,
+          "avgClearTimeSec": null,
+          "avgPartyDps": 25415033.23,
+          "validFormations": 2114
+        },
+        "repBuildId": "2653adc6ad577e4e58e3b3a4",
+        "repSkills": [
+          "eliarnes_s1",
+          "eliarnes_s5",
+          "eliarnes_s6",
+          "eliarnes_s4"
+        ],
+        "repBranches": [
+          "AB",
+          "AB",
+          "AB",
+          "A"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_havar_maw",
+            "name": "호랑이 아가리",
+            "grade": 8
+          }
+        ]
+      },
+      "worldBoss": {
+        "role": "dps",
+        "rank": 4,
+        "tier": "A",
+        "voxelScore": 94.52,
+        "metricValue": 4393476.74,
+        "metricUnit": "dps",
+        "bestSoloDps": 4393476.74,
+        "avgAmpPct": null,
+        "commonDealersCount": null,
+        "repBuildId": "3bde27abc6c402d90fa329a9",
+        "repSkills": [
+          "eliarnes_s1",
+          "eliarnes_s5",
+          "eliarnes_s6",
+          "eliarnes_s8"
+        ],
+        "repBranches": [
+          "AB",
+          "AB",
+          "AB",
+          "AB"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_havar_crack",
+            "name": "금 간 자리",
+            "grade": 8
+          }
+        ],
+        "bestPairId": "wb_eliarnes_batty_b782a71b",
+        "aspectRank": 1
+      }
+    },
+    {
+      "id": "ami",
+      "name": "아미",
+      "role": "dps",
+      "roleText": "이능 / 근거리 / 공격 (물리)",
+      "aspectId": "psionic",
+      "aspectName": "이능",
+      "rift": {
+        "rank": 15,
+        "tier": "B",
+        "voxelScore": 38.3,
+        "top100Count": 2,
+        "top100RatePct": 2,
+        "top100Rank": 22,
+        "dps": {
+          "value": 13439668.54,
+          "rank": 7,
+          "tier": "A",
+          "validFormations": 2114,
+          "adoptedRows": 9025,
+          "triedRows": 36096
+        },
+        "sustain": {
+          "value": 74.25,
+          "rank": 11,
+          "tier": "A",
+          "validFormations": 2114,
+          "adoptedRows": 9024,
+          "triedRows": 36096
+        },
+        "amp": {
+          "value": 3.08,
+          "rank": 22,
+          "tier": "C",
+          "settingName": "광룡화 · 굵은 꼬리",
+          "memberBuildId": "08b1206c5598a1f565748e8a",
+          "validPairs": 16864,
+          "validFormations": 2108,
+          "reason": null
+        },
+        "partyScore": {
+          "clearRatePct": 0,
+          "avgClearTimeSec": null,
+          "avgPartyDps": 25340896.85,
+          "validFormations": 2114
+        },
+        "repBuildId": "0c33b679435592270969cb3f",
+        "repSkills": [
+          "ami_s1",
+          "ami_s2",
+          "ami_s6",
+          "ami_s4"
+        ],
+        "repBranches": [
+          "A",
+          "A",
+          "0",
+          "A"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_knuckle_jab",
+            "name": "한 박자 더",
+            "grade": 8
+          }
+        ]
+      },
+      "worldBoss": {
+        "role": "dps",
+        "rank": 5,
+        "tier": "A",
+        "voxelScore": 87.35,
+        "metricValue": 4059958.74,
+        "metricUnit": "dps",
+        "bestSoloDps": 4059958.74,
+        "avgAmpPct": null,
+        "commonDealersCount": null,
+        "repBuildId": "aa7f20a6410a9af324fa4c4a",
+        "repSkills": [
+          "ami_s2",
+          "ami_s5",
+          "ami_s7",
+          "ami_s4"
+        ],
+        "repBranches": [
+          "A",
+          "0",
+          "0",
+          "A"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_knuckle_jab",
+            "name": "한 박자 더",
+            "grade": 8
+          }
+        ],
+        "bestPairId": "wb_ami_batty_b782a71b",
+        "aspectRank": 2
+      }
+    },
+    {
+      "id": "seodohee",
+      "name": "서도희",
+      "role": "dps",
+      "roleText": "근거리 / 공격 (물리)",
+      "aspectId": "element",
+      "aspectName": "원소",
+      "rift": {
+        "rank": 12,
+        "tier": "B",
+        "voxelScore": 43.19,
+        "top100Count": 8,
+        "top100RatePct": 8,
+        "top100Rank": 10,
+        "dps": {
+          "value": 13685823.67,
+          "rank": 6,
+          "tier": "A",
+          "validFormations": 2114,
+          "adoptedRows": 9421,
+          "triedRows": 37680
+        },
+        "sustain": {
+          "value": 79.43,
+          "rank": 7,
+          "tier": "A",
+          "validFormations": 2114,
+          "adoptedRows": 9420,
+          "triedRows": 37680
+        },
+        "amp": {
+          "value": 2.11,
+          "rank": 26,
+          "tier": "D",
+          "settingName": "거산 · 함께 두른 갑옷",
+          "memberBuildId": "fd8092487c5bb780b1e9c63c",
+          "validPairs": 10752,
+          "validFormations": 1344,
+          "reason": null
+        },
+        "partyScore": {
+          "clearRatePct": 0,
+          "avgClearTimeSec": null,
+          "avgPartyDps": 24595959.14,
+          "validFormations": 2114
+        },
+        "repBuildId": "dbfccf94a6d86f08ed306bf0",
+        "repSkills": [
+          "seodohee_s1",
+          "seodohee_s5",
+          "seodohee_s7",
+          "seodohee_s8"
+        ],
+        "repBranches": [
+          "AB",
+          "B",
+          "B",
+          "0"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_axe_vein",
+            "name": "대지의 맥",
+            "grade": 8
+          }
+        ]
+      },
+      "worldBoss": {
+        "role": "dps",
+        "rank": 6,
+        "tier": "A",
+        "voxelScore": 82.62,
+        "metricValue": 3840289.13,
+        "metricUnit": "dps",
+        "bestSoloDps": 3840289.13,
+        "avgAmpPct": null,
+        "commonDealersCount": null,
+        "repBuildId": "dbfccf94a6d86f08ed306bf0",
+        "repSkills": [
+          "seodohee_s1",
+          "seodohee_s5",
+          "seodohee_s7",
+          "seodohee_s8"
+        ],
+        "repBranches": [
+          "AB",
+          "B",
+          "B",
+          "0"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_axe_vein",
+            "name": "대지의 맥",
+            "grade": 8
+          }
+        ],
+        "bestPairId": "wb_seodohee_batty_b782a71b",
+        "aspectRank": 2
+      }
+    },
+    {
+      "id": "baekriyeon",
+      "name": "백리연",
+      "role": "dps",
+      "roleText": "근거리 / 광역 딜러 (물리)",
+      "aspectId": "nature",
+      "aspectName": "자연",
+      "rift": {
+        "rank": 26,
+        "tier": "D",
+        "voxelScore": 29.38,
+        "top100Count": 3,
+        "top100RatePct": 3,
+        "top100Rank": 19,
+        "dps": {
+          "value": 7945324.14,
+          "rank": 23,
+          "tier": "C",
+          "validFormations": 2114,
+          "adoptedRows": 8871,
+          "triedRows": 35472
+        },
+        "sustain": {
+          "value": 65.96,
+          "rank": 28,
+          "tier": "D",
+          "validFormations": 2114,
+          "adoptedRows": 8868,
+          "triedRows": 35472
+        },
+        "amp": {
+          "value": 3.89,
+          "rank": 20,
+          "tier": "C",
+          "settingName": "만화방창 · 여향",
+          "memberBuildId": "a25e0db821f4e71626634512",
+          "validPairs": 12072,
+          "validFormations": 1509,
+          "reason": null
+        },
+        "partyScore": {
+          "clearRatePct": 0,
+          "avgClearTimeSec": null,
+          "avgPartyDps": 24505952.77,
+          "validFormations": 2114
+        },
+        "repBuildId": "a09687648d8c125d38ed6133",
+        "repSkills": [
+          "baekriyeon_s3",
+          "baekriyeon_s6",
+          "baekriyeon_s7",
+          "baekriyeon_s4"
+        ],
+        "repBranches": [
+          "AB",
+          "A",
+          "B",
+          "A"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_soft_vine",
+            "name": "휘감는 가지",
+            "grade": 8
+          }
+        ]
+      },
+      "worldBoss": {
+        "role": "dps",
+        "rank": 7,
+        "tier": "A",
+        "voxelScore": 75.2,
+        "metricValue": 3495388.09,
+        "metricUnit": "dps",
+        "bestSoloDps": 3495388.09,
+        "avgAmpPct": null,
+        "commonDealersCount": null,
+        "repBuildId": "a09687648d8c125d38ed6133",
+        "repSkills": [
+          "baekriyeon_s3",
+          "baekriyeon_s6",
+          "baekriyeon_s7",
+          "baekriyeon_s4"
+        ],
+        "repBranches": [
+          "AB",
+          "A",
+          "B",
+          "A"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_soft_vine",
+            "name": "휘감는 가지",
+            "grade": 8
+          }
+        ],
+        "bestPairId": "wb_baekriyeon_historie_895394e0",
+        "aspectRank": 1
+      }
+    },
+    {
+      "id": "narang",
+      "name": "묘나랑",
+      "role": "dps",
+      "roleText": "원거리 / 소환사 (물리)",
+      "aspectId": "nature",
+      "aspectName": "자연",
+      "rift": {
+        "rank": 28,
+        "tier": "D",
+        "voxelScore": 28.24,
+        "top100Count": 1,
+        "top100RatePct": 1,
+        "top100Rank": 24,
+        "dps": {
+          "value": 5972678.12,
+          "rank": 28,
+          "tier": "D",
+          "validFormations": 2114,
+          "adoptedRows": 9040,
+          "triedRows": 36160
+        },
+        "sustain": {
+          "value": 71.2,
+          "rank": 15,
+          "tier": "B",
+          "validFormations": 2114,
+          "adoptedRows": 9040,
+          "triedRows": 36160
+        },
+        "amp": {
+          "value": 8.11,
+          "rank": 13,
+          "tier": "B",
+          "settingName": "숲의 수호신 · 곰 두 마리",
+          "memberBuildId": "d16a165ddb7f3fc7e90bc025",
+          "validPairs": 3864,
+          "validFormations": 483,
+          "reason": null
+        },
+        "partyScore": {
+          "clearRatePct": 0,
+          "avgClearTimeSec": null,
+          "avgPartyDps": 24565734.34,
+          "validFormations": 2114
+        },
+        "repBuildId": "29bb3ca84ca90be0309e875f",
+        "repSkills": [
+          "narang_s1",
+          "narang_s3",
+          "narang_s6",
+          "narang_s4"
+        ],
+        "repBranches": [
+          "AB",
+          "AB",
+          "A",
+          "AB"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_tamer_mane",
+            "name": "흰 갈기",
+            "grade": 8
+          }
+        ]
+      },
+      "worldBoss": {
+        "role": "dps",
+        "rank": 8,
+        "tier": "A",
+        "voxelScore": 69.16,
+        "metricValue": 3214670.1,
+        "metricUnit": "dps",
+        "bestSoloDps": 3214670.1,
+        "avgAmpPct": null,
+        "commonDealersCount": null,
+        "repBuildId": "0f057c260a6a19f389b221ad",
+        "repSkills": [
+          "narang_s3",
+          "narang_s6",
+          "narang_s5",
+          "narang_s4"
+        ],
+        "repBranches": [
+          "AB",
+          "A",
+          "A",
+          "AB"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_tamer_whistle",
+            "name": "몰이꾼의 휘파람",
+            "grade": 8
+          }
+        ],
+        "bestPairId": "wb_narang_batty_b782a71b",
+        "aspectRank": 2
+      }
+    },
+    {
+      "id": "noah",
+      "name": "노아",
+      "role": "dps",
+      "roleText": "근거리 / 광역 딜러 (물리)",
+      "aspectId": "strife",
+      "aspectName": "투쟁",
+      "rift": {
+        "rank": 3,
+        "tier": "S",
+        "voxelScore": 70.51,
+        "top100Count": 29,
+        "top100RatePct": 29,
+        "top100Rank": 5,
+        "dps": {
+          "value": 22726551.52,
+          "rank": 1,
+          "tier": "S",
+          "validFormations": 2114,
+          "adoptedRows": 10104,
+          "triedRows": 40416
+        },
+        "sustain": {
+          "value": 76.54,
+          "rank": 10,
+          "tier": "A",
+          "validFormations": 2114,
+          "adoptedRows": 10104,
+          "triedRows": 40416
+        },
+        "amp": {
+          "value": 3.49,
+          "rank": 21,
+          "tier": "C",
+          "settingName": "일섬 · 풀린 사슬",
+          "memberBuildId": "fabd7d40a20fe8426b593f14",
+          "validPairs": 14960,
+          "validFormations": 1870,
+          "reason": null
+        },
+        "partyScore": {
+          "clearRatePct": 0,
+          "avgClearTimeSec": null,
+          "avgPartyDps": 28625459.57,
+          "validFormations": 2114
+        },
+        "repBuildId": "e5b25c3f273f821107cb85b0",
+        "repSkills": [
+          "noah_s1",
+          "noah_s3",
+          "noah_s7",
+          "noah_s8"
+        ],
+        "repBranches": [
+          "B",
+          "0",
+          "A",
+          "B"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_gsword_unchain",
+            "name": "풀린 사슬",
+            "grade": 8
+          }
+        ]
+      },
+      "worldBoss": {
+        "role": "dps",
+        "rank": 9,
+        "tier": "B",
+        "voxelScore": 67.46,
+        "metricValue": 3135461.33,
+        "metricUnit": "dps",
+        "bestSoloDps": 3135461.33,
+        "avgAmpPct": null,
+        "commonDealersCount": null,
+        "repBuildId": "65363b49fd8d5dfc138b1bf6",
+        "repSkills": [
+          "noah_s3",
+          "noah_s5",
+          "noah_s7",
+          "noah_s8"
+        ],
+        "repBranches": [
+          "0",
+          "A",
+          "A",
+          "B"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_gsword_grave",
+            "name": "검의 무덤",
+            "grade": 8
+          }
+        ],
+        "bestPairId": "wb_noah_batty_b782a71b",
+        "aspectRank": 2
+      }
+    },
+    {
+      "id": "yuhaneul",
+      "name": "유하늘",
+      "role": "dps",
+      "roleText": "근거리 / 돌격 딜러 (물리)",
+      "aspectId": "element",
+      "aspectName": "원소",
+      "rift": {
+        "rank": 18,
+        "tier": "B",
+        "voxelScore": 36.54,
+        "top100Count": 4,
+        "top100RatePct": 4,
+        "top100Rank": 17,
+        "dps": {
+          "value": 12354358.11,
+          "rank": 9,
+          "tier": "A",
+          "validFormations": 2114,
+          "adoptedRows": 9205,
+          "triedRows": 36800
+        },
+        "sustain": {
+          "value": 68.71,
+          "rank": 22,
+          "tier": "C",
+          "validFormations": 2114,
+          "adoptedRows": 9200,
+          "triedRows": 36800
+        },
+        "amp": {
+          "value": 2.48,
+          "rank": 25,
+          "tier": "D",
+          "settingName": "창궁무애검 · 먹구름",
+          "memberBuildId": "724649e5a3f9cbbd6a7c1034",
+          "validPairs": 15872,
+          "validFormations": 1984,
+          "reason": null
+        },
+        "partyScore": {
+          "clearRatePct": 0,
+          "avgClearTimeSec": null,
+          "avgPartyDps": 25739332.46,
+          "validFormations": 2114
+        },
+        "repBuildId": "6717b308e37c76329428b6e0",
+        "repSkills": [
+          "yuhaneul_s1",
+          "yuhaneul_s3",
+          "yuhaneul_s7",
+          "yuhaneul_s4"
+        ],
+        "repBranches": [
+          "AB",
+          "0",
+          "AB",
+          "B"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_changcheon_cloud",
+            "name": "먹구름",
+            "grade": 8
+          }
+        ]
+      },
+      "worldBoss": {
+        "role": "dps",
+        "rank": 10,
+        "tier": "B",
+        "voxelScore": 66.2,
+        "metricValue": 3077172.06,
+        "metricUnit": "dps",
+        "bestSoloDps": 3077172.06,
+        "avgAmpPct": null,
+        "commonDealersCount": null,
+        "repBuildId": "bc9242d246fa9663387174f0",
+        "repSkills": [
+          "yuhaneul_s1",
+          "yuhaneul_s6",
+          "yuhaneul_s7",
+          "yuhaneul_s8"
+        ],
+        "repBranches": [
+          "AB",
+          "AB",
+          "AB",
+          "B"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_changcheon_rod",
+            "name": "벼락 받이",
+            "grade": 8
+          }
+        ],
+        "bestPairId": "wb_yuhaneul_batty_b782a71b",
+        "aspectRank": 3
+      }
+    },
+    {
+      "id": "moyongseol",
+      "name": "모용설",
+      "role": "dps",
+      "roleText": "근거리 / 공격 (물리)",
+      "aspectId": "element",
+      "aspectName": "원소",
+      "rift": {
+        "rank": 22,
+        "tier": "C",
+        "voxelScore": 33.97,
+        "top100Count": 1,
+        "top100RatePct": 1,
+        "top100Rank": 24,
+        "dps": {
+          "value": 10520705.13,
+          "rank": 13,
+          "tier": "B",
+          "validFormations": 2114,
+          "adoptedRows": 8953,
+          "triedRows": 35808
+        },
+        "sustain": {
+          "value": 80.41,
+          "rank": 6,
+          "tier": "A",
+          "validFormations": 2114,
+          "adoptedRows": 8952,
+          "triedRows": 35808
+        },
+        "amp": {
+          "value": 1.89,
+          "rank": 27,
+          "tier": "D",
+          "settingName": "절대영도 · 눈보라 춤사위",
+          "memberBuildId": "54c2c5b5371496415e31e150",
+          "validPairs": 7248,
+          "validFormations": 906,
+          "reason": null
+        },
+        "partyScore": {
+          "clearRatePct": 0,
+          "avgClearTimeSec": null,
+          "avgPartyDps": 22369271.57,
+          "validFormations": 2114
+        },
+        "repBuildId": "30bcab468060ea2f8c0de2a3",
+        "repSkills": [
+          "moyongseol_s2",
+          "moyongseol_s7",
+          "moyongseol_s6",
+          "moyongseol_s4"
+        ],
+        "repBranches": [
+          "AB",
+          "0",
+          "0",
+          "A"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_sword_sheath",
+            "name": "칼집의 서리",
+            "grade": 8
+          }
+        ]
+      },
+      "worldBoss": {
+        "role": "dps",
+        "rank": 11,
+        "tier": "B",
+        "voxelScore": 66.04,
+        "metricValue": 3069720.01,
+        "metricUnit": "dps",
+        "bestSoloDps": 3069720.01,
+        "avgAmpPct": null,
+        "commonDealersCount": null,
+        "repBuildId": "8b254c5036b51a6db292d29a",
+        "repSkills": [
+          "moyongseol_s3",
+          "moyongseol_s7",
+          "moyongseol_s6",
+          "moyongseol_s4"
+        ],
+        "repBranches": [
+          "B",
+          "0",
+          "0",
+          "AB"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_sword_volley",
+            "name": "찬란한 기억",
+            "grade": 8
+          }
+        ],
+        "bestPairId": "wb_moyongseol_batty_b782a71b",
+        "aspectRank": 4
+      }
+    },
+    {
+      "id": "ruri",
+      "name": "천루리",
+      "role": "dps",
+      "roleText": "원거리 / 광역 딜러 (마법)",
+      "aspectId": "psionic",
+      "aspectName": "이능",
+      "rift": {
+        "rank": 27,
+        "tier": "D",
+        "voxelScore": 28.63,
+        "top100Count": 0,
+        "top100RatePct": 0,
+        "top100Rank": 28,
+        "dps": {
+          "value": 8635187.9,
+          "rank": 22,
+          "tier": "C",
+          "validFormations": 2114,
+          "adoptedRows": 8872,
+          "triedRows": 35472
+        },
+        "sustain": {
+          "value": 69.61,
+          "rank": 20,
+          "tier": "C",
+          "validFormations": 2114,
+          "adoptedRows": 8868,
+          "triedRows": 35472
+        },
+        "amp": {
+          "value": 2.68,
+          "rank": 24,
+          "tier": "C",
+          "settingName": "소멸의 빛 · 별자리 진",
+          "memberBuildId": "1f37fbfe6adc113f08ccdd2d",
+          "validPairs": 1344,
+          "validFormations": 168,
+          "reason": null
+        },
+        "partyScore": {
+          "clearRatePct": 0,
+          "avgClearTimeSec": null,
+          "avgPartyDps": 25497378.25,
+          "validFormations": 2114
+        },
+        "repBuildId": "c60e26b38056f2b895481c03",
+        "repSkills": [
+          "ruri_s3",
+          "ruri_s5",
+          "ruri_s7",
+          "ruri_s8"
+        ],
+        "repBranches": [
+          "0",
+          "AB",
+          "AB",
+          "A"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_orb_constel",
+            "name": "별자리 진",
+            "grade": 8
+          }
+        ]
+      },
+      "worldBoss": {
+        "role": "dps",
+        "rank": 12,
+        "tier": "B",
+        "voxelScore": 65.05,
+        "metricValue": 3023538.91,
+        "metricUnit": "dps",
+        "bestSoloDps": 3023538.91,
+        "avgAmpPct": null,
+        "commonDealersCount": null,
+        "repBuildId": "ed9454a21af68ee8e3852360",
+        "repSkills": [
+          "ruri_s1",
+          "ruri_s3",
+          "ruri_s5",
+          "ruri_s4"
+        ],
+        "repBranches": [
+          "AB",
+          "0",
+          "A",
+          "A"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_orb_charge",
+            "name": "달아오르는 수정",
+            "grade": 8
+          }
+        ],
+        "bestPairId": "wb_ruri_batty_b782a71b",
+        "aspectRank": 3
+      }
+    },
+    {
+      "id": "chloe",
+      "name": "클로에",
+      "role": "dps",
+      "roleText": "원거리 / 지속 딜러 (물리)",
+      "aspectId": "nature",
+      "aspectName": "자연",
+      "rift": {
+        "rank": 25,
+        "tier": "C",
+        "voxelScore": 31.9,
+        "top100Count": 1,
+        "top100RatePct": 1,
+        "top100Rank": 24,
+        "dps": {
+          "value": 8988381.82,
+          "rank": 20,
+          "tier": "C",
+          "validFormations": 2114,
+          "adoptedRows": 9189,
+          "triedRows": 36752
+        },
+        "sustain": {
+          "value": 69.98,
+          "rank": 19,
+          "tier": "B",
+          "validFormations": 2114,
+          "adoptedRows": 9188,
+          "triedRows": 36752
+        },
+        "amp": {
+          "value": 6.85,
+          "rank": 14,
+          "tier": "B",
+          "settingName": "폭풍의 화살 · 메아리 화살",
+          "memberBuildId": "5242e63f540f773d30c8aebe",
+          "validPairs": 2632,
+          "validFormations": 329,
+          "reason": null
+        },
+        "partyScore": {
+          "clearRatePct": 0,
+          "avgClearTimeSec": null,
+          "avgPartyDps": 26121895.81,
+          "validFormations": 2114
+        },
+        "repBuildId": "3cfa2f920e5db87a22cb1a28",
+        "repSkills": [
+          "chloe_s1",
+          "chloe_s3",
+          "chloe_s5",
+          "chloe_s4"
+        ],
+        "repBranches": [
+          "AB",
+          "A",
+          "A",
+          "AB"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_bow_return",
+            "name": "메아리 화살",
+            "grade": 8
+          }
+        ]
+      },
+      "worldBoss": {
+        "role": "dps",
+        "rank": 13,
+        "tier": "B",
+        "voxelScore": 63.12,
+        "metricValue": 2933962.13,
+        "metricUnit": "dps",
+        "bestSoloDps": 2933962.13,
+        "avgAmpPct": null,
+        "commonDealersCount": null,
+        "repBuildId": "4cab05f3d5a83585714f0426",
+        "repSkills": [
+          "chloe_s1",
+          "chloe_s3",
+          "chloe_s7",
+          "chloe_s4"
+        ],
+        "repBranches": [
+          "AB",
+          "A",
+          "0",
+          "AB"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_bow_return",
+            "name": "메아리 화살",
+            "grade": 8
+          }
+        ],
+        "bestPairId": "wb_chloe_batty_b782a71b",
+        "aspectRank": 3
+      }
+    },
+    {
+      "id": "elise",
+      "name": "엘리제",
+      "role": "dps",
+      "roleText": "근거리 / 광역 딜러 (마법)",
+      "aspectId": "psionic",
+      "aspectName": "이능",
+      "rift": {
+        "rank": 7,
+        "tier": "A",
+        "voxelScore": 49.15,
+        "top100Count": 5,
+        "top100RatePct": 5,
+        "top100Rank": 14,
+        "dps": {
+          "value": 19687067.71,
+          "rank": 2,
+          "tier": "S",
+          "validFormations": 2114,
+          "adoptedRows": 8984,
+          "triedRows": 35936
+        },
+        "sustain": {
+          "value": 79.15,
+          "rank": 9,
+          "tier": "A",
+          "validFormations": 2114,
+          "adoptedRows": 8984,
+          "triedRows": 35936
+        },
+        "amp": {
+          "value": -1.42,
+          "rank": 29,
+          "tier": "D",
+          "settingName": "붉은 달 · 쉼 없는 춤",
+          "memberBuildId": "e3019353e1076e5eb1d59710",
+          "validPairs": 14592,
+          "validFormations": 1824,
+          "reason": null
+        },
+        "partyScore": {
+          "clearRatePct": 0,
+          "avgClearTimeSec": null,
+          "avgPartyDps": 25017725.46,
+          "validFormations": 2114
+        },
+        "repBuildId": "73b5cf3125e98ca3b5aa6781",
+        "repSkills": [
+          "elise_s1",
+          "elise_s3",
+          "elise_s7",
+          "elise_s4"
+        ],
+        "repBranches": [
+          "AB",
+          "AB",
+          "0",
+          "AB"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_whip_waltz",
+            "name": "쉼 없는 춤",
+            "grade": 8
+          }
+        ]
+      },
+      "worldBoss": {
+        "role": "dps",
+        "rank": 14,
+        "tier": "B",
+        "voxelScore": 62.63,
+        "metricValue": 2911089.68,
+        "metricUnit": "dps",
+        "bestSoloDps": 2911089.68,
+        "avgAmpPct": null,
+        "commonDealersCount": null,
+        "repBuildId": "c958b2a97f39e5f5814f4513",
+        "repSkills": [
+          "elise_s1",
+          "elise_s3",
+          "elise_s6",
+          "elise_s4"
+        ],
+        "repBranches": [
+          "AB",
+          "AB",
+          "B",
+          "AB"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_whip_waltz",
+            "name": "쉼 없는 춤",
+            "grade": 8
+          }
+        ],
+        "bestPairId": "wb_elise_batty_b782a71b",
+        "aspectRank": 4
+      }
+    },
+    {
+      "id": "goeunha",
+      "name": "고은하",
+      "role": "dps",
+      "roleText": "투쟁 / 근거리 / 공격 (물리)",
+      "aspectId": "strife",
+      "aspectName": "투쟁",
+      "rift": {
+        "rank": 29,
+        "tier": "D",
+        "voxelScore": 25.75,
+        "top100Count": 1,
+        "top100RatePct": 1,
+        "top100Rank": 24,
+        "dps": {
+          "value": 6067706.99,
+          "rank": 27,
+          "tier": "D",
+          "validFormations": 2114,
+          "adoptedRows": 8828,
+          "triedRows": 35312
+        },
+        "sustain": {
+          "value": 66.85,
+          "rank": 27,
+          "tier": "D",
+          "validFormations": 2114,
+          "adoptedRows": 8828,
+          "triedRows": 35312
+        },
+        "amp": {
+          "value": 4.52,
+          "rank": 19,
+          "tier": "C",
+          "settingName": "살웅권·웅두분쇄 · 카운터 타이밍",
+          "memberBuildId": "8697913e8135f204383ca0d1",
+          "validPairs": 16888,
+          "validFormations": 2111,
+          "reason": null
+        },
+        "partyScore": {
+          "clearRatePct": 0,
+          "avgClearTimeSec": null,
+          "avgPartyDps": 22774266.93,
+          "validFormations": 2114
+        },
+        "repBuildId": "90803f8968674ee2faee2e49",
+        "repSkills": [
+          "goeunha_s1",
+          "goeunha_s2",
+          "goeunha_s3",
+          "goeunha_s4"
+        ],
+        "repBranches": [
+          "A",
+          "A",
+          "0",
+          "A"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_handwrap_shin",
+            "name": "단련된 정강이",
+            "grade": 8
+          }
+        ]
+      },
+      "worldBoss": {
+        "role": "dps",
+        "rank": 15,
+        "tier": "C",
+        "voxelScore": 61.07,
+        "metricValue": 2838493.12,
+        "metricUnit": "dps",
+        "bestSoloDps": 2838493.12,
+        "avgAmpPct": null,
+        "commonDealersCount": null,
+        "repBuildId": "2b6f83ebcf3e8d5363765066",
+        "repSkills": [
+          "goeunha_s1",
+          "goeunha_s5",
+          "goeunha_s6",
+          "goeunha_s4"
+        ],
+        "repBranches": [
+          "A",
+          "A",
+          "B",
+          "0"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_handwrap_counter",
+            "name": "카운터 타이밍",
+            "grade": 8
+          }
+        ],
+        "bestPairId": "wb_goeunha_batty_b782a71b",
+        "aspectRank": 3
+      }
+    },
+    {
+      "id": "suu",
+      "name": "스우",
+      "role": "dps",
+      "roleText": "원거리 / 광역 딜러 (마법)",
+      "aspectId": "element",
+      "aspectName": "원소",
+      "rift": {
+        "rank": 6,
+        "tier": "A",
+        "voxelScore": 54.44,
+        "top100Count": 24,
+        "top100RatePct": 24,
+        "top100Rank": 6,
+        "dps": {
+          "value": 10068678.77,
+          "rank": 15,
+          "tier": "B",
+          "validFormations": 2114,
+          "adoptedRows": 9276,
+          "triedRows": 37104
+        },
+        "sustain": {
+          "value": 73.75,
+          "rank": 12,
+          "tier": "B",
+          "validFormations": 2114,
+          "adoptedRows": 9276,
+          "triedRows": 37104
+        },
+        "amp": {
+          "value": 17.47,
+          "rank": 6,
+          "tier": "A",
+          "settingName": "브레스 · 사건의 지평선",
+          "memberBuildId": "968edc94a86d0b2a872d59a3",
+          "validPairs": 15296,
+          "validFormations": 1912,
+          "reason": null
+        },
+        "partyScore": {
+          "clearRatePct": 0,
+          "avgClearTimeSec": 296.6,
+          "avgPartyDps": 25867897.36,
+          "validFormations": 2114
+        },
+        "repBuildId": "8445ff00bcc17b6bf40edfd4",
+        "repSkills": [
+          "suu_s1",
+          "suu_s3",
+          "suu_s5",
+          "suu_s8"
+        ],
+        "repBranches": [
+          "AB",
+          "AB",
+          "A",
+          "AB"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_grim_multi",
+            "name": "다중 조준",
+            "grade": 8
+          }
+        ]
+      },
+      "worldBoss": {
+        "role": "dps",
+        "rank": 16,
+        "tier": "C",
+        "voxelScore": 60.54,
+        "metricValue": 2814040.22,
+        "metricUnit": "dps",
+        "bestSoloDps": 2814040.22,
+        "avgAmpPct": null,
+        "commonDealersCount": null,
+        "repBuildId": "16fb201ba9e7de0814816dac",
+        "repSkills": [
+          "suu_s3",
+          "suu_s5",
+          "suu_s6",
+          "suu_s8"
+        ],
+        "repBranches": [
+          "AB",
+          "0",
+          "0",
+          "A"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_grimoire_phoenix",
+            "name": "불새",
+            "grade": 8
+          }
+        ],
+        "bestPairId": "wb_suu_historie_895394e0",
+        "aspectRank": 5
+      }
+    },
+    {
+      "id": "estea",
+      "name": "에스테아",
+      "role": "dps",
+      "roleText": "근거리 / 브루저 (물리)",
+      "aspectId": "strife",
+      "aspectName": "투쟁",
+      "rift": {
+        "rank": 21,
+        "tier": "C",
+        "voxelScore": 35.59,
+        "top100Count": 0,
+        "top100RatePct": 0,
+        "top100Rank": 28,
+        "dps": {
+          "value": 12784459.06,
+          "rank": 8,
+          "tier": "A",
+          "validFormations": 2114,
+          "adoptedRows": 8832,
+          "triedRows": 35328
+        },
+        "sustain": {
+          "value": 79.39,
+          "rank": 8,
+          "tier": "A",
+          "validFormations": 2114,
+          "adoptedRows": 8832,
+          "triedRows": 35328
+        },
+        "amp": {
+          "value": null,
+          "rank": null,
+          "tier": null,
+          "settingName": null,
+          "memberBuildId": null,
+          "validPairs": 0,
+          "validFormations": 0,
+          "reason": "리더 고정 위치(1번 슬롯)로 비리더 3인 퇴장 대조 미해당"
+        },
+        "partyScore": {
+          "clearRatePct": 0,
+          "avgClearTimeSec": null,
+          "avgPartyDps": 24993935.25,
+          "validFormations": 2114
+        },
+        "repBuildId": "21ce2b81c7fcd2c54fc2b6b5",
+        "repSkills": [
+          "estea_s1",
+          "estea_s2",
+          "estea_s6",
+          "estea_s8"
+        ],
+        "repBranches": [
+          "AB",
+          "0",
+          "A",
+          "B"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_claw_barb",
+            "name": "꼬리 가시",
+            "grade": 8
+          }
+        ]
+      },
+      "worldBoss": {
+        "role": "dps",
+        "rank": 17,
+        "tier": "C",
+        "voxelScore": 54.87,
+        "metricValue": 2550566.97,
+        "metricUnit": "dps",
+        "bestSoloDps": 2550566.97,
+        "avgAmpPct": null,
+        "commonDealersCount": null,
+        "repBuildId": "0a00f1e0285648c2e50f9964",
+        "repSkills": [
+          "estea_s1",
+          "estea_s3",
+          "estea_s6",
+          "estea_s8"
+        ],
+        "repBranches": [
+          "AB",
+          "AB",
+          "A",
+          "B"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_claw_snatch",
+            "name": "낚아채는 날개",
+            "grade": 8
+          }
+        ],
+        "bestPairId": "wb_estea_batty_b782a71b",
+        "aspectRank": 4
+      }
+    },
+    {
+      "id": "lulu",
+      "name": "루루",
+      "role": "dps",
+      "roleText": "원거리 / 광역 딜러 (마법)",
+      "aspectId": "psionic",
+      "aspectName": "이능",
+      "rift": {
+        "rank": 16,
+        "tier": "B",
+        "voxelScore": 37.59,
+        "top100Count": 3,
+        "top100RatePct": 3,
+        "top100Rank": 19,
+        "dps": {
+          "value": 10756555.64,
+          "rank": 11,
+          "tier": "A",
+          "validFormations": 2114,
+          "adoptedRows": 8819,
+          "triedRows": 35248
+        },
+        "sustain": {
+          "value": 71.95,
+          "rank": 14,
+          "tier": "B",
+          "validFormations": 2114,
+          "adoptedRows": 8812,
+          "triedRows": 35248
+        },
+        "amp": {
+          "value": 9.6,
+          "rank": 12,
+          "tier": "B",
+          "settingName": "루루용mk-3 · 과열 회로",
+          "memberBuildId": "c15fc3d2f6ea305c3801bd31",
+          "validPairs": 16112,
+          "validFormations": 2014,
+          "reason": null
+        },
+        "partyScore": {
+          "clearRatePct": 0,
+          "avgClearTimeSec": null,
+          "avgPartyDps": 26132000.43,
+          "validFormations": 2114
+        },
+        "repBuildId": "4e818436a893221f071005e6",
+        "repSkills": [
+          "lulu_s1",
+          "lulu_s2",
+          "lulu_s3",
+          "lulu_s4"
+        ],
+        "repBranches": [
+          "AB",
+          "B",
+          "A",
+          "AB"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_catalyst_ember",
+            "name": "푸른 불씨",
+            "grade": 8
+          }
+        ]
+      },
+      "worldBoss": {
+        "role": "dps",
+        "rank": 18,
+        "tier": "C",
+        "voxelScore": 51.48,
+        "metricValue": 2392909.34,
+        "metricUnit": "dps",
+        "bestSoloDps": 2392909.34,
+        "avgAmpPct": null,
+        "commonDealersCount": null,
+        "repBuildId": "1c917d24c713d35da4e50153",
+        "repSkills": [
+          "lulu_s1",
+          "lulu_s2",
+          "lulu_s6",
+          "lulu_s4"
+        ],
+        "repBranches": [
+          "AB",
+          "B",
+          "AB",
+          "AB"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_catalyst_perch",
+            "name": "눌러앉은 용",
+            "grade": 8
+          }
+        ],
+        "bestPairId": "wb_lulu_historie_895394e0",
+        "aspectRank": 5
+      }
+    },
+    {
+      "id": "dangnarin",
+      "name": "당나린",
+      "role": "dps",
+      "roleText": "원거리 / 지속 딜러 (마법)",
+      "aspectId": "nature",
+      "aspectName": "자연",
+      "rift": {
+        "rank": 19,
+        "tier": "B",
+        "voxelScore": 36.18,
+        "top100Count": 3,
+        "top100RatePct": 3,
+        "top100Rank": 19,
+        "dps": {
+          "value": 9951779.42,
+          "rank": 16,
+          "tier": "B",
+          "validFormations": 2114,
+          "adoptedRows": 8878,
+          "triedRows": 35488
+        },
+        "sustain": {
+          "value": 70.03,
+          "rank": 18,
+          "tier": "B",
+          "validFormations": 2114,
+          "adoptedRows": 8872,
+          "triedRows": 35488
+        },
+        "amp": {
+          "value": 9.98,
+          "rank": 10,
+          "tier": "A",
+          "settingName": "만독진 · 만독귀일",
+          "memberBuildId": "1023ff1b5e6799203bbbddab",
+          "validPairs": 11432,
+          "validFormations": 1429,
+          "reason": null
+        },
+        "partyScore": {
+          "clearRatePct": 0,
+          "avgClearTimeSec": null,
+          "avgPartyDps": 25745223.52,
+          "validFormations": 2114
+        },
+        "repBuildId": "a7755bed70a41f13126e87bd",
+        "repSkills": [
+          "dangnarin_s1",
+          "dangnarin_s2",
+          "dangnarin_s5",
+          "dangnarin_s4"
+        ],
+        "repBranches": [
+          "0",
+          "0",
+          "0",
+          "B"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_needle_mist",
+            "name": "번지는 안개",
+            "grade": 8
+          }
+        ]
+      },
+      "worldBoss": {
+        "role": "dps",
+        "rank": 19,
+        "tier": "C",
+        "voxelScore": 51,
+        "metricValue": 2370512.14,
+        "metricUnit": "dps",
+        "bestSoloDps": 2370512.14,
+        "avgAmpPct": null,
+        "commonDealersCount": null,
+        "repBuildId": "f3f8d051f6f094526f1c0453",
+        "repSkills": [
+          "dangnarin_s1",
+          "dangnarin_s3",
+          "dangnarin_s5",
+          "dangnarin_s4"
+        ],
+        "repBranches": [
+          "0",
+          "0",
+          "0",
+          "B"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_needle_spray",
+            "name": "튀는 독침",
+            "grade": 8
+          }
+        ],
+        "bestPairId": "wb_dangnarin_historie_895394e0",
+        "aspectRank": 4
+      }
+    },
+    {
+      "id": "ophelia",
+      "name": "오필리아",
+      "role": "dps",
+      "roleText": "원거리 / 소환사 (마법)",
+      "aspectId": "holy",
+      "aspectName": "신성",
+      "rift": {
+        "rank": 11,
+        "tier": "A",
+        "voxelScore": 44,
+        "top100Count": 10,
+        "top100RatePct": 10,
+        "top100Rank": 7,
+        "dps": {
+          "value": 6455783.91,
+          "rank": 26,
+          "tier": "D",
+          "validFormations": 2114,
+          "adoptedRows": 9211,
+          "triedRows": 36832
+        },
+        "sustain": {
+          "value": 81.06,
+          "rank": 5,
+          "tier": "A",
+          "validFormations": 2114,
+          "adoptedRows": 9208,
+          "triedRows": 36832
+        },
+        "amp": {
+          "value": 22.89,
+          "rank": 4,
+          "tier": "S",
+          "settingName": "제국의 군기 · 기마 서임",
+          "memberBuildId": "45c1bf29b0882baff08d344b",
+          "validPairs": 12672,
+          "validFormations": 1584,
+          "reason": null
+        },
+        "partyScore": {
+          "clearRatePct": 0,
+          "avgClearTimeSec": null,
+          "avgPartyDps": 23818664.16,
+          "validFormations": 2114
+        },
+        "repBuildId": "d01ceb64792f8cedfb22cc3e",
+        "repSkills": [
+          "ophelia_s1",
+          "ophelia_s2",
+          "ophelia_s7",
+          "ophelia_s8"
+        ],
+        "repBranches": [
+          "0",
+          "B",
+          "0",
+          "0"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_scepter_legion",
+            "name": "쓰러지지 않는 군단",
+            "grade": 8
+          }
+        ]
+      },
+      "worldBoss": {
+        "role": "dps",
+        "rank": 20,
+        "tier": "D",
+        "voxelScore": 50.21,
+        "metricValue": 2333991.87,
+        "metricUnit": "dps",
+        "bestSoloDps": 2333991.87,
+        "avgAmpPct": null,
+        "commonDealersCount": null,
+        "repBuildId": "53403c955f2a9ed901156718",
+        "repSkills": [
+          "ophelia_s1",
+          "ophelia_s6",
+          "ophelia_s7",
+          "ophelia_s4"
+        ],
+        "repBranches": [
+          "0",
+          "0",
+          "0",
+          "B"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_scepter_volley",
+            "name": "일제 포화",
+            "grade": 8
+          }
+        ],
+        "bestPairId": "wb_ophelia_batty_b782a71b",
+        "aspectRank": 2
+      }
+    },
+    {
+      "id": "yuri",
+      "name": "천유리",
+      "role": "dps",
+      "roleText": "근거리 / 암살자 (물리)",
+      "aspectId": "strife",
+      "aspectName": "투쟁",
+      "rift": {
+        "rank": 24,
+        "tier": "C",
+        "voxelScore": 33.25,
+        "top100Count": 5,
+        "top100RatePct": 5,
+        "top100Rank": 14,
+        "dps": {
+          "value": 9079575.25,
+          "rank": 19,
+          "tier": "B",
+          "validFormations": 2114,
+          "adoptedRows": 8924,
+          "triedRows": 35696
+        },
+        "sustain": {
+          "value": 67.35,
+          "rank": 25,
+          "tier": "C",
+          "validFormations": 2114,
+          "adoptedRows": 8924,
+          "triedRows": 35696
+        },
+        "amp": {
+          "value": 5.06,
+          "rank": 16,
+          "tier": "B",
+          "settingName": "일섬 · 낙화 · 낙화유수",
+          "memberBuildId": "fc82282d4a2923024dc143fc",
+          "validPairs": 10032,
+          "validFormations": 1254,
+          "reason": null
+        },
+        "partyScore": {
+          "clearRatePct": 0,
+          "avgClearTimeSec": null,
+          "avgPartyDps": 25593709.04,
+          "validFormations": 2114
+        },
+        "repBuildId": "86665408c5cbf8aee843df0e",
+        "repSkills": [
+          "yuri_s1",
+          "yuri_s2",
+          "yuri_s5",
+          "yuri_s8"
+        ],
+        "repBranches": [
+          "B",
+          "0",
+          "B",
+          "B"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_dagger_night",
+            "name": "달 없는 밤",
+            "grade": 8
+          }
+        ]
+      },
+      "worldBoss": {
+        "role": "dps",
+        "rank": 21,
+        "tier": "D",
+        "voxelScore": 42.37,
+        "metricValue": 1969335.69,
+        "metricUnit": "dps",
+        "bestSoloDps": 1969335.69,
+        "avgAmpPct": null,
+        "commonDealersCount": null,
+        "repBuildId": "25ddcc2a299304eef519e90a",
+        "repSkills": [
+          "yuri_s1",
+          "yuri_s5",
+          "yuri_s6",
+          "yuri_s4"
+        ],
+        "repBranches": [
+          "B",
+          "B",
+          "0",
+          "A"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_dagger_petal",
+            "name": "꽃잎 칼날",
+            "grade": 8
+          }
+        ],
+        "bestPairId": "wb_yuri_batty_b782a71b",
+        "aspectRank": 5
+      }
+    },
+    {
+      "id": "citrina",
+      "name": "시트리나",
+      "role": "dps",
+      "roleText": "원거리 / 광역 딜러 (물리)",
+      "aspectId": "element",
+      "aspectName": "원소",
+      "rift": {
+        "rank": 13,
+        "tier": "B",
+        "voxelScore": 42.85,
+        "top100Count": 5,
+        "top100RatePct": 5,
+        "top100Rank": 14,
+        "dps": {
+          "value": 15807718.73,
+          "rank": 3,
+          "tier": "S",
+          "validFormations": 2114,
+          "adoptedRows": 9076,
+          "triedRows": 36304
+        },
+        "sustain": {
+          "value": 73.75,
+          "rank": 13,
+          "tier": "B",
+          "validFormations": 2114,
+          "adoptedRows": 9076,
+          "triedRows": 36304
+        },
+        "amp": {
+          "value": 1.31,
+          "rank": 28,
+          "tier": "D",
+          "settingName": "연쇄 반응 · 봉인 코르크",
+          "memberBuildId": "0adf9cc6e2425b8caaa04964",
+          "validPairs": 13232,
+          "validFormations": 1654,
+          "reason": null
+        },
+        "partyScore": {
+          "clearRatePct": 0,
+          "avgClearTimeSec": null,
+          "avgPartyDps": 27682759.73,
+          "validFormations": 2114
+        },
+        "repBuildId": "4baf7643bb88cc65eec94861",
+        "repSkills": [
+          "citrina_s1",
+          "citrina_s2",
+          "citrina_s7",
+          "citrina_s4"
+        ],
+        "repBranches": [
+          "AB",
+          "AB",
+          "A",
+          "A"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_flask_chain",
+            "name": "연쇄 촉매",
+            "grade": 8
+          }
+        ]
+      },
+      "worldBoss": {
+        "role": "dps",
+        "rank": 22,
+        "tier": "D",
+        "voxelScore": 38.03,
+        "metricValue": 1767759.95,
+        "metricUnit": "dps",
+        "bestSoloDps": 1767759.95,
+        "avgAmpPct": null,
+        "commonDealersCount": null,
+        "repBuildId": "f2e28ed564264594908af797",
+        "repSkills": [
+          "citrina_s1",
+          "citrina_s2",
+          "citrina_s7",
+          "citrina_s4"
+        ],
+        "repBranches": [
+          "AB",
+          "AB",
+          "A",
+          "A"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_flask_critical",
+            "name": "임계점",
+            "grade": 8
+          }
+        ],
+        "bestPairId": "wb_citrina_historie_895394e0",
+        "aspectRank": 6
+      }
+    },
+    {
+      "id": "edes",
+      "name": "에데스",
+      "role": "dps",
+      "roleText": "원거리 / 화력 딜러 (물리)",
+      "aspectId": "strife",
+      "aspectName": "투쟁",
+      "rift": {
+        "rank": 23,
+        "tier": "C",
+        "voxelScore": 33.29,
+        "top100Count": 2,
+        "top100RatePct": 2,
+        "top100Rank": 22,
+        "dps": {
+          "value": 8826730.48,
+          "rank": 21,
+          "tier": "C",
+          "validFormations": 2114,
+          "adoptedRows": 8892,
+          "triedRows": 35568
+        },
+        "sustain": {
+          "value": 67.73,
+          "rank": 23,
+          "tier": "C",
+          "validFormations": 2114,
+          "adoptedRows": 8892,
+          "triedRows": 35568
+        },
+        "amp": {
+          "value": 9.85,
+          "rank": 11,
+          "tier": "B",
+          "settingName": "새틀라이트 · 긴 탄띠",
+          "memberBuildId": "56a4c45e06178460cbf50cac",
+          "validPairs": 16832,
+          "validFormations": 2104,
+          "reason": null
+        },
+        "partyScore": {
+          "clearRatePct": 0,
+          "avgClearTimeSec": null,
+          "avgPartyDps": 25754849.74,
+          "validFormations": 2114
+        },
+        "repBuildId": "610098e2a79a0d379af7994d",
+        "repSkills": [
+          "edes_s2",
+          "edes_s3",
+          "edes_s7",
+          "edes_s4"
+        ],
+        "repBranches": [
+          "AB",
+          "B",
+          "AB",
+          "A"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_railcannon_mortar",
+            "name": "연속 장전",
+            "grade": 8
+          }
+        ]
+      },
+      "worldBoss": {
+        "role": "dps",
+        "rank": 23,
+        "tier": "D",
+        "voxelScore": 36.89,
+        "metricValue": 1714688.19,
+        "metricUnit": "dps",
+        "bestSoloDps": 1714688.19,
+        "avgAmpPct": null,
+        "commonDealersCount": null,
+        "repBuildId": "610098e2a79a0d379af7994d",
+        "repSkills": [
+          "edes_s2",
+          "edes_s3",
+          "edes_s7",
+          "edes_s4"
+        ],
+        "repBranches": [
+          "AB",
+          "B",
+          "AB",
+          "A"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_railcannon_mortar",
+            "name": "연속 장전",
+            "grade": 8
+          }
+        ],
+        "bestPairId": "wb_edes_batty_b782a71b",
+        "aspectRank": 6
+      }
+    }
+  ],
+  "supports": [
+    {
+      "id": "rozelin",
+      "name": "로젤린",
+      "role": "healer",
+      "roleText": "원거리 / 치유사 (마법)",
+      "aspectId": "holy",
+      "aspectName": "신성",
+      "rift": {
+        "rank": 2,
+        "tier": "S",
+        "voxelScore": 93.51,
+        "top100Count": 61,
+        "top100RatePct": 61,
+        "top100Rank": 2,
+        "dps": {
+          "value": 14217940.91,
+          "rank": 4,
+          "tier": "S",
+          "validFormations": 3654,
+          "adoptedRows": 17800,
+          "triedRows": 71200
+        },
+        "sustain": {
+          "value": 98.9,
+          "rank": 1,
+          "tier": "S",
+          "validFormations": 3654,
+          "adoptedRows": 17800,
+          "triedRows": 71200
+        },
+        "amp": {
+          "value": 24.75,
+          "rank": 3,
+          "tier": "S",
+          "settingName": "성역 강림 · 심판의 메아리",
+          "memberBuildId": "47868cdad4c52e4e4c524fce",
+          "validPairs": 10832,
+          "validFormations": 1354,
+          "reason": null
+        },
+        "partyScore": {
+          "clearRatePct": 0,
+          "avgClearTimeSec": 296.6,
+          "avgPartyDps": 25102656.33,
+          "validFormations": 3654
+        },
+        "repBuildId": "09365b7312e79606548ecc1c",
+        "repSkills": [
+          "rozelin_s1",
+          "rozelin_s6",
+          "rozelin_s7",
+          "rozelin_s4"
+        ],
+        "repBranches": [
+          "AB",
+          "0",
+          "0",
+          "B"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_staff_chosen",
+            "name": "선택받은 검",
+            "grade": 8
+          }
+        ]
+      },
+      "worldBoss": {
+        "role": "healer",
+        "rank": 1,
+        "tier": "S",
+        "voxelScore": 100,
+        "metricValue": 140.65,
+        "metricUnit": "totalContribPct",
+        "bestSoloDps": 3641032.56,
+        "avgDuoSelfDps": 3161634.51,
+        "avgAmpPct": 30.9,
+        "avgTotalContribPct": 140.65,
+        "commonDealersCount": 23,
+        "repBuildId": "ce4ae0a08e417ec172588b16",
+        "soloRepBuildId": "ce4ae0a08e417ec172588b16",
+        "repSkills": [
+          "rozelin_s1",
+          "rozelin_s6",
+          "rozelin_s7",
+          "rozelin_s8"
+        ],
+        "repBranches": [
+          "AB",
+          "0",
+          "0",
+          "B"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_staff_echo",
+            "name": "심판의 메아리",
+            "grade": 8
+          }
+        ],
+        "bestPairId": "wb_edes_rozelin_ce4ae0a0",
+        "aspectRank": 1
+      }
+    },
+    {
+      "id": "historie",
+      "name": "히스토리에",
+      "role": "healer",
+      "roleText": "원거리 / 치유사 (마법)",
+      "aspectId": "psionic",
+      "aspectName": "이능",
+      "rift": {
+        "rank": 1,
+        "tier": "S",
+        "voxelScore": 100,
+        "top100Count": 94,
+        "top100RatePct": 94,
+        "top100Rank": 1,
+        "dps": {
+          "value": 4064985.97,
+          "rank": 29,
+          "tier": "D",
+          "validFormations": 3654,
+          "adoptedRows": 20029,
+          "triedRows": 80112
+        },
+        "sustain": {
+          "value": 92.16,
+          "rank": 4,
+          "tier": "S",
+          "validFormations": 3654,
+          "adoptedRows": 20028,
+          "triedRows": 80112
+        },
+        "amp": {
+          "value": 28.01,
+          "rank": 2,
+          "tier": "S",
+          "settingName": "시스템 장악 · 핫픽스",
+          "memberBuildId": "b0687cedb73a3367a1684eb2",
+          "validPairs": 15064,
+          "validFormations": 1883,
+          "reason": null
+        },
+        "partyScore": {
+          "clearRatePct": 0,
+          "avgClearTimeSec": 296.6,
+          "avgPartyDps": 26593406.95,
+          "validFormations": 3654
+        },
+        "repBuildId": "c21bb7c60578ed927c4eccad",
+        "repSkills": [
+          "historie_s1",
+          "historie_s3",
+          "historie_s6",
+          "historie_s8"
+        ],
+        "repBranches": [
+          "0",
+          "0",
+          "A",
+          "A"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_term_loop",
+            "name": "무한 루프",
+            "grade": 8
+          }
+        ]
+      },
+      "worldBoss": {
+        "role": "healer",
+        "rank": 2,
+        "tier": "A",
+        "voxelScore": 83.57,
+        "metricValue": 117.54,
+        "metricUnit": "totalContribPct",
+        "bestSoloDps": 1797129.7,
+        "avgDuoSelfDps": 1630850.97,
+        "avgAmpPct": 60.81,
+        "avgTotalContribPct": 117.54,
+        "commonDealersCount": 23,
+        "repBuildId": "895394e03ab00c956c511e2d",
+        "soloRepBuildId": "bae05097fcc53bd900f4c700",
+        "repSkills": [
+          "historie_s1",
+          "historie_s2",
+          "historie_s3",
+          "historie_s8"
+        ],
+        "repBranches": [
+          "0",
+          "0",
+          "0",
+          "A"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_term_loop",
+            "name": "무한 루프",
+            "grade": 8
+          }
+        ],
+        "bestPairId": "wb_suu_historie_895394e0",
+        "aspectRank": 1
+      }
+    },
+    {
+      "id": "cecilia",
+      "name": "세실리아",
+      "role": "healer",
+      "roleText": "근거리 / 치유사 (물리)",
+      "aspectId": "holy",
+      "aspectName": "신성",
+      "rift": {
+        "rank": 9,
+        "tier": "A",
+        "voxelScore": 44.94,
+        "top100Count": 4,
+        "top100RatePct": 4,
+        "top100Rank": 17,
+        "dps": {
+          "value": 9746839.05,
+          "rank": 17,
+          "tier": "B",
+          "validFormations": 3654,
+          "adoptedRows": 15561,
+          "triedRows": 62240
+        },
+        "sustain": {
+          "value": 96.61,
+          "rank": 2,
+          "tier": "S",
+          "validFormations": 3654,
+          "adoptedRows": 15560,
+          "triedRows": 62240
+        },
+        "amp": {
+          "value": 16.06,
+          "rank": 8,
+          "tier": "A",
+          "settingName": "천상의 성역 · 넘치는 자비",
+          "memberBuildId": "0fdfaccc936c7822954f8426",
+          "validPairs": 24752,
+          "validFormations": 3094,
+          "reason": null
+        },
+        "partyScore": {
+          "clearRatePct": 0,
+          "avgClearTimeSec": null,
+          "avgPartyDps": 21588231.71,
+          "validFormations": 3654
+        },
+        "repBuildId": "4973061a517643ad4f27fcd0",
+        "repSkills": [
+          "cecilia_s1",
+          "cecilia_s5",
+          "cecilia_s6",
+          "cecilia_s8"
+        ],
+        "repBranches": [
+          "0",
+          "AB",
+          "AB",
+          "B"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_mace_push",
+            "name": "밀어붙이는 방패",
+            "grade": 8
+          }
+        ]
+      },
+      "worldBoss": {
+        "role": "healer",
+        "rank": 3,
+        "tier": "B",
+        "voxelScore": 73.41,
+        "metricValue": 103.25,
+        "metricUnit": "totalContribPct",
+        "bestSoloDps": 1879024.59,
+        "avgDuoSelfDps": 1974090.47,
+        "avgAmpPct": 34.77,
+        "avgTotalContribPct": 103.25,
+        "commonDealersCount": 23,
+        "repBuildId": "21b6990b879dc20404f12b18",
+        "soloRepBuildId": "21b6990b879dc20404f12b18",
+        "repSkills": [
+          "cecilia_s1",
+          "cecilia_s3",
+          "cecilia_s5",
+          "cecilia_s4"
+        ],
+        "repBranches": [
+          "0",
+          "0",
+          "AB",
+          "A"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_mace_banner",
+            "name": "꺾이지 않는 깃발",
+            "grade": 8
+          }
+        ],
+        "bestPairId": "wb_citrina_cecilia_21b6990b",
+        "aspectRank": 2
+      }
+    },
+    {
+      "id": "pina",
+      "name": "피나",
+      "role": "healer",
+      "roleText": "원거리 / 치유사 (마법)",
+      "aspectId": "nature",
+      "aspectName": "자연",
+      "rift": {
+        "rank": 8,
+        "tier": "A",
+        "voxelScore": 46.45,
+        "top100Count": 10,
+        "top100RatePct": 10,
+        "top100Rank": 7,
+        "dps": {
+          "value": 7215644.18,
+          "rank": 25,
+          "tier": "C",
+          "validFormations": 3654,
+          "adoptedRows": 15401,
+          "triedRows": 61600
+        },
+        "sustain": {
+          "value": 94.43,
+          "rank": 3,
+          "tier": "S",
+          "validFormations": 3654,
+          "adoptedRows": 15400,
+          "triedRows": 61600
+        },
+        "amp": {
+          "value": 19.87,
+          "rank": 5,
+          "tier": "A",
+          "settingName": "도와주세요 엄마! · 잎 그늘",
+          "memberBuildId": "d021d3310f5f54047069ac26",
+          "validPairs": 28560,
+          "validFormations": 3570,
+          "reason": null
+        },
+        "partyScore": {
+          "clearRatePct": 0,
+          "avgClearTimeSec": null,
+          "avgPartyDps": 22592891.02,
+          "validFormations": 3654
+        },
+        "repBuildId": "88cd2fdbf1571e0ce63cdfab",
+        "repSkills": [
+          "pina_s3",
+          "pina_s5",
+          "pina_s6",
+          "pina_s4"
+        ],
+        "repBranches": [
+          "0",
+          "B",
+          "B",
+          "A"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_spiritbell_spore",
+            "name": "졸음 포자",
+            "grade": 8
+          }
+        ]
+      },
+      "worldBoss": {
+        "role": "healer",
+        "rank": 4,
+        "tier": "B",
+        "voxelScore": 72.69,
+        "metricValue": 102.24,
+        "metricUnit": "totalContribPct",
+        "bestSoloDps": 2350179.13,
+        "avgDuoSelfDps": 2424870.15,
+        "avgAmpPct": 17.85,
+        "avgTotalContribPct": 102.24,
+        "commonDealersCount": 23,
+        "repBuildId": "c1a4ba677c7d6ddd33abaee3",
+        "soloRepBuildId": "c1a4ba677c7d6ddd33abaee3",
+        "repSkills": [
+          "pina_s3",
+          "pina_s5",
+          "pina_s6",
+          "pina_s4"
+        ],
+        "repBranches": [
+          "0",
+          "B",
+          "B",
+          "A"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_spiritbell_cone",
+            "name": "구르는 솔방울",
+            "grade": 8
+          }
+        ],
+        "bestPairId": "wb_edes_pina_c1a4ba67",
+        "aspectRank": 1
+      }
+    },
+    {
+      "id": "luna",
+      "name": "루나",
+      "role": "healer",
+      "roleText": "근거리 / 치유사 (마법)",
+      "aspectId": "holy",
+      "aspectName": "신성",
+      "rift": {
+        "rank": 10,
+        "tier": "A",
+        "voxelScore": 44.87,
+        "top100Count": 9,
+        "top100RatePct": 9,
+        "top100Rank": 9,
+        "dps": {
+          "value": 11368679.11,
+          "rank": 10,
+          "tier": "A",
+          "validFormations": 3654,
+          "adoptedRows": 15781,
+          "triedRows": 63120
+        },
+        "sustain": {
+          "value": 66.86,
+          "rank": 26,
+          "tier": "D",
+          "validFormations": 3654,
+          "adoptedRows": 15780,
+          "triedRows": 63120
+        },
+        "amp": {
+          "value": 16.85,
+          "rank": 7,
+          "tier": "A",
+          "settingName": "아타락시아 · 조금만 더",
+          "memberBuildId": "c1982f29482bcca17c630458",
+          "validPairs": 28784,
+          "validFormations": 3598,
+          "reason": null
+        },
+        "partyScore": {
+          "clearRatePct": 0,
+          "avgClearTimeSec": null,
+          "avgPartyDps": 27451469.08,
+          "validFormations": 3654
+        },
+        "repBuildId": "de616bb845076a9f9a6e4b63",
+        "repSkills": [
+          "luna_s1",
+          "luna_s6",
+          "luna_s7",
+          "luna_s8"
+        ],
+        "repBranches": [
+          "B",
+          "B",
+          "AB",
+          "A"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_warhammer_descend",
+            "name": "몸소 내려옴",
+            "grade": 8
+          }
+        ]
+      },
+      "worldBoss": {
+        "role": "healer",
+        "rank": 5,
+        "tier": "C",
+        "voxelScore": 71.71,
+        "metricValue": 100.86,
+        "metricUnit": "totalContribPct",
+        "bestSoloDps": 2395218.29,
+        "avgDuoSelfDps": 2516837.65,
+        "avgAmpPct": 13.57,
+        "avgTotalContribPct": 100.86,
+        "commonDealersCount": 23,
+        "repBuildId": "899e9d4d1981999fc817c057",
+        "soloRepBuildId": "899e9d4d1981999fc817c057",
+        "repSkills": [
+          "luna_s1",
+          "luna_s6",
+          "luna_s7",
+          "luna_s4"
+        ],
+        "repBranches": [
+          "B",
+          "B",
+          "AB",
+          "AB"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_warhammer_lamp",
+            "name": "꺼지지 않는 등불",
+            "grade": 8
+          }
+        ],
+        "bestPairId": "wb_edes_luna_899e9d4d",
+        "aspectRank": 3
+      }
+    },
+    {
+      "id": "batty",
+      "name": "배티",
+      "role": "healer",
+      "roleText": "원거리 / 보조 (물리)",
+      "aspectId": "psionic",
+      "aspectName": "이능",
+      "rift": {
+        "rank": 5,
+        "tier": "A",
+        "voxelScore": 66.07,
+        "top100Count": 44,
+        "top100RatePct": 44,
+        "top100Rank": 4,
+        "dps": {
+          "value": 3426937.25,
+          "rank": 30,
+          "tier": "D",
+          "validFormations": 3654,
+          "adoptedRows": 15846,
+          "triedRows": 63376
+        },
+        "sustain": {
+          "value": 56.89,
+          "rank": 29,
+          "tier": "D",
+          "validFormations": 3654,
+          "adoptedRows": 15844,
+          "triedRows": 63376
+        },
+        "amp": {
+          "value": 42.43,
+          "rank": 1,
+          "tier": "S",
+          "settingName": "각성 · 리필 캔",
+          "memberBuildId": "2d61f55c1b3df5776a5ed242",
+          "validPairs": 28952,
+          "validFormations": 3619,
+          "reason": null
+        },
+        "partyScore": {
+          "clearRatePct": 0,
+          "avgClearTimeSec": 296.6,
+          "avgPartyDps": 28886300.44,
+          "validFormations": 3654
+        },
+        "repBuildId": "8af08a67ac9ae9c30efe4efb",
+        "repSkills": [
+          "batty_s1",
+          "batty_s2",
+          "batty_s3",
+          "batty_s4"
+        ],
+        "repBranches": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_spraygun_refill",
+            "name": "리필 캔",
+            "grade": 8
+          }
+        ]
+      },
+      "worldBoss": {
+        "role": "healer",
+        "rank": 6,
+        "tier": "D",
+        "voxelScore": 70.14,
+        "metricValue": 98.65,
+        "metricUnit": "totalContribPct",
+        "bestSoloDps": 859240.41,
+        "avgDuoSelfDps": 893555.42,
+        "avgAmpPct": 67.55,
+        "avgTotalContribPct": 98.65,
+        "commonDealersCount": 23,
+        "repBuildId": "b782a71bdeb34c615f1f073f",
+        "soloRepBuildId": "b782a71bdeb34c615f1f073f",
+        "repSkills": [
+          "batty_s1",
+          "batty_s2",
+          "batty_s3",
+          "batty_s4"
+        ],
+        "repBranches": [
+          "AB",
+          "0",
+          "B",
+          "A"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_spraygun_refill",
+            "name": "리필 캔",
+            "grade": 8
+          }
+        ],
+        "bestPairId": "wb_edes_batty_b782a71b",
+        "aspectRank": 2
+      }
+    },
+    {
+      "id": "jupiter",
+      "name": "쥬피터",
+      "role": "healer",
+      "roleText": "신성 / 근거리 / 보조 (물리)",
+      "aspectId": "holy",
+      "aspectName": "신성",
+      "rift": {
+        "rank": 30,
+        "tier": "D",
+        "voxelScore": 23.6,
+        "top100Count": 0,
+        "top100RatePct": 0,
+        "top100Rank": 28,
+        "dps": {
+          "value": 7593329.36,
+          "rank": 24,
+          "tier": "C",
+          "validFormations": 3654,
+          "adoptedRows": 14861,
+          "triedRows": 59440
+        },
+        "sustain": {
+          "value": 51.94,
+          "rank": 30,
+          "tier": "D",
+          "validFormations": 3654,
+          "adoptedRows": 14860,
+          "triedRows": 59440
+        },
+        "amp": {
+          "value": 3.06,
+          "rank": 23,
+          "tier": "C",
+          "settingName": "불멸의 육체 · 두 번째 심판",
+          "memberBuildId": "11f4c7d3f0fca0d9e75203bb",
+          "validPairs": 29232,
+          "validFormations": 3654,
+          "reason": null
+        },
+        "partyScore": {
+          "clearRatePct": 0,
+          "avgClearTimeSec": null,
+          "avgPartyDps": 22673090.22,
+          "validFormations": 3654
+        },
+        "repBuildId": "0223b16be861d2fe9b46c052",
+        "repSkills": [
+          "jupiter_s3",
+          "jupiter_s5",
+          "jupiter_s7",
+          "jupiter_s4"
+        ],
+        "repBranches": [
+          "B",
+          "0",
+          "A",
+          "B"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_holysword_tether",
+            "name": "심판의 사슬",
+            "grade": 8
+          }
+        ]
+      },
+      "worldBoss": {
+        "role": "healer",
+        "rank": 7,
+        "tier": "D",
+        "voxelScore": 50.46,
+        "metricValue": 70.97,
+        "metricUnit": "totalContribPct",
+        "bestSoloDps": 1721885.33,
+        "avgDuoSelfDps": 1811773.52,
+        "avgAmpPct": 8,
+        "avgTotalContribPct": 70.97,
+        "commonDealersCount": 23,
+        "repBuildId": "6f115da159a0cbc62682bc91",
+        "soloRepBuildId": "586be08329a53575ca4ee8d9",
+        "repSkills": [
+          "jupiter_s1",
+          "jupiter_s3",
+          "jupiter_s6",
+          "jupiter_s4"
+        ],
+        "repBranches": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_holysword_tithe",
+            "name": "연쇄 천벌",
+            "grade": 8
+          }
+        ],
+        "bestPairId": "wb_edes_jupiter_6f115da1",
+        "aspectRank": 4
+      }
+    }
+  ],
+  "pairs": [
+    {
+      "pairId": "wb_estea_rozelin_ce4ae0a0",
+      "dealerId": "estea",
+      "supportId": "rozelin",
+      "soloDps": 2550566.97,
+      "duoDps": 3283460.23,
+      "supportOwnDps": 3070886.58,
+      "deltaDps": 732893.26,
+      "ampPct": 28.73,
+      "totalContribPct": 149.13,
+      "dealerBuildId": "0a00f1e0285648c2e50f9964",
+      "supportBuildId": "ce4ae0a08e417ec172588b16",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_ruri_rozelin_ce4ae0a0",
+      "dealerId": "ruri",
+      "supportId": "rozelin",
+      "soloDps": 3023538.91,
+      "duoDps": 4004784.95,
+      "supportOwnDps": 3160386.09,
+      "deltaDps": 981246.04,
+      "ampPct": 32.45,
+      "totalContribPct": 136.98,
+      "dealerBuildId": "ed9454a21af68ee8e3852360",
+      "supportBuildId": "ce4ae0a08e417ec172588b16",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_chloe_rozelin_ce4ae0a0",
+      "dealerId": "chloe",
+      "supportId": "rozelin",
+      "soloDps": 2933962.13,
+      "duoDps": 3878585.09,
+      "supportOwnDps": 3063133.69,
+      "deltaDps": 944622.96,
+      "ampPct": 32.2,
+      "totalContribPct": 136.6,
+      "dealerBuildId": "4cab05f3d5a83585714f0426",
+      "supportBuildId": "ce4ae0a08e417ec172588b16",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_narang_rozelin_ce4ae0a0",
+      "dealerId": "narang",
+      "supportId": "rozelin",
+      "soloDps": 3214670.1,
+      "duoDps": 4266311.66,
+      "supportOwnDps": 3090997.41,
+      "deltaDps": 1051641.56,
+      "ampPct": 32.71,
+      "totalContribPct": 128.87,
+      "dealerBuildId": "0f057c260a6a19f389b221ad",
+      "supportBuildId": "ce4ae0a08e417ec172588b16",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_moyongseol_rozelin_ce4ae0a0",
+      "dealerId": "moyongseol",
+      "supportId": "rozelin",
+      "soloDps": 3069720.01,
+      "duoDps": 4080488.35,
+      "supportOwnDps": 3055329.84,
+      "deltaDps": 1010768.34,
+      "ampPct": 32.93,
+      "totalContribPct": 132.46,
+      "dealerBuildId": "8b254c5036b51a6db292d29a",
+      "supportBuildId": "ce4ae0a08e417ec172588b16",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_yuri_rozelin_ce4ae0a0",
+      "dealerId": "yuri",
+      "supportId": "rozelin",
+      "soloDps": 1969335.69,
+      "duoDps": 2591190.89,
+      "supportOwnDps": 3042953.07,
+      "deltaDps": 621855.19,
+      "ampPct": 31.58,
+      "totalContribPct": 186.09,
+      "dealerBuildId": "25ddcc2a299304eef519e90a",
+      "supportBuildId": "ce4ae0a08e417ec172588b16",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_seodohee_rozelin_ce4ae0a0",
+      "dealerId": "seodohee",
+      "supportId": "rozelin",
+      "soloDps": 3840289.13,
+      "duoDps": 5073208.83,
+      "supportOwnDps": 3045730.58,
+      "deltaDps": 1232919.69,
+      "ampPct": 32.1,
+      "totalContribPct": 111.41,
+      "dealerBuildId": "dbfccf94a6d86f08ed306bf0",
+      "supportBuildId": "ce4ae0a08e417ec172588b16",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_dangnarin_rozelin_ce4ae0a0",
+      "dealerId": "dangnarin",
+      "supportId": "rozelin",
+      "soloDps": 2370512.14,
+      "duoDps": 3170400.71,
+      "supportOwnDps": 3078959.74,
+      "deltaDps": 799888.57,
+      "ampPct": 33.74,
+      "totalContribPct": 163.63,
+      "dealerBuildId": "f3f8d051f6f094526f1c0453",
+      "supportBuildId": "ce4ae0a08e417ec172588b16",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_baekriyeon_rozelin_ce4ae0a0",
+      "dealerId": "baekriyeon",
+      "supportId": "rozelin",
+      "soloDps": 3495388.09,
+      "duoDps": 4331389.23,
+      "supportOwnDps": 3018388.59,
+      "deltaDps": 836001.13,
+      "ampPct": 23.92,
+      "totalContribPct": 110.27,
+      "dealerBuildId": "a09687648d8c125d38ed6133",
+      "supportBuildId": "ce4ae0a08e417ec172588b16",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_ophelia_rozelin_ce4ae0a0",
+      "dealerId": "ophelia",
+      "supportId": "rozelin",
+      "soloDps": 2333991.87,
+      "duoDps": 3102429.04,
+      "supportOwnDps": 3075032.94,
+      "deltaDps": 768437.17,
+      "ampPct": 32.92,
+      "totalContribPct": 164.67,
+      "dealerBuildId": "53403c955f2a9ed901156718",
+      "supportBuildId": "ce4ae0a08e417ec172588b16",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_citrina_rozelin_ce4ae0a0",
+      "dealerId": "citrina",
+      "supportId": "rozelin",
+      "soloDps": 1767759.95,
+      "duoDps": 2353266.71,
+      "supportOwnDps": 3040219.42,
+      "deltaDps": 585506.76,
+      "ampPct": 33.12,
+      "totalContribPct": 205.1,
+      "dealerBuildId": "f2e28ed564264594908af797",
+      "supportBuildId": "ce4ae0a08e417ec172588b16",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_elise_rozelin_ce4ae0a0",
+      "dealerId": "elise",
+      "supportId": "rozelin",
+      "soloDps": 2911089.68,
+      "duoDps": 3855581.93,
+      "supportOwnDps": 3016109.82,
+      "deltaDps": 944492.25,
+      "ampPct": 32.44,
+      "totalContribPct": 136.05,
+      "dealerBuildId": "c958b2a97f39e5f5814f4513",
+      "supportBuildId": "ce4ae0a08e417ec172588b16",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_noah_rozelin_ce4ae0a0",
+      "dealerId": "noah",
+      "supportId": "rozelin",
+      "soloDps": 3135461.33,
+      "duoDps": 4092818.23,
+      "supportOwnDps": 3068695.11,
+      "deltaDps": 957356.9,
+      "ampPct": 30.53,
+      "totalContribPct": 128.4,
+      "dealerBuildId": "65363b49fd8d5dfc138b1bf6",
+      "supportBuildId": "ce4ae0a08e417ec172588b16",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_suu_rozelin_ce4ae0a0",
+      "dealerId": "suu",
+      "supportId": "rozelin",
+      "soloDps": 2814040.22,
+      "duoDps": 3620190.64,
+      "supportOwnDps": 4655461.79,
+      "deltaDps": 806150.43,
+      "ampPct": 28.65,
+      "totalContribPct": 194.08,
+      "dealerBuildId": "16fb201ba9e7de0814816dac",
+      "supportBuildId": "ce4ae0a08e417ec172588b16",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_eliarnes_rozelin_ce4ae0a0",
+      "dealerId": "eliarnes",
+      "supportId": "rozelin",
+      "soloDps": 4393476.74,
+      "duoDps": 5788756.19,
+      "supportOwnDps": 3042691.94,
+      "deltaDps": 1395279.44,
+      "ampPct": 31.76,
+      "totalContribPct": 101.01,
+      "dealerBuildId": "3bde27abc6c402d90fa329a9",
+      "supportBuildId": "ce4ae0a08e417ec172588b16",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_yuhaneul_rozelin_ce4ae0a0",
+      "dealerId": "yuhaneul",
+      "supportId": "rozelin",
+      "soloDps": 3077172.06,
+      "duoDps": 4102669.77,
+      "supportOwnDps": 3091797.97,
+      "deltaDps": 1025497.72,
+      "ampPct": 33.33,
+      "totalContribPct": 133.8,
+      "dealerBuildId": "bc9242d246fa9663387174f0",
+      "supportBuildId": "ce4ae0a08e417ec172588b16",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_lulu_rozelin_ce4ae0a0",
+      "dealerId": "lulu",
+      "supportId": "rozelin",
+      "soloDps": 2392909.34,
+      "duoDps": 3170732.33,
+      "supportOwnDps": 3029406.93,
+      "deltaDps": 777822.99,
+      "ampPct": 32.51,
+      "totalContribPct": 159.1,
+      "dealerBuildId": "1c917d24c713d35da4e50153",
+      "supportBuildId": "ce4ae0a08e417ec172588b16",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_edes_rozelin_ce4ae0a0",
+      "dealerId": "edes",
+      "supportId": "rozelin",
+      "soloDps": 1714688.19,
+      "duoDps": 2267210.98,
+      "supportOwnDps": 3061781.14,
+      "deltaDps": 552522.79,
+      "ampPct": 32.22,
+      "totalContribPct": 210.78,
+      "dealerBuildId": "610098e2a79a0d379af7994d",
+      "supportBuildId": "ce4ae0a08e417ec172588b16",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_ami_rozelin_ce4ae0a0",
+      "dealerId": "ami",
+      "supportId": "rozelin",
+      "soloDps": 4059958.74,
+      "duoDps": 4758435.21,
+      "supportOwnDps": 3106472.68,
+      "deltaDps": 698476.47,
+      "ampPct": 17.2,
+      "totalContribPct": 93.72,
+      "dealerBuildId": "aa7f20a6410a9af324fa4c4a",
+      "supportBuildId": "ce4ae0a08e417ec172588b16",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_goeunha_rozelin_ce4ae0a0",
+      "dealerId": "goeunha",
+      "supportId": "rozelin",
+      "soloDps": 2838493.12,
+      "duoDps": 3765603.72,
+      "supportOwnDps": 3062869.45,
+      "deltaDps": 927110.6,
+      "ampPct": 32.66,
+      "totalContribPct": 140.57,
+      "dealerBuildId": "2b6f83ebcf3e8d5363765066",
+      "supportBuildId": "ce4ae0a08e417ec172588b16",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_sia_rozelin_ce4ae0a0",
+      "dealerId": "sia",
+      "supportId": "rozelin",
+      "soloDps": 4648135.15,
+      "duoDps": 6583798.08,
+      "supportOwnDps": 3096760.97,
+      "deltaDps": 1935662.93,
+      "ampPct": 41.64,
+      "totalContribPct": 108.27,
+      "dealerBuildId": "9990e6ccbec5af01bcc8e434",
+      "supportBuildId": "ce4ae0a08e417ec172588b16",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_alice_rozelin_ce4ae0a0",
+      "dealerId": "alice",
+      "supportId": "rozelin",
+      "soloDps": 4440366.74,
+      "duoDps": 5841114.27,
+      "supportOwnDps": 3062783.97,
+      "deltaDps": 1400747.53,
+      "ampPct": 31.55,
+      "totalContribPct": 100.52,
+      "dealerBuildId": "3a5a3415324929880a94a0d1",
+      "supportBuildId": "ce4ae0a08e417ec172588b16",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_hayeon_rozelin_ce4ae0a0",
+      "dealerId": "hayeon",
+      "supportId": "rozelin",
+      "soloDps": 4398745.35,
+      "duoDps": 5264793.17,
+      "supportOwnDps": 3680744.09,
+      "deltaDps": 866047.82,
+      "ampPct": 19.69,
+      "totalContribPct": 103.37,
+      "dealerBuildId": "3c82a2b7620e377c1f1f154f",
+      "supportBuildId": "ce4ae0a08e417ec172588b16",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_estea_historie_895394e0",
+      "dealerId": "estea",
+      "supportId": "historie",
+      "soloDps": 2550566.97,
+      "duoDps": 3856894.21,
+      "supportOwnDps": 1544149.58,
+      "deltaDps": 1306327.24,
+      "ampPct": 51.22,
+      "totalContribPct": 111.76,
+      "dealerBuildId": "0a00f1e0285648c2e50f9964",
+      "supportBuildId": "895394e03ab00c956c511e2d",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_ruri_historie_895394e0",
+      "dealerId": "ruri",
+      "supportId": "historie",
+      "soloDps": 3023538.91,
+      "duoDps": 4860363.87,
+      "supportOwnDps": 1732488.08,
+      "deltaDps": 1836824.96,
+      "ampPct": 60.75,
+      "totalContribPct": 118.05,
+      "dealerBuildId": "ed9454a21af68ee8e3852360",
+      "supportBuildId": "895394e03ab00c956c511e2d",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_chloe_historie_895394e0",
+      "dealerId": "chloe",
+      "supportId": "historie",
+      "soloDps": 2933962.13,
+      "duoDps": 4858583.41,
+      "supportOwnDps": 1576392.64,
+      "deltaDps": 1924621.27,
+      "ampPct": 65.6,
+      "totalContribPct": 119.33,
+      "dealerBuildId": "4cab05f3d5a83585714f0426",
+      "supportBuildId": "895394e03ab00c956c511e2d",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_narang_historie_895394e0",
+      "dealerId": "narang",
+      "supportId": "historie",
+      "soloDps": 3214670.1,
+      "duoDps": 4796567.21,
+      "supportOwnDps": 1543558.72,
+      "deltaDps": 1581897.11,
+      "ampPct": 49.21,
+      "totalContribPct": 97.22,
+      "dealerBuildId": "0f057c260a6a19f389b221ad",
+      "supportBuildId": "895394e03ab00c956c511e2d",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_moyongseol_historie_895394e0",
+      "dealerId": "moyongseol",
+      "supportId": "historie",
+      "soloDps": 3069720.01,
+      "duoDps": 4871218.66,
+      "supportOwnDps": 1563190.73,
+      "deltaDps": 1801498.66,
+      "ampPct": 58.69,
+      "totalContribPct": 109.61,
+      "dealerBuildId": "8b254c5036b51a6db292d29a",
+      "supportBuildId": "895394e03ab00c956c511e2d",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_yuri_historie_895394e0",
+      "dealerId": "yuri",
+      "supportId": "historie",
+      "soloDps": 1969335.69,
+      "duoDps": 3243759.93,
+      "supportOwnDps": 1607386.23,
+      "deltaDps": 1274424.24,
+      "ampPct": 64.71,
+      "totalContribPct": 146.33,
+      "dealerBuildId": "25ddcc2a299304eef519e90a",
+      "supportBuildId": "895394e03ab00c956c511e2d",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_seodohee_historie_895394e0",
+      "dealerId": "seodohee",
+      "supportId": "historie",
+      "soloDps": 3840289.13,
+      "duoDps": 5219730.56,
+      "supportOwnDps": 1508084.78,
+      "deltaDps": 1379441.43,
+      "ampPct": 35.92,
+      "totalContribPct": 75.19,
+      "dealerBuildId": "dbfccf94a6d86f08ed306bf0",
+      "supportBuildId": "895394e03ab00c956c511e2d",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_dangnarin_historie_895394e0",
+      "dealerId": "dangnarin",
+      "supportId": "historie",
+      "soloDps": 2370512.14,
+      "duoDps": 4515157.38,
+      "supportOwnDps": 1570011.48,
+      "deltaDps": 2144645.23,
+      "ampPct": 90.47,
+      "totalContribPct": 156.7,
+      "dealerBuildId": "f3f8d051f6f094526f1c0453",
+      "supportBuildId": "895394e03ab00c956c511e2d",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_baekriyeon_historie_895394e0",
+      "dealerId": "baekriyeon",
+      "supportId": "historie",
+      "soloDps": 3495388.09,
+      "duoDps": 5462086.47,
+      "supportOwnDps": 1543033.72,
+      "deltaDps": 1966698.37,
+      "ampPct": 56.27,
+      "totalContribPct": 100.41,
+      "dealerBuildId": "a09687648d8c125d38ed6133",
+      "supportBuildId": "895394e03ab00c956c511e2d",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_ophelia_historie_895394e0",
+      "dealerId": "ophelia",
+      "supportId": "historie",
+      "soloDps": 2333991.87,
+      "duoDps": 3651972.94,
+      "supportOwnDps": 1604132.6,
+      "deltaDps": 1317981.07,
+      "ampPct": 56.47,
+      "totalContribPct": 125.2,
+      "dealerBuildId": "53403c955f2a9ed901156718",
+      "supportBuildId": "895394e03ab00c956c511e2d",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_citrina_historie_895394e0",
+      "dealerId": "citrina",
+      "supportId": "historie",
+      "soloDps": 1767759.95,
+      "duoDps": 3671461.03,
+      "supportOwnDps": 1612463.26,
+      "deltaDps": 1903701.08,
+      "ampPct": 107.69,
+      "totalContribPct": 198.91,
+      "dealerBuildId": "f2e28ed564264594908af797",
+      "supportBuildId": "895394e03ab00c956c511e2d",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_elise_historie_895394e0",
+      "dealerId": "elise",
+      "supportId": "historie",
+      "soloDps": 2911089.68,
+      "duoDps": 4329669.48,
+      "supportOwnDps": 1529876.34,
+      "deltaDps": 1418579.8,
+      "ampPct": 48.73,
+      "totalContribPct": 101.28,
+      "dealerBuildId": "c958b2a97f39e5f5814f4513",
+      "supportBuildId": "895394e03ab00c956c511e2d",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_noah_historie_895394e0",
+      "dealerId": "noah",
+      "supportId": "historie",
+      "soloDps": 3135461.33,
+      "duoDps": 4053173.21,
+      "supportOwnDps": 1538383.47,
+      "deltaDps": 917711.87,
+      "ampPct": 29.27,
+      "totalContribPct": 78.33,
+      "dealerBuildId": "65363b49fd8d5dfc138b1bf6",
+      "supportBuildId": "895394e03ab00c956c511e2d",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_suu_historie_895394e0",
+      "dealerId": "suu",
+      "supportId": "historie",
+      "soloDps": 2814040.22,
+      "duoDps": 6411954.24,
+      "supportOwnDps": 2534806.27,
+      "deltaDps": 3597914.02,
+      "ampPct": 127.86,
+      "totalContribPct": 217.93,
+      "dealerBuildId": "16fb201ba9e7de0814816dac",
+      "supportBuildId": "895394e03ab00c956c511e2d",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_eliarnes_historie_895394e0",
+      "dealerId": "eliarnes",
+      "supportId": "historie",
+      "soloDps": 4393476.74,
+      "duoDps": 7366278.94,
+      "supportOwnDps": 1563678.76,
+      "deltaDps": 2972802.2,
+      "ampPct": 67.66,
+      "totalContribPct": 103.25,
+      "dealerBuildId": "3bde27abc6c402d90fa329a9",
+      "supportBuildId": "895394e03ab00c956c511e2d",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_yuhaneul_historie_895394e0",
+      "dealerId": "yuhaneul",
+      "supportId": "historie",
+      "soloDps": 3077172.06,
+      "duoDps": 3955506.18,
+      "supportOwnDps": 1548356.53,
+      "deltaDps": 878334.12,
+      "ampPct": 28.54,
+      "totalContribPct": 78.86,
+      "dealerBuildId": "bc9242d246fa9663387174f0",
+      "supportBuildId": "895394e03ab00c956c511e2d",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_lulu_historie_895394e0",
+      "dealerId": "lulu",
+      "supportId": "historie",
+      "soloDps": 2392909.34,
+      "duoDps": 4100633.21,
+      "supportOwnDps": 1558610.11,
+      "deltaDps": 1707723.87,
+      "ampPct": 71.37,
+      "totalContribPct": 136.5,
+      "dealerBuildId": "1c917d24c713d35da4e50153",
+      "supportBuildId": "895394e03ab00c956c511e2d",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_edes_historie_895394e0",
+      "dealerId": "edes",
+      "supportId": "historie",
+      "soloDps": 1714688.19,
+      "duoDps": 2809396.91,
+      "supportOwnDps": 1592938.48,
+      "deltaDps": 1094708.72,
+      "ampPct": 63.84,
+      "totalContribPct": 156.74,
+      "dealerBuildId": "610098e2a79a0d379af7994d",
+      "supportBuildId": "895394e03ab00c956c511e2d",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_ami_historie_895394e0",
+      "dealerId": "ami",
+      "supportId": "historie",
+      "soloDps": 4059958.74,
+      "duoDps": 5228978.99,
+      "supportOwnDps": 1611748.41,
+      "deltaDps": 1169020.26,
+      "ampPct": 28.79,
+      "totalContribPct": 68.49,
+      "dealerBuildId": "aa7f20a6410a9af324fa4c4a",
+      "supportBuildId": "895394e03ab00c956c511e2d",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_goeunha_historie_895394e0",
+      "dealerId": "goeunha",
+      "supportId": "historie",
+      "soloDps": 2838493.12,
+      "duoDps": 4466129.31,
+      "supportOwnDps": 1543814.03,
+      "deltaDps": 1627636.19,
+      "ampPct": 57.34,
+      "totalContribPct": 111.73,
+      "dealerBuildId": "2b6f83ebcf3e8d5363765066",
+      "supportBuildId": "895394e03ab00c956c511e2d",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_sia_historie_895394e0",
+      "dealerId": "sia",
+      "supportId": "historie",
+      "soloDps": 4648135.15,
+      "duoDps": 8588511.75,
+      "supportOwnDps": 1617953.17,
+      "deltaDps": 3940376.6,
+      "ampPct": 84.77,
+      "totalContribPct": 119.58,
+      "dealerBuildId": "9990e6ccbec5af01bcc8e434",
+      "supportBuildId": "895394e03ab00c956c511e2d",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_alice_historie_895394e0",
+      "dealerId": "alice",
+      "supportId": "historie",
+      "soloDps": 4440366.74,
+      "duoDps": 6245302.14,
+      "supportOwnDps": 1592745.58,
+      "deltaDps": 1804935.4,
+      "ampPct": 40.65,
+      "totalContribPct": 76.52,
+      "dealerBuildId": "3a5a3415324929880a94a0d1",
+      "supportBuildId": "895394e03ab00c956c511e2d",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_hayeon_historie_895394e0",
+      "dealerId": "hayeon",
+      "supportId": "historie",
+      "soloDps": 4398745.35,
+      "duoDps": 6724650.22,
+      "supportOwnDps": 1871769.35,
+      "deltaDps": 2325904.87,
+      "ampPct": 52.88,
+      "totalContribPct": 95.43,
+      "dealerBuildId": "3c82a2b7620e377c1f1f154f",
+      "supportBuildId": "895394e03ab00c956c511e2d",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_estea_cecilia_21b6990b",
+      "dealerId": "estea",
+      "supportId": "cecilia",
+      "soloDps": 2550566.97,
+      "duoDps": 3528332.22,
+      "supportOwnDps": 1918991.98,
+      "deltaDps": 977765.24,
+      "ampPct": 38.34,
+      "totalContribPct": 113.57,
+      "dealerBuildId": "0a00f1e0285648c2e50f9964",
+      "supportBuildId": "21b6990b879dc20404f12b18",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_ruri_cecilia_21b6990b",
+      "dealerId": "ruri",
+      "supportId": "cecilia",
+      "soloDps": 3023538.91,
+      "duoDps": 3904259.58,
+      "supportOwnDps": 1884034.49,
+      "deltaDps": 880720.67,
+      "ampPct": 29.13,
+      "totalContribPct": 91.44,
+      "dealerBuildId": "ed9454a21af68ee8e3852360",
+      "supportBuildId": "21b6990b879dc20404f12b18",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_chloe_cecilia_21b6990b",
+      "dealerId": "chloe",
+      "supportId": "cecilia",
+      "soloDps": 2933962.13,
+      "duoDps": 4162835.4,
+      "supportOwnDps": 1902934.6,
+      "deltaDps": 1228873.27,
+      "ampPct": 41.88,
+      "totalContribPct": 106.74,
+      "dealerBuildId": "4cab05f3d5a83585714f0426",
+      "supportBuildId": "21b6990b879dc20404f12b18",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_narang_cecilia_21b6990b",
+      "dealerId": "narang",
+      "supportId": "cecilia",
+      "soloDps": 3214670.1,
+      "duoDps": 4463045.81,
+      "supportOwnDps": 1939076.78,
+      "deltaDps": 1248375.71,
+      "ampPct": 38.83,
+      "totalContribPct": 99.15,
+      "dealerBuildId": "0f057c260a6a19f389b221ad",
+      "supportBuildId": "21b6990b879dc20404f12b18",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_moyongseol_cecilia_21b6990b",
+      "dealerId": "moyongseol",
+      "supportId": "cecilia",
+      "soloDps": 3069720.01,
+      "duoDps": 4347846.55,
+      "supportOwnDps": 1925327.83,
+      "deltaDps": 1278126.54,
+      "ampPct": 41.64,
+      "totalContribPct": 104.36,
+      "dealerBuildId": "8b254c5036b51a6db292d29a",
+      "supportBuildId": "21b6990b879dc20404f12b18",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_yuri_cecilia_21b6990b",
+      "dealerId": "yuri",
+      "supportId": "cecilia",
+      "soloDps": 1969335.69,
+      "duoDps": 2784401.06,
+      "supportOwnDps": 1902426.33,
+      "deltaDps": 815065.37,
+      "ampPct": 41.39,
+      "totalContribPct": 137.99,
+      "dealerBuildId": "25ddcc2a299304eef519e90a",
+      "supportBuildId": "21b6990b879dc20404f12b18",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_seodohee_cecilia_21b6990b",
+      "dealerId": "seodohee",
+      "supportId": "cecilia",
+      "soloDps": 3840289.13,
+      "duoDps": 5122739.38,
+      "supportOwnDps": 1859844.32,
+      "deltaDps": 1282450.24,
+      "ampPct": 33.39,
+      "totalContribPct": 81.82,
+      "dealerBuildId": "dbfccf94a6d86f08ed306bf0",
+      "supportBuildId": "21b6990b879dc20404f12b18",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_dangnarin_cecilia_21b6990b",
+      "dealerId": "dangnarin",
+      "supportId": "cecilia",
+      "soloDps": 2370512.14,
+      "duoDps": 3072219.63,
+      "supportOwnDps": 1934567.4,
+      "deltaDps": 701707.48,
+      "ampPct": 29.6,
+      "totalContribPct": 111.21,
+      "dealerBuildId": "f3f8d051f6f094526f1c0453",
+      "supportBuildId": "21b6990b879dc20404f12b18",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_baekriyeon_cecilia_21b6990b",
+      "dealerId": "baekriyeon",
+      "supportId": "cecilia",
+      "soloDps": 3495388.09,
+      "duoDps": 4744370.58,
+      "supportOwnDps": 1895968.43,
+      "deltaDps": 1248982.48,
+      "ampPct": 35.73,
+      "totalContribPct": 89.97,
+      "dealerBuildId": "a09687648d8c125d38ed6133",
+      "supportBuildId": "21b6990b879dc20404f12b18",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_ophelia_cecilia_21b6990b",
+      "dealerId": "ophelia",
+      "supportId": "cecilia",
+      "soloDps": 2333991.87,
+      "duoDps": 2832997.59,
+      "supportOwnDps": 1933790.23,
+      "deltaDps": 499005.73,
+      "ampPct": 21.38,
+      "totalContribPct": 104.23,
+      "dealerBuildId": "53403c955f2a9ed901156718",
+      "supportBuildId": "21b6990b879dc20404f12b18",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_citrina_cecilia_21b6990b",
+      "dealerId": "citrina",
+      "supportId": "cecilia",
+      "soloDps": 1767759.95,
+      "duoDps": 2498886.41,
+      "supportOwnDps": 1946783.83,
+      "deltaDps": 731126.46,
+      "ampPct": 41.36,
+      "totalContribPct": 151.49,
+      "dealerBuildId": "f2e28ed564264594908af797",
+      "supportBuildId": "21b6990b879dc20404f12b18",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_elise_cecilia_21b6990b",
+      "dealerId": "elise",
+      "supportId": "cecilia",
+      "soloDps": 2911089.68,
+      "duoDps": 3768350.18,
+      "supportOwnDps": 1878200.5,
+      "deltaDps": 857260.51,
+      "ampPct": 29.45,
+      "totalContribPct": 93.97,
+      "dealerBuildId": "c958b2a97f39e5f5814f4513",
+      "supportBuildId": "21b6990b879dc20404f12b18",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_noah_cecilia_21b6990b",
+      "dealerId": "noah",
+      "supportId": "cecilia",
+      "soloDps": 3135461.33,
+      "duoDps": 4050011.96,
+      "supportOwnDps": 1898669.96,
+      "deltaDps": 914550.62,
+      "ampPct": 29.17,
+      "totalContribPct": 89.72,
+      "dealerBuildId": "65363b49fd8d5dfc138b1bf6",
+      "supportBuildId": "21b6990b879dc20404f12b18",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_suu_cecilia_21b6990b",
+      "dealerId": "suu",
+      "supportId": "cecilia",
+      "soloDps": 2814040.22,
+      "duoDps": 3415736.17,
+      "supportOwnDps": 2669401.5,
+      "deltaDps": 601695.96,
+      "ampPct": 21.38,
+      "totalContribPct": 116.24,
+      "dealerBuildId": "16fb201ba9e7de0814816dac",
+      "supportBuildId": "21b6990b879dc20404f12b18",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_eliarnes_cecilia_21b6990b",
+      "dealerId": "eliarnes",
+      "supportId": "cecilia",
+      "soloDps": 4393476.74,
+      "duoDps": 6202599.55,
+      "supportOwnDps": 1887580.46,
+      "deltaDps": 1809122.81,
+      "ampPct": 41.18,
+      "totalContribPct": 84.14,
+      "dealerBuildId": "3bde27abc6c402d90fa329a9",
+      "supportBuildId": "21b6990b879dc20404f12b18",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_yuhaneul_cecilia_21b6990b",
+      "dealerId": "yuhaneul",
+      "supportId": "cecilia",
+      "soloDps": 3077172.06,
+      "duoDps": 4490900.96,
+      "supportOwnDps": 1958445.91,
+      "deltaDps": 1413728.9,
+      "ampPct": 45.94,
+      "totalContribPct": 109.59,
+      "dealerBuildId": "bc9242d246fa9663387174f0",
+      "supportBuildId": "21b6990b879dc20404f12b18",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_lulu_cecilia_21b6990b",
+      "dealerId": "lulu",
+      "supportId": "cecilia",
+      "soloDps": 2392909.34,
+      "duoDps": 3080802.27,
+      "supportOwnDps": 1928878.25,
+      "deltaDps": 687892.93,
+      "ampPct": 28.75,
+      "totalContribPct": 109.36,
+      "dealerBuildId": "1c917d24c713d35da4e50153",
+      "supportBuildId": "21b6990b879dc20404f12b18",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_edes_cecilia_21b6990b",
+      "dealerId": "edes",
+      "supportId": "cecilia",
+      "soloDps": 1714688.19,
+      "duoDps": 2245830.71,
+      "supportOwnDps": 1905332.59,
+      "deltaDps": 531142.52,
+      "ampPct": 30.98,
+      "totalContribPct": 142.09,
+      "dealerBuildId": "610098e2a79a0d379af7994d",
+      "supportBuildId": "21b6990b879dc20404f12b18",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_ami_cecilia_21b6990b",
+      "dealerId": "ami",
+      "supportId": "cecilia",
+      "soloDps": 4059958.74,
+      "duoDps": 5483987.63,
+      "supportOwnDps": 2065419.49,
+      "deltaDps": 1424028.89,
+      "ampPct": 35.07,
+      "totalContribPct": 85.95,
+      "dealerBuildId": "aa7f20a6410a9af324fa4c4a",
+      "supportBuildId": "21b6990b879dc20404f12b18",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_goeunha_cecilia_21b6990b",
+      "dealerId": "goeunha",
+      "supportId": "cecilia",
+      "soloDps": 2838493.12,
+      "duoDps": 4079000.88,
+      "supportOwnDps": 1905670.43,
+      "deltaDps": 1240507.76,
+      "ampPct": 43.7,
+      "totalContribPct": 110.84,
+      "dealerBuildId": "2b6f83ebcf3e8d5363765066",
+      "supportBuildId": "21b6990b879dc20404f12b18",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_sia_cecilia_21b6990b",
+      "dealerId": "sia",
+      "supportId": "cecilia",
+      "soloDps": 4648135.15,
+      "duoDps": 6197411.89,
+      "supportOwnDps": 1914787.18,
+      "deltaDps": 1549276.74,
+      "ampPct": 33.33,
+      "totalContribPct": 74.53,
+      "dealerBuildId": "9990e6ccbec5af01bcc8e434",
+      "supportBuildId": "21b6990b879dc20404f12b18",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_alice_cecilia_21b6990b",
+      "dealerId": "alice",
+      "supportId": "cecilia",
+      "soloDps": 4440366.74,
+      "duoDps": 5654914.06,
+      "supportOwnDps": 1931654.3,
+      "deltaDps": 1214547.32,
+      "ampPct": 27.35,
+      "totalContribPct": 70.85,
+      "dealerBuildId": "3a5a3415324929880a94a0d1",
+      "supportBuildId": "21b6990b879dc20404f12b18",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_hayeon_cecilia_21b6990b",
+      "dealerId": "hayeon",
+      "supportId": "cecilia",
+      "soloDps": 4398745.35,
+      "duoDps": 6186257.19,
+      "supportOwnDps": 2416294.02,
+      "deltaDps": 1787511.84,
+      "ampPct": 40.64,
+      "totalContribPct": 95.57,
+      "dealerBuildId": "3c82a2b7620e377c1f1f154f",
+      "supportBuildId": "21b6990b879dc20404f12b18",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_estea_pina_c1a4ba67",
+      "dealerId": "estea",
+      "supportId": "pina",
+      "soloDps": 2550566.97,
+      "duoDps": 2822635.22,
+      "supportOwnDps": 2350581.69,
+      "deltaDps": 272068.25,
+      "ampPct": 10.67,
+      "totalContribPct": 102.83,
+      "dealerBuildId": "0a00f1e0285648c2e50f9964",
+      "supportBuildId": "c1a4ba677c7d6ddd33abaee3",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_ruri_pina_c1a4ba67",
+      "dealerId": "ruri",
+      "supportId": "pina",
+      "soloDps": 3023538.91,
+      "duoDps": 3890898.66,
+      "supportOwnDps": 2437652.79,
+      "deltaDps": 867359.75,
+      "ampPct": 28.69,
+      "totalContribPct": 109.31,
+      "dealerBuildId": "ed9454a21af68ee8e3852360",
+      "supportBuildId": "c1a4ba677c7d6ddd33abaee3",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_chloe_pina_c1a4ba67",
+      "dealerId": "chloe",
+      "supportId": "pina",
+      "soloDps": 2933962.13,
+      "duoDps": 3340705.08,
+      "supportOwnDps": 2371634.93,
+      "deltaDps": 406742.94,
+      "ampPct": 13.86,
+      "totalContribPct": 94.7,
+      "dealerBuildId": "4cab05f3d5a83585714f0426",
+      "supportBuildId": "c1a4ba677c7d6ddd33abaee3",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_narang_pina_c1a4ba67",
+      "dealerId": "narang",
+      "supportId": "pina",
+      "soloDps": 3214670.1,
+      "duoDps": 3594232.76,
+      "supportOwnDps": 2349886.72,
+      "deltaDps": 379562.66,
+      "ampPct": 11.81,
+      "totalContribPct": 84.91,
+      "dealerBuildId": "0f057c260a6a19f389b221ad",
+      "supportBuildId": "c1a4ba677c7d6ddd33abaee3",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_moyongseol_pina_c1a4ba67",
+      "dealerId": "moyongseol",
+      "supportId": "pina",
+      "soloDps": 3069720.01,
+      "duoDps": 3365104.13,
+      "supportOwnDps": 2359206.46,
+      "deltaDps": 295384.12,
+      "ampPct": 9.62,
+      "totalContribPct": 86.48,
+      "dealerBuildId": "8b254c5036b51a6db292d29a",
+      "supportBuildId": "c1a4ba677c7d6ddd33abaee3",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_yuri_pina_c1a4ba67",
+      "dealerId": "yuri",
+      "supportId": "pina",
+      "soloDps": 1969335.69,
+      "duoDps": 2622051.26,
+      "supportOwnDps": 2361404.82,
+      "deltaDps": 652715.56,
+      "ampPct": 33.14,
+      "totalContribPct": 153.05,
+      "dealerBuildId": "25ddcc2a299304eef519e90a",
+      "supportBuildId": "c1a4ba677c7d6ddd33abaee3",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_seodohee_pina_c1a4ba67",
+      "dealerId": "seodohee",
+      "supportId": "pina",
+      "soloDps": 3840289.13,
+      "duoDps": 5175076.98,
+      "supportOwnDps": 2370490.11,
+      "deltaDps": 1334787.84,
+      "ampPct": 34.76,
+      "totalContribPct": 96.48,
+      "dealerBuildId": "dbfccf94a6d86f08ed306bf0",
+      "supportBuildId": "c1a4ba677c7d6ddd33abaee3",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_dangnarin_pina_c1a4ba67",
+      "dealerId": "dangnarin",
+      "supportId": "pina",
+      "soloDps": 2370512.14,
+      "duoDps": 2635023.13,
+      "supportOwnDps": 2395183.02,
+      "deltaDps": 264510.99,
+      "ampPct": 11.16,
+      "totalContribPct": 112.2,
+      "dealerBuildId": "f3f8d051f6f094526f1c0453",
+      "supportBuildId": "c1a4ba677c7d6ddd33abaee3",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_baekriyeon_pina_c1a4ba67",
+      "dealerId": "baekriyeon",
+      "supportId": "pina",
+      "soloDps": 3495388.09,
+      "duoDps": 4313919.52,
+      "supportOwnDps": 2335147.62,
+      "deltaDps": 818531.43,
+      "ampPct": 23.42,
+      "totalContribPct": 90.22,
+      "dealerBuildId": "a09687648d8c125d38ed6133",
+      "supportBuildId": "c1a4ba677c7d6ddd33abaee3",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_ophelia_pina_c1a4ba67",
+      "dealerId": "ophelia",
+      "supportId": "pina",
+      "soloDps": 2333991.87,
+      "duoDps": 2662161.26,
+      "supportOwnDps": 2381904.94,
+      "deltaDps": 328169.39,
+      "ampPct": 14.06,
+      "totalContribPct": 116.11,
+      "dealerBuildId": "53403c955f2a9ed901156718",
+      "supportBuildId": "c1a4ba677c7d6ddd33abaee3",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_citrina_pina_c1a4ba67",
+      "dealerId": "citrina",
+      "supportId": "pina",
+      "soloDps": 1767759.95,
+      "duoDps": 2039871.66,
+      "supportOwnDps": 2380060.36,
+      "deltaDps": 272111.71,
+      "ampPct": 15.39,
+      "totalContribPct": 150.03,
+      "dealerBuildId": "f2e28ed564264594908af797",
+      "supportBuildId": "c1a4ba677c7d6ddd33abaee3",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_elise_pina_c1a4ba67",
+      "dealerId": "elise",
+      "supportId": "pina",
+      "soloDps": 2911089.68,
+      "duoDps": 3271086.72,
+      "supportOwnDps": 2338170.44,
+      "deltaDps": 359997.04,
+      "ampPct": 12.37,
+      "totalContribPct": 92.69,
+      "dealerBuildId": "c958b2a97f39e5f5814f4513",
+      "supportBuildId": "c1a4ba677c7d6ddd33abaee3",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_noah_pina_c1a4ba67",
+      "dealerId": "noah",
+      "supportId": "pina",
+      "soloDps": 3135461.33,
+      "duoDps": 3509930.66,
+      "supportOwnDps": 2344185.46,
+      "deltaDps": 374469.32,
+      "ampPct": 11.94,
+      "totalContribPct": 86.71,
+      "dealerBuildId": "65363b49fd8d5dfc138b1bf6",
+      "supportBuildId": "c1a4ba677c7d6ddd33abaee3",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_suu_pina_c1a4ba67",
+      "dealerId": "suu",
+      "supportId": "pina",
+      "soloDps": 2814040.22,
+      "duoDps": 3363890.49,
+      "supportOwnDps": 3528578.51,
+      "deltaDps": 549850.27,
+      "ampPct": 19.54,
+      "totalContribPct": 144.93,
+      "dealerBuildId": "16fb201ba9e7de0814816dac",
+      "supportBuildId": "c1a4ba677c7d6ddd33abaee3",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_eliarnes_pina_c1a4ba67",
+      "dealerId": "eliarnes",
+      "supportId": "pina",
+      "soloDps": 4393476.74,
+      "duoDps": 4938817.93,
+      "supportOwnDps": 2343465.96,
+      "deltaDps": 545341.19,
+      "ampPct": 12.41,
+      "totalContribPct": 65.75,
+      "dealerBuildId": "3bde27abc6c402d90fa329a9",
+      "supportBuildId": "c1a4ba677c7d6ddd33abaee3",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_yuhaneul_pina_c1a4ba67",
+      "dealerId": "yuhaneul",
+      "supportId": "pina",
+      "soloDps": 3077172.06,
+      "duoDps": 3498953.96,
+      "supportOwnDps": 2359682.36,
+      "deltaDps": 421781.91,
+      "ampPct": 13.71,
+      "totalContribPct": 90.39,
+      "dealerBuildId": "bc9242d246fa9663387174f0",
+      "supportBuildId": "c1a4ba677c7d6ddd33abaee3",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_lulu_pina_c1a4ba67",
+      "dealerId": "lulu",
+      "supportId": "pina",
+      "soloDps": 2392909.34,
+      "duoDps": 2736349.11,
+      "supportOwnDps": 2351922.53,
+      "deltaDps": 343439.77,
+      "ampPct": 14.35,
+      "totalContribPct": 112.64,
+      "dealerBuildId": "1c917d24c713d35da4e50153",
+      "supportBuildId": "c1a4ba677c7d6ddd33abaee3",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_edes_pina_c1a4ba67",
+      "dealerId": "edes",
+      "supportId": "pina",
+      "soloDps": 1714688.19,
+      "duoDps": 2317472.29,
+      "supportOwnDps": 2367932.73,
+      "deltaDps": 602784.11,
+      "ampPct": 35.15,
+      "totalContribPct": 173.25,
+      "dealerBuildId": "610098e2a79a0d379af7994d",
+      "supportBuildId": "c1a4ba677c7d6ddd33abaee3",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_ami_pina_c1a4ba67",
+      "dealerId": "ami",
+      "supportId": "pina",
+      "soloDps": 4059958.74,
+      "duoDps": 4254968.58,
+      "supportOwnDps": 2362615.02,
+      "deltaDps": 195009.84,
+      "ampPct": 4.8,
+      "totalContribPct": 63,
+      "dealerBuildId": "aa7f20a6410a9af324fa4c4a",
+      "supportBuildId": "c1a4ba677c7d6ddd33abaee3",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_goeunha_pina_c1a4ba67",
+      "dealerId": "goeunha",
+      "supportId": "pina",
+      "soloDps": 2838493.12,
+      "duoDps": 3800414.85,
+      "supportOwnDps": 2355572.15,
+      "deltaDps": 961921.73,
+      "ampPct": 33.89,
+      "totalContribPct": 116.88,
+      "dealerBuildId": "2b6f83ebcf3e8d5363765066",
+      "supportBuildId": "c1a4ba677c7d6ddd33abaee3",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_sia_pina_c1a4ba67",
+      "dealerId": "sia",
+      "supportId": "pina",
+      "soloDps": 4648135.15,
+      "duoDps": 5296566.4,
+      "supportOwnDps": 2353857.71,
+      "deltaDps": 648431.25,
+      "ampPct": 13.95,
+      "totalContribPct": 64.59,
+      "dealerBuildId": "9990e6ccbec5af01bcc8e434",
+      "supportBuildId": "c1a4ba677c7d6ddd33abaee3",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_alice_pina_c1a4ba67",
+      "dealerId": "alice",
+      "supportId": "pina",
+      "soloDps": 4440366.74,
+      "duoDps": 4983004.92,
+      "supportOwnDps": 2367053.53,
+      "deltaDps": 542638.18,
+      "ampPct": 12.22,
+      "totalContribPct": 65.53,
+      "dealerBuildId": "3a5a3415324929880a94a0d1",
+      "supportBuildId": "c1a4ba677c7d6ddd33abaee3",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_hayeon_pina_c1a4ba67",
+      "dealerId": "hayeon",
+      "supportId": "pina",
+      "soloDps": 4398745.35,
+      "duoDps": 5264675.57,
+      "supportOwnDps": 2605823.61,
+      "deltaDps": 865930.22,
+      "ampPct": 19.69,
+      "totalContribPct": 78.93,
+      "dealerBuildId": "3c82a2b7620e377c1f1f154f",
+      "supportBuildId": "c1a4ba677c7d6ddd33abaee3",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_estea_luna_899e9d4d",
+      "dealerId": "estea",
+      "supportId": "luna",
+      "soloDps": 2550566.97,
+      "duoDps": 2821639.49,
+      "supportOwnDps": 2405968.25,
+      "deltaDps": 271072.52,
+      "ampPct": 10.63,
+      "totalContribPct": 104.96,
+      "dealerBuildId": "0a00f1e0285648c2e50f9964",
+      "supportBuildId": "899e9d4d1981999fc817c057",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_ruri_luna_899e9d4d",
+      "dealerId": "ruri",
+      "supportId": "luna",
+      "soloDps": 3023538.91,
+      "duoDps": 3374963.31,
+      "supportOwnDps": 2517683.93,
+      "deltaDps": 351424.4,
+      "ampPct": 11.62,
+      "totalContribPct": 94.89,
+      "dealerBuildId": "ed9454a21af68ee8e3852360",
+      "supportBuildId": "899e9d4d1981999fc817c057",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_chloe_luna_899e9d4d",
+      "dealerId": "chloe",
+      "supportId": "luna",
+      "soloDps": 2933962.13,
+      "duoDps": 3459278.34,
+      "supportOwnDps": 2447157.31,
+      "deltaDps": 525316.21,
+      "ampPct": 17.9,
+      "totalContribPct": 101.31,
+      "dealerBuildId": "4cab05f3d5a83585714f0426",
+      "supportBuildId": "899e9d4d1981999fc817c057",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_narang_luna_899e9d4d",
+      "dealerId": "narang",
+      "supportId": "luna",
+      "soloDps": 3214670.1,
+      "duoDps": 3617456.88,
+      "supportOwnDps": 2422022.32,
+      "deltaDps": 402786.78,
+      "ampPct": 12.53,
+      "totalContribPct": 87.87,
+      "dealerBuildId": "0f057c260a6a19f389b221ad",
+      "supportBuildId": "899e9d4d1981999fc817c057",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_moyongseol_luna_899e9d4d",
+      "dealerId": "moyongseol",
+      "supportId": "luna",
+      "soloDps": 3069720.01,
+      "duoDps": 3709336.78,
+      "supportOwnDps": 2396312.04,
+      "deltaDps": 639616.78,
+      "ampPct": 20.84,
+      "totalContribPct": 98.9,
+      "dealerBuildId": "8b254c5036b51a6db292d29a",
+      "supportBuildId": "899e9d4d1981999fc817c057",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_yuri_luna_899e9d4d",
+      "dealerId": "yuri",
+      "supportId": "luna",
+      "soloDps": 1969335.69,
+      "duoDps": 2209059.59,
+      "supportOwnDps": 2429747.01,
+      "deltaDps": 239723.9,
+      "ampPct": 12.17,
+      "totalContribPct": 135.55,
+      "dealerBuildId": "25ddcc2a299304eef519e90a",
+      "supportBuildId": "899e9d4d1981999fc817c057",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_seodohee_luna_899e9d4d",
+      "dealerId": "seodohee",
+      "supportId": "luna",
+      "soloDps": 3840289.13,
+      "duoDps": 4378541.78,
+      "supportOwnDps": 2379490.53,
+      "deltaDps": 538252.65,
+      "ampPct": 14.02,
+      "totalContribPct": 75.98,
+      "dealerBuildId": "dbfccf94a6d86f08ed306bf0",
+      "supportBuildId": "899e9d4d1981999fc817c057",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_dangnarin_luna_899e9d4d",
+      "dealerId": "dangnarin",
+      "supportId": "luna",
+      "soloDps": 2370512.14,
+      "duoDps": 2641951.32,
+      "supportOwnDps": 2432174.32,
+      "deltaDps": 271439.18,
+      "ampPct": 11.45,
+      "totalContribPct": 114.05,
+      "dealerBuildId": "f3f8d051f6f094526f1c0453",
+      "supportBuildId": "899e9d4d1981999fc817c057",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_baekriyeon_luna_899e9d4d",
+      "dealerId": "baekriyeon",
+      "supportId": "luna",
+      "soloDps": 3495388.09,
+      "duoDps": 3901850.43,
+      "supportOwnDps": 2415474.27,
+      "deltaDps": 406462.33,
+      "ampPct": 11.63,
+      "totalContribPct": 80.73,
+      "dealerBuildId": "a09687648d8c125d38ed6133",
+      "supportBuildId": "899e9d4d1981999fc817c057",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_ophelia_luna_899e9d4d",
+      "dealerId": "ophelia",
+      "supportId": "luna",
+      "soloDps": 2333991.87,
+      "duoDps": 2642262.97,
+      "supportOwnDps": 2439758.67,
+      "deltaDps": 308271.1,
+      "ampPct": 13.21,
+      "totalContribPct": 117.74,
+      "dealerBuildId": "53403c955f2a9ed901156718",
+      "supportBuildId": "899e9d4d1981999fc817c057",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_citrina_luna_899e9d4d",
+      "dealerId": "citrina",
+      "supportId": "luna",
+      "soloDps": 1767759.95,
+      "duoDps": 1995235.27,
+      "supportOwnDps": 2433129.4,
+      "deltaDps": 227475.32,
+      "ampPct": 12.87,
+      "totalContribPct": 150.51,
+      "dealerBuildId": "f2e28ed564264594908af797",
+      "supportBuildId": "899e9d4d1981999fc817c057",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_elise_luna_899e9d4d",
+      "dealerId": "elise",
+      "supportId": "luna",
+      "soloDps": 2911089.68,
+      "duoDps": 3428644.77,
+      "supportOwnDps": 2405666.14,
+      "deltaDps": 517555.09,
+      "ampPct": 17.78,
+      "totalContribPct": 100.42,
+      "dealerBuildId": "c958b2a97f39e5f5814f4513",
+      "supportBuildId": "899e9d4d1981999fc817c057",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_noah_luna_899e9d4d",
+      "dealerId": "noah",
+      "supportId": "luna",
+      "soloDps": 3135461.33,
+      "duoDps": 3465687.81,
+      "supportOwnDps": 2425219.55,
+      "deltaDps": 330226.47,
+      "ampPct": 10.53,
+      "totalContribPct": 87.88,
+      "dealerBuildId": "65363b49fd8d5dfc138b1bf6",
+      "supportBuildId": "899e9d4d1981999fc817c057",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_suu_luna_899e9d4d",
+      "dealerId": "suu",
+      "supportId": "luna",
+      "soloDps": 2814040.22,
+      "duoDps": 3127931.41,
+      "supportOwnDps": 3672709.33,
+      "deltaDps": 313891.19,
+      "ampPct": 11.15,
+      "totalContribPct": 141.67,
+      "dealerBuildId": "16fb201ba9e7de0814816dac",
+      "supportBuildId": "899e9d4d1981999fc817c057",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_eliarnes_luna_899e9d4d",
+      "dealerId": "eliarnes",
+      "supportId": "luna",
+      "soloDps": 4393476.74,
+      "duoDps": 5256711.87,
+      "supportOwnDps": 2414599.29,
+      "deltaDps": 863235.13,
+      "ampPct": 19.65,
+      "totalContribPct": 74.61,
+      "dealerBuildId": "3bde27abc6c402d90fa329a9",
+      "supportBuildId": "899e9d4d1981999fc817c057",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_yuhaneul_luna_899e9d4d",
+      "dealerId": "yuhaneul",
+      "supportId": "luna",
+      "soloDps": 3077172.06,
+      "duoDps": 3414729.96,
+      "supportOwnDps": 2438899.35,
+      "deltaDps": 337557.9,
+      "ampPct": 10.97,
+      "totalContribPct": 90.23,
+      "dealerBuildId": "bc9242d246fa9663387174f0",
+      "supportBuildId": "899e9d4d1981999fc817c057",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_lulu_luna_899e9d4d",
+      "dealerId": "lulu",
+      "supportId": "luna",
+      "soloDps": 2392909.34,
+      "duoDps": 2715938.39,
+      "supportOwnDps": 2420899.16,
+      "deltaDps": 323029.05,
+      "ampPct": 13.5,
+      "totalContribPct": 114.67,
+      "dealerBuildId": "1c917d24c713d35da4e50153",
+      "supportBuildId": "899e9d4d1981999fc817c057",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_edes_luna_899e9d4d",
+      "dealerId": "edes",
+      "supportId": "luna",
+      "soloDps": 1714688.19,
+      "duoDps": 1918397.73,
+      "supportOwnDps": 2435878.83,
+      "deltaDps": 203709.54,
+      "ampPct": 11.88,
+      "totalContribPct": 153.94,
+      "dealerBuildId": "610098e2a79a0d379af7994d",
+      "supportBuildId": "899e9d4d1981999fc817c057",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_ami_luna_899e9d4d",
+      "dealerId": "ami",
+      "supportId": "luna",
+      "soloDps": 4059958.74,
+      "duoDps": 4277602.07,
+      "supportOwnDps": 2459559.58,
+      "deltaDps": 217643.33,
+      "ampPct": 5.36,
+      "totalContribPct": 65.94,
+      "dealerBuildId": "aa7f20a6410a9af324fa4c4a",
+      "supportBuildId": "899e9d4d1981999fc817c057",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_goeunha_luna_899e9d4d",
+      "dealerId": "goeunha",
+      "supportId": "luna",
+      "soloDps": 2838493.12,
+      "duoDps": 3222315.01,
+      "supportOwnDps": 2443759.13,
+      "deltaDps": 383821.89,
+      "ampPct": 13.52,
+      "totalContribPct": 99.62,
+      "dealerBuildId": "2b6f83ebcf3e8d5363765066",
+      "supportBuildId": "899e9d4d1981999fc817c057",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_sia_luna_899e9d4d",
+      "dealerId": "sia",
+      "supportId": "luna",
+      "soloDps": 4648135.15,
+      "duoDps": 5132838.68,
+      "supportOwnDps": 2438243.93,
+      "deltaDps": 484703.53,
+      "ampPct": 10.43,
+      "totalContribPct": 62.88,
+      "dealerBuildId": "9990e6ccbec5af01bcc8e434",
+      "supportBuildId": "899e9d4d1981999fc817c057",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_alice_luna_899e9d4d",
+      "dealerId": "alice",
+      "supportId": "luna",
+      "soloDps": 4440366.74,
+      "duoDps": 4903236.88,
+      "supportOwnDps": 2438091.57,
+      "deltaDps": 462870.14,
+      "ampPct": 10.42,
+      "totalContribPct": 65.33,
+      "dealerBuildId": "3a5a3415324929880a94a0d1",
+      "supportBuildId": "899e9d4d1981999fc817c057",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_hayeon_luna_899e9d4d",
+      "dealerId": "hayeon",
+      "supportId": "luna",
+      "soloDps": 4398745.35,
+      "duoDps": 5627482.52,
+      "supportOwnDps": 3174822.12,
+      "deltaDps": 1228737.17,
+      "ampPct": 27.93,
+      "totalContribPct": 100.11,
+      "dealerBuildId": "3c82a2b7620e377c1f1f154f",
+      "supportBuildId": "899e9d4d1981999fc817c057",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_estea_batty_b782a71b",
+      "dealerId": "estea",
+      "supportId": "batty",
+      "soloDps": 2550566.97,
+      "duoDps": 3995165.06,
+      "supportOwnDps": 854825.5,
+      "deltaDps": 1444598.09,
+      "ampPct": 56.64,
+      "totalContribPct": 90.15,
+      "dealerBuildId": "0a00f1e0285648c2e50f9964",
+      "supportBuildId": "b782a71bdeb34c615f1f073f",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_ruri_batty_b782a71b",
+      "dealerId": "ruri",
+      "supportId": "batty",
+      "soloDps": 3023538.91,
+      "duoDps": 5142020.2,
+      "supportOwnDps": 875437.23,
+      "deltaDps": 2118481.29,
+      "ampPct": 70.07,
+      "totalContribPct": 99.02,
+      "dealerBuildId": "ed9454a21af68ee8e3852360",
+      "supportBuildId": "b782a71bdeb34c615f1f073f",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_chloe_batty_b782a71b",
+      "dealerId": "chloe",
+      "supportId": "batty",
+      "soloDps": 2933962.13,
+      "duoDps": 5029011.21,
+      "supportOwnDps": 869972.46,
+      "deltaDps": 2095049.07,
+      "ampPct": 71.41,
+      "totalContribPct": 101.06,
+      "dealerBuildId": "4cab05f3d5a83585714f0426",
+      "supportBuildId": "b782a71bdeb34c615f1f073f",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_narang_batty_b782a71b",
+      "dealerId": "narang",
+      "supportId": "batty",
+      "soloDps": 3214670.1,
+      "duoDps": 5485018.38,
+      "supportOwnDps": 872267.69,
+      "deltaDps": 2270348.28,
+      "ampPct": 70.62,
+      "totalContribPct": 97.76,
+      "dealerBuildId": "0f057c260a6a19f389b221ad",
+      "supportBuildId": "b782a71bdeb34c615f1f073f",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_moyongseol_batty_b782a71b",
+      "dealerId": "moyongseol",
+      "supportId": "batty",
+      "soloDps": 3069720.01,
+      "duoDps": 5219847.82,
+      "supportOwnDps": 876064.43,
+      "deltaDps": 2150127.81,
+      "ampPct": 70.04,
+      "totalContribPct": 98.58,
+      "dealerBuildId": "8b254c5036b51a6db292d29a",
+      "supportBuildId": "b782a71bdeb34c615f1f073f",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_yuri_batty_b782a71b",
+      "dealerId": "yuri",
+      "supportId": "batty",
+      "soloDps": 1969335.69,
+      "duoDps": 3401645.12,
+      "supportOwnDps": 865541.36,
+      "deltaDps": 1432309.42,
+      "ampPct": 72.73,
+      "totalContribPct": 116.68,
+      "dealerBuildId": "25ddcc2a299304eef519e90a",
+      "supportBuildId": "b782a71bdeb34c615f1f073f",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_seodohee_batty_b782a71b",
+      "dealerId": "seodohee",
+      "supportId": "batty",
+      "soloDps": 3840289.13,
+      "duoDps": 6479871.94,
+      "supportOwnDps": 855006.57,
+      "deltaDps": 2639582.81,
+      "ampPct": 68.73,
+      "totalContribPct": 91,
+      "dealerBuildId": "dbfccf94a6d86f08ed306bf0",
+      "supportBuildId": "b782a71bdeb34c615f1f073f",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_dangnarin_batty_b782a71b",
+      "dealerId": "dangnarin",
+      "supportId": "batty",
+      "soloDps": 2370512.14,
+      "duoDps": 4159803.97,
+      "supportOwnDps": 872840.24,
+      "deltaDps": 1789291.83,
+      "ampPct": 75.48,
+      "totalContribPct": 112.3,
+      "dealerBuildId": "f3f8d051f6f094526f1c0453",
+      "supportBuildId": "b782a71bdeb34c615f1f073f",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_baekriyeon_batty_b782a71b",
+      "dealerId": "baekriyeon",
+      "supportId": "batty",
+      "soloDps": 3495388.09,
+      "duoDps": 5289514.36,
+      "supportOwnDps": 856648.95,
+      "deltaDps": 1794126.26,
+      "ampPct": 51.33,
+      "totalContribPct": 75.84,
+      "dealerBuildId": "a09687648d8c125d38ed6133",
+      "supportBuildId": "b782a71bdeb34c615f1f073f",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_ophelia_batty_b782a71b",
+      "dealerId": "ophelia",
+      "supportId": "batty",
+      "soloDps": 2333991.87,
+      "duoDps": 3958977.17,
+      "supportOwnDps": 881809.4,
+      "deltaDps": 1624985.31,
+      "ampPct": 69.62,
+      "totalContribPct": 107.4,
+      "dealerBuildId": "53403c955f2a9ed901156718",
+      "supportBuildId": "b782a71bdeb34c615f1f073f",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_citrina_batty_b782a71b",
+      "dealerId": "citrina",
+      "supportId": "batty",
+      "soloDps": 1767759.95,
+      "duoDps": 3028809.82,
+      "supportOwnDps": 876862.49,
+      "deltaDps": 1261049.87,
+      "ampPct": 71.34,
+      "totalContribPct": 120.94,
+      "dealerBuildId": "f2e28ed564264594908af797",
+      "supportBuildId": "b782a71bdeb34c615f1f073f",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_elise_batty_b782a71b",
+      "dealerId": "elise",
+      "supportId": "batty",
+      "soloDps": 2911089.68,
+      "duoDps": 4986394.63,
+      "supportOwnDps": 851458.36,
+      "deltaDps": 2075304.96,
+      "ampPct": 71.29,
+      "totalContribPct": 100.54,
+      "dealerBuildId": "c958b2a97f39e5f5814f4513",
+      "supportBuildId": "b782a71bdeb34c615f1f073f",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_noah_batty_b782a71b",
+      "dealerId": "noah",
+      "supportId": "batty",
+      "soloDps": 3135461.33,
+      "duoDps": 5018474.48,
+      "supportOwnDps": 953812.48,
+      "deltaDps": 1883013.14,
+      "ampPct": 60.06,
+      "totalContribPct": 90.48,
+      "dealerBuildId": "65363b49fd8d5dfc138b1bf6",
+      "supportBuildId": "b782a71bdeb34c615f1f073f",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_suu_batty_b782a71b",
+      "dealerId": "suu",
+      "supportId": "batty",
+      "soloDps": 2814040.22,
+      "duoDps": 4170598.87,
+      "supportOwnDps": 1096445.21,
+      "deltaDps": 1356558.66,
+      "ampPct": 48.21,
+      "totalContribPct": 87.17,
+      "dealerBuildId": "16fb201ba9e7de0814816dac",
+      "supportBuildId": "b782a71bdeb34c615f1f073f",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_eliarnes_batty_b782a71b",
+      "dealerId": "eliarnes",
+      "supportId": "batty",
+      "soloDps": 4393476.74,
+      "duoDps": 7452423.59,
+      "supportOwnDps": 868465.73,
+      "deltaDps": 3058946.85,
+      "ampPct": 69.62,
+      "totalContribPct": 89.39,
+      "dealerBuildId": "3bde27abc6c402d90fa329a9",
+      "supportBuildId": "b782a71bdeb34c615f1f073f",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_yuhaneul_batty_b782a71b",
+      "dealerId": "yuhaneul",
+      "supportId": "batty",
+      "soloDps": 3077172.06,
+      "duoDps": 5475262.16,
+      "supportOwnDps": 883955.69,
+      "deltaDps": 2398090.11,
+      "ampPct": 77.93,
+      "totalContribPct": 106.66,
+      "dealerBuildId": "bc9242d246fa9663387174f0",
+      "supportBuildId": "b782a71bdeb34c615f1f073f",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_lulu_batty_b782a71b",
+      "dealerId": "lulu",
+      "supportId": "batty",
+      "soloDps": 2392909.34,
+      "duoDps": 4064864.09,
+      "supportOwnDps": 871408.91,
+      "deltaDps": 1671954.76,
+      "ampPct": 69.87,
+      "totalContribPct": 106.29,
+      "dealerBuildId": "1c917d24c713d35da4e50153",
+      "supportBuildId": "b782a71bdeb34c615f1f073f",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_edes_batty_b782a71b",
+      "dealerId": "edes",
+      "supportId": "batty",
+      "soloDps": 1714688.19,
+      "duoDps": 2963550.43,
+      "supportOwnDps": 942915.69,
+      "deltaDps": 1248862.24,
+      "ampPct": 72.83,
+      "totalContribPct": 127.82,
+      "dealerBuildId": "610098e2a79a0d379af7994d",
+      "supportBuildId": "b782a71bdeb34c615f1f073f",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_ami_batty_b782a71b",
+      "dealerId": "ami",
+      "supportId": "batty",
+      "soloDps": 4059958.74,
+      "duoDps": 6028683.23,
+      "supportOwnDps": 936456.44,
+      "deltaDps": 1968724.49,
+      "ampPct": 48.49,
+      "totalContribPct": 71.56,
+      "dealerBuildId": "aa7f20a6410a9af324fa4c4a",
+      "supportBuildId": "b782a71bdeb34c615f1f073f",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_goeunha_batty_b782a71b",
+      "dealerId": "goeunha",
+      "supportId": "batty",
+      "soloDps": 2838493.12,
+      "duoDps": 4907355.45,
+      "supportOwnDps": 862500.97,
+      "deltaDps": 2068862.33,
+      "ampPct": 72.89,
+      "totalContribPct": 103.27,
+      "dealerBuildId": "2b6f83ebcf3e8d5363765066",
+      "supportBuildId": "b782a71bdeb34c615f1f073f",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_sia_batty_b782a71b",
+      "dealerId": "sia",
+      "supportId": "batty",
+      "soloDps": 4648135.15,
+      "duoDps": 7886310.84,
+      "supportOwnDps": 870340.95,
+      "deltaDps": 3238175.69,
+      "ampPct": 69.67,
+      "totalContribPct": 88.39,
+      "dealerBuildId": "9990e6ccbec5af01bcc8e434",
+      "supportBuildId": "b782a71bdeb34c615f1f073f",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_alice_batty_b782a71b",
+      "dealerId": "alice",
+      "supportId": "batty",
+      "soloDps": 4440366.74,
+      "duoDps": 7614292.71,
+      "supportOwnDps": 874297.12,
+      "deltaDps": 3173925.97,
+      "ampPct": 71.48,
+      "totalContribPct": 91.17,
+      "dealerBuildId": "3a5a3415324929880a94a0d1",
+      "supportBuildId": "b782a71bdeb34c615f1f073f",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_hayeon_batty_b782a71b",
+      "dealerId": "hayeon",
+      "supportId": "batty",
+      "soloDps": 4398745.35,
+      "duoDps": 7619165.33,
+      "supportOwnDps": 982440.87,
+      "deltaDps": 3220419.98,
+      "ampPct": 73.21,
+      "totalContribPct": 95.55,
+      "dealerBuildId": "3c82a2b7620e377c1f1f154f",
+      "supportBuildId": "b782a71bdeb34c615f1f073f",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_estea_jupiter_6f115da1",
+      "dealerId": "estea",
+      "supportId": "jupiter",
+      "soloDps": 2550566.97,
+      "duoDps": 2705651.01,
+      "supportOwnDps": 1751192.34,
+      "deltaDps": 155084.04,
+      "ampPct": 6.08,
+      "totalContribPct": 74.74,
+      "dealerBuildId": "0a00f1e0285648c2e50f9964",
+      "supportBuildId": "6f115da159a0cbc62682bc91",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_ruri_jupiter_6f115da1",
+      "dealerId": "ruri",
+      "supportId": "jupiter",
+      "soloDps": 3023538.91,
+      "duoDps": 3266308.24,
+      "supportOwnDps": 1732592.83,
+      "deltaDps": 242769.33,
+      "ampPct": 8.03,
+      "totalContribPct": 65.33,
+      "dealerBuildId": "ed9454a21af68ee8e3852360",
+      "supportBuildId": "6f115da159a0cbc62682bc91",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_chloe_jupiter_6f115da1",
+      "dealerId": "chloe",
+      "supportId": "jupiter",
+      "soloDps": 2933962.13,
+      "duoDps": 3189037.84,
+      "supportOwnDps": 1739106.94,
+      "deltaDps": 255075.71,
+      "ampPct": 8.69,
+      "totalContribPct": 67.97,
+      "dealerBuildId": "4cab05f3d5a83585714f0426",
+      "supportBuildId": "6f115da159a0cbc62682bc91",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_narang_jupiter_6f115da1",
+      "dealerId": "narang",
+      "supportId": "jupiter",
+      "soloDps": 3214670.1,
+      "duoDps": 3458175.62,
+      "supportOwnDps": 1736543.43,
+      "deltaDps": 243505.52,
+      "ampPct": 7.57,
+      "totalContribPct": 61.59,
+      "dealerBuildId": "0f057c260a6a19f389b221ad",
+      "supportBuildId": "6f115da159a0cbc62682bc91",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_moyongseol_jupiter_6f115da1",
+      "dealerId": "moyongseol",
+      "supportId": "jupiter",
+      "soloDps": 3069720.01,
+      "duoDps": 3331946.42,
+      "supportOwnDps": 1733821.6,
+      "deltaDps": 262226.42,
+      "ampPct": 8.54,
+      "totalContribPct": 65.02,
+      "dealerBuildId": "8b254c5036b51a6db292d29a",
+      "supportBuildId": "6f115da159a0cbc62682bc91",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_yuri_jupiter_6f115da1",
+      "dealerId": "yuri",
+      "supportId": "jupiter",
+      "soloDps": 1969335.69,
+      "duoDps": 2092551.58,
+      "supportOwnDps": 1740898.09,
+      "deltaDps": 123215.89,
+      "ampPct": 6.26,
+      "totalContribPct": 94.66,
+      "dealerBuildId": "25ddcc2a299304eef519e90a",
+      "supportBuildId": "6f115da159a0cbc62682bc91",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_seodohee_jupiter_6f115da1",
+      "dealerId": "seodohee",
+      "supportId": "jupiter",
+      "soloDps": 3840289.13,
+      "duoDps": 4063042.27,
+      "supportOwnDps": 1744628.81,
+      "deltaDps": 222753.14,
+      "ampPct": 5.8,
+      "totalContribPct": 51.23,
+      "dealerBuildId": "dbfccf94a6d86f08ed306bf0",
+      "supportBuildId": "6f115da159a0cbc62682bc91",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_dangnarin_jupiter_6f115da1",
+      "dealerId": "dangnarin",
+      "supportId": "jupiter",
+      "soloDps": 2370512.14,
+      "duoDps": 2576314.45,
+      "supportOwnDps": 1740540.03,
+      "deltaDps": 205802.31,
+      "ampPct": 8.68,
+      "totalContribPct": 82.11,
+      "dealerBuildId": "f3f8d051f6f094526f1c0453",
+      "supportBuildId": "6f115da159a0cbc62682bc91",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_baekriyeon_jupiter_6f115da1",
+      "dealerId": "baekriyeon",
+      "supportId": "jupiter",
+      "soloDps": 3495388.09,
+      "duoDps": 3704206.62,
+      "supportOwnDps": 1756103.25,
+      "deltaDps": 208818.52,
+      "ampPct": 5.97,
+      "totalContribPct": 56.21,
+      "dealerBuildId": "a09687648d8c125d38ed6133",
+      "supportBuildId": "6f115da159a0cbc62682bc91",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_ophelia_jupiter_6f115da1",
+      "dealerId": "ophelia",
+      "supportId": "jupiter",
+      "soloDps": 2333991.87,
+      "duoDps": 2480718.22,
+      "supportOwnDps": 1747139.3,
+      "deltaDps": 146726.36,
+      "ampPct": 6.29,
+      "totalContribPct": 81.14,
+      "dealerBuildId": "53403c955f2a9ed901156718",
+      "supportBuildId": "6f115da159a0cbc62682bc91",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_citrina_jupiter_6f115da1",
+      "dealerId": "citrina",
+      "supportId": "jupiter",
+      "soloDps": 1767759.95,
+      "duoDps": 1908552.88,
+      "supportOwnDps": 1744451.59,
+      "deltaDps": 140792.93,
+      "ampPct": 7.96,
+      "totalContribPct": 106.65,
+      "dealerBuildId": "f2e28ed564264594908af797",
+      "supportBuildId": "6f115da159a0cbc62682bc91",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_elise_jupiter_6f115da1",
+      "dealerId": "elise",
+      "supportId": "jupiter",
+      "soloDps": 2911089.68,
+      "duoDps": 3150655.23,
+      "supportOwnDps": 1731758.17,
+      "deltaDps": 239565.56,
+      "ampPct": 8.23,
+      "totalContribPct": 67.72,
+      "dealerBuildId": "c958b2a97f39e5f5814f4513",
+      "supportBuildId": "6f115da159a0cbc62682bc91",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_noah_jupiter_6f115da1",
+      "dealerId": "noah",
+      "supportId": "jupiter",
+      "soloDps": 3135461.33,
+      "duoDps": 3405836.58,
+      "supportOwnDps": 1879421.62,
+      "deltaDps": 270375.24,
+      "ampPct": 8.62,
+      "totalContribPct": 68.56,
+      "dealerBuildId": "65363b49fd8d5dfc138b1bf6",
+      "supportBuildId": "6f115da159a0cbc62682bc91",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_suu_jupiter_6f115da1",
+      "dealerId": "suu",
+      "supportId": "jupiter",
+      "soloDps": 2814040.22,
+      "duoDps": 3063286.67,
+      "supportOwnDps": 2562124.32,
+      "deltaDps": 249246.45,
+      "ampPct": 8.86,
+      "totalContribPct": 99.91,
+      "dealerBuildId": "16fb201ba9e7de0814816dac",
+      "supportBuildId": "6f115da159a0cbc62682bc91",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_eliarnes_jupiter_6f115da1",
+      "dealerId": "eliarnes",
+      "supportId": "jupiter",
+      "soloDps": 4393476.74,
+      "duoDps": 4733768.76,
+      "supportOwnDps": 1730742.18,
+      "deltaDps": 340292.01,
+      "ampPct": 7.75,
+      "totalContribPct": 47.14,
+      "dealerBuildId": "3bde27abc6c402d90fa329a9",
+      "supportBuildId": "6f115da159a0cbc62682bc91",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_yuhaneul_jupiter_6f115da1",
+      "dealerId": "yuhaneul",
+      "supportId": "jupiter",
+      "soloDps": 3077172.06,
+      "duoDps": 3233334.82,
+      "supportOwnDps": 1749057.97,
+      "deltaDps": 156162.77,
+      "ampPct": 5.07,
+      "totalContribPct": 61.91,
+      "dealerBuildId": "bc9242d246fa9663387174f0",
+      "supportBuildId": "6f115da159a0cbc62682bc91",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_lulu_jupiter_6f115da1",
+      "dealerId": "lulu",
+      "supportId": "jupiter",
+      "soloDps": 2392909.34,
+      "duoDps": 2614683.24,
+      "supportOwnDps": 1737327.99,
+      "deltaDps": 221773.9,
+      "ampPct": 9.27,
+      "totalContribPct": 81.87,
+      "dealerBuildId": "1c917d24c713d35da4e50153",
+      "supportBuildId": "6f115da159a0cbc62682bc91",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_edes_jupiter_6f115da1",
+      "dealerId": "edes",
+      "supportId": "jupiter",
+      "soloDps": 1714688.19,
+      "duoDps": 1860477.68,
+      "supportOwnDps": 1886911.89,
+      "deltaDps": 145789.49,
+      "ampPct": 8.5,
+      "totalContribPct": 118.55,
+      "dealerBuildId": "610098e2a79a0d379af7994d",
+      "supportBuildId": "6f115da159a0cbc62682bc91",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_ami_jupiter_6f115da1",
+      "dealerId": "ami",
+      "supportId": "jupiter",
+      "soloDps": 4059958.74,
+      "duoDps": 4074370.79,
+      "supportOwnDps": 1751133.57,
+      "deltaDps": 14412.05,
+      "ampPct": 0.35,
+      "totalContribPct": 43.49,
+      "dealerBuildId": "aa7f20a6410a9af324fa4c4a",
+      "supportBuildId": "6f115da159a0cbc62682bc91",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_goeunha_jupiter_6f115da1",
+      "dealerId": "goeunha",
+      "supportId": "jupiter",
+      "soloDps": 2838493.12,
+      "duoDps": 3067178.72,
+      "supportOwnDps": 1741697.2,
+      "deltaDps": 228685.59,
+      "ampPct": 8.06,
+      "totalContribPct": 69.42,
+      "dealerBuildId": "2b6f83ebcf3e8d5363765066",
+      "supportBuildId": "6f115da159a0cbc62682bc91",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_sia_jupiter_6f115da1",
+      "dealerId": "sia",
+      "supportId": "jupiter",
+      "soloDps": 4648135.15,
+      "duoDps": 5283884.54,
+      "supportOwnDps": 1738706.76,
+      "deltaDps": 635749.39,
+      "ampPct": 13.68,
+      "totalContribPct": 51.08,
+      "dealerBuildId": "9990e6ccbec5af01bcc8e434",
+      "supportBuildId": "6f115da159a0cbc62682bc91",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_alice_jupiter_6f115da1",
+      "dealerId": "alice",
+      "supportId": "jupiter",
+      "soloDps": 4440366.74,
+      "duoDps": 4751598.79,
+      "supportOwnDps": 1746630.09,
+      "deltaDps": 311232.06,
+      "ampPct": 7.01,
+      "totalContribPct": 46.34,
+      "dealerBuildId": "3a5a3415324929880a94a0d1",
+      "supportBuildId": "6f115da159a0cbc62682bc91",
+      "outcome": "window-complete",
+      "wipeSec": null
+    },
+    {
+      "pairId": "wb_hayeon_jupiter_6f115da1",
+      "dealerId": "hayeon",
+      "supportId": "jupiter",
+      "soloDps": 4398745.35,
+      "duoDps": 5218133.67,
+      "supportOwnDps": 2248260.88,
+      "deltaDps": 819388.32,
+      "ampPct": 18.63,
+      "totalContribPct": 69.74,
+      "dealerBuildId": "3c82a2b7620e377c1f1f154f",
+      "supportBuildId": "6f115da159a0cbc62682bc91",
+      "outcome": "window-complete",
+      "wipeSec": null
+    }
+  ]
+}
