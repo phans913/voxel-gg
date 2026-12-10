@@ -1,0 +1,29 @@
+{
+  "name": "Voxel.GG v2 — Orbital Telemetry",
+  "edition": "OBT 1.12.3 r106",
+  "builtAt": "2026-12-10T20:45:25.832Z",
+  "catalogSha256": "00707e75c711ccaf2cdc3a1e548d9329e9f5dbd1607f24ef9c5f37eb246a6153",
+  "v3SourceSha256": "1115faa03cb77d14bd44415b6efacb13d7a27ecce01ea4f1c13a24506df2c331",
+  "hasSimData": true,
+  "simManifestSha256": "3e3c2667907b05818a10c80c677c8dcd0e46d7b3c50fe12e04921670ed618bd6",
+  "sim1EngBound": true,
+  "sim1EngManifestSha256": "d0f0b285c23a233b83aa3d97b1d38a4617df181781f0025e7ce8606bc4ebffef",
+  "sim1EngFileHashes": {
+    "heroes-summary.json": "46d3faf3e93f7a2f78611420d2b9786ea8b51f0969ed0c3a511a86ee5a795214",
+    "parties-s1plus-index.json": "f351186d3e324e73b0be5b532b82d0f0d21354d722b2de82fe9bf04a77d61b63",
+    "parties-top500-detail.json": "8fd821068e0a1e0bde7ebd392e225671981e7198c6c7c88b4ef299584decc24b",
+    "boss-rankings.json": "3c4f6046570ebe3d911bfd24961265b3d8d3e6e2eaca598c4e904af1696b51ee",
+    "golden-calibration.json": "93923212b944d855ca9a5692d621f07cbb8ffa755a776bd2052e8bf92a79d3d2",
+    "evidence-ledger/summary.json": "d4642a9e7bbe32996b0b753b06c74a44edfa4aeae2f77e36f0e7f364301a8a99"
+  },
+  "hasAlloutData": true,
+  "alloutManifestSha256": "85533f11a68051ae87e539566fc17beb8cc238d239f8902a2f320607d229e957",
+  "counts": {
+    "heroes": 35,
+    "v3Assets": 1138,
+    "conversionModules": 8,
+    "simFiles": 42,
+    "sim1EngFiles": 42,
+    "alloutFiles": 6
+  }
+}

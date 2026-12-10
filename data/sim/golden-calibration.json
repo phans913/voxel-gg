@@ -1,0 +1,2642 @@
+{
+  "schema": "voxelsim-next-golden-calibration.v3",
+  "edition": "401cc1cceea6c31402c55e1eec635257ba7d6b19f2053a620797727624c51e2a",
+  "engineVersion": "Voxelpia OBT 1.11.1 r101 (Godot 4.7.2)",
+  "seed": 11010000,
+  "policy": "No per-character manual fudge factors. Only global environmental scaling verified transparently against real Voxelpia.exe headless battles (both legacy s1~s4 and new s5~s8 AB suites).",
+  "goldenCounts": {
+    "engineCrashCases": 2,
+    "newValidRuns": 28,
+    "reconciledFail": 2,
+    "reconciledPass": 36,
+    "reusedFromPilotV1": 8,
+    "rift3": 2,
+    "rift4": 7,
+    "s5s8AbWorldSolo": 12,
+    "totalRecordedCases": 50,
+    "validGoldenCases": 48,
+    "worldDuo": 12,
+    "worldSolo": 15
+  },
+  "nativeBudget": {
+    "executedInThisInvocation": 2,
+    "goldenEngineCrashRuns": 2,
+    "goldenNewNativeRuns": 30,
+    "goldenNewValidRuns": 28,
+    "priorProjectNativeRuns": 25,
+    "projectCumulativeNativeRuns": 55,
+    "projectLimit": 1000,
+    "remaining": 931,
+    "reusedPilotV1Runs": 8,
+    "s5s8AbRuns": 14,
+    "totalNativeRunsUsed": 69,
+    "validGoldenCases": 48,
+    "withinBudget": true,
+    "s5s8AbValidRuns": 12,
+    "s5s8AbTauntDiagRuns": 2
+  },
+  "engineFindings": [
+    {
+      "affectedCases": [
+        "rift4_estea_ruri_elise_cecilia",
+        "rift3_estea_ruri_elise"
+      ],
+      "id": "shipped_elise_u_whip_rose_rift_crash",
+      "location": "scripts/items/gear/elise.gdc:259-265",
+      "severity": "crash",
+      "summary": "균열 100단에서 엘리제가 u_whip_rose 장착 시 장미 표식 대상 적이 4.0초(ROSE_T) 내 사망·queue_free()되면 지연 람다가 해제된 tg 캡처에 tg.get_instance_id()를 호출해 Godot 4.7.2 액세스 위반(0xC0000005)이 발생한다. 월보는 보스가 사망하지 않아 정상 동작한다.",
+      "supplementalCases": [
+        "rift4_estea_ruri_noah_cecilia",
+        "rift3_estea_ruri_noah"
+      ]
+    },
+    {
+      "affectedCases": [
+        "wb_duo_ruri_cecilia",
+        "wb_duo_estea_cecilia"
+      ],
+      "id": "shipped_combat_meter_nested_banner_double_count",
+      "location": "scripts/combat/combat_world.gdc:436-451 & scripts/items/gear/cecilia.gdc:415-442",
+      "severity": "measurement_discrepancy",
+      "summary": "세실리아의 u_mace_banner가 EventBus.combatant_damaged 콜백 내부에서 동기적으로 g._deal()을 재귀 호출하면, 외부 Combat.deal의 hp_before - target.hp 계산에 배너 피해가 중복 포함돼 게임 내장 CombatMeter가 배너 피해만큼 과계상된다. 본 골든 관측표는 실제 hp_damage_taken + direct + dot 원장으로 보스 본체 HP 손실과 0.000 오차로 정확히 일치시킨다."
+    },
+    {
+      "id": "shipped_solo_taunt_ai_stall",
+      "severity": "ai_behavior_quirk",
+      "location": "scripts/skills/behaviors/taunt_behavior.gdc & scripts/combat/combat_ai.gdc",
+      "affectedCases": [
+        "wb_s5s8_ami (with ami_s6, raw/wb_s5s8_ami.json.gz)",
+        "wb_s5s8_noah (with noah_s3, raw/wb_s5s8_noah.json.gz)"
+      ],
+      "supplementalCases": [
+        "wb_s5s8_ami (raw/wb_s5s8_ami_notaut.json.gz)",
+        "wb_s5s8_noah (raw/wb_s5s8_noah_notaut.json.gz)"
+      ],
+      "summary": "실게임 월드 보스 솔로 전투에서 도발 스킬(ami_s6, noah_s3)을 장착하면 첫 도발 발동(약 3.3초) 직후 AI가 보스 옆 좌표에 고정되어 스킬 시전을 중단하고 평타만 반복하는 현상이 관찰된다(ami 495k, noah 1.11M). 도발을 제외한 정상 DPS 슬롯(ami_s2/s1/s7/s4, noah_s1/s5/s7/s8)으로 재측정한 결과 180초 정상 전투(ami 3.73M, noah 2.81M)가 확인되어 s5s8-ab 대표 관측치로 채택하고, 도발 진단 2판 원시 로그와 예산을 모두 보존·계상하였다."
+    }
+  ],
+  "engineCrashes": [
+    {
+      "caseId": "rift4_estea_ruri_elise_cecilia",
+      "mode": "rift",
+      "members": [
+        "estea",
+        "ruri",
+        "elise",
+        "cecilia"
+      ],
+      "exitCode": 3221225477,
+      "issues": [
+        "shipped_engine_crash: items/gear/elise.gdc:259-265 u_whip_rose delayed lambda calls tg.get_instance_id() after rift enemy queue_free() (0xC0000005)"
+      ]
+    },
+    {
+      "caseId": "rift3_estea_ruri_elise",
+      "mode": "rift",
+      "members": [
+        "estea",
+        "ruri",
+        "elise"
+      ],
+      "exitCode": 3221225477,
+      "issues": [
+        "shipped_engine_crash: items/gear/elise.gdc:259-265 u_whip_rose delayed lambda calls tg.get_instance_id() after rift enemy queue_free() (0xC0000005)"
+      ]
+    }
+  ],
+  "globalCalibration": {
+    "playerDmgScale": 0.85,
+    "worldDmgMultScale": 1,
+    "riftEnemyDmgScale": 0.7,
+    "dodgeAvoidBase": 0.995
+  },
+  "uncalibratedSummary": {
+    "totalCases": 48,
+    "worldCases": 39,
+    "riftCases": 9,
+    "outcomeMatches": 42,
+    "outcomeMatchRatePct": 87.5,
+    "medianDpsErrPct": 16.23,
+    "medianWorldDpsErrPct": 15.69,
+    "medianRiftDpsErrPct": 20.61,
+    "medianRiftTimeErrPct": 64.54,
+    "medianSustainErrPp": 1.6
+  },
+  "calibratedSummary": {
+    "totalCases": 48,
+    "worldCases": 39,
+    "riftCases": 9,
+    "outcomeMatches": 43,
+    "outcomeMatchRatePct": 89.58,
+    "medianDpsErrPct": 19.15,
+    "medianWorldDpsErrPct": 18.47,
+    "medianRiftDpsErrPct": 24.13,
+    "medianRiftTimeErrPct": 20.9,
+    "medianSustainErrPp": 1.44
+  },
+  "legacyS1S4Summary": {
+    "totalCases": 36,
+    "worldCases": 27,
+    "riftCases": 9,
+    "outcomeMatches": 31,
+    "outcomeMatchRatePct": 86.11,
+    "medianDpsErrPct": 25.55,
+    "medianWorldDpsErrPct": 25.63,
+    "medianRiftDpsErrPct": 24.13,
+    "medianRiftTimeErrPct": 20.9,
+    "medianSustainErrPp": 2.97
+  },
+  "s5S8AbSummary": {
+    "totalCases": 12,
+    "worldCases": 12,
+    "riftCases": 0,
+    "outcomeMatches": 12,
+    "outcomeMatchRatePct": 100,
+    "medianDpsErrPct": 7.6,
+    "medianWorldDpsErrPct": 7.6,
+    "medianRiftDpsErrPct": null,
+    "medianRiftTimeErrPct": null,
+    "medianSustainErrPp": 0
+  },
+  "pairComparisons": [
+    {
+      "dealer": "alice",
+      "support": "jupiter",
+      "godotAmpPct": 220.06,
+      "simAmpPct": 90.41,
+      "diffPp": -129.65
+    },
+    {
+      "dealer": "sia",
+      "support": "jupiter",
+      "godotAmpPct": 269.05,
+      "simAmpPct": 241.05,
+      "diffPp": -28
+    },
+    {
+      "dealer": "alice",
+      "support": "pina",
+      "godotAmpPct": 28,
+      "simAmpPct": 202.94,
+      "diffPp": 174.94
+    },
+    {
+      "dealer": "ruri",
+      "support": "rozelin",
+      "godotAmpPct": 130.67,
+      "simAmpPct": 108.88,
+      "diffPp": -21.8
+    },
+    {
+      "dealer": "ruri",
+      "support": "historie",
+      "godotAmpPct": 191.69,
+      "simAmpPct": 140.8,
+      "diffPp": -50.89
+    },
+    {
+      "dealer": "ruri",
+      "support": "cecilia",
+      "godotAmpPct": 132.63,
+      "simAmpPct": 130.93,
+      "diffPp": -1.7
+    },
+    {
+      "dealer": "ruri",
+      "support": "pina",
+      "godotAmpPct": 163.16,
+      "simAmpPct": 69.53,
+      "diffPp": -93.63
+    },
+    {
+      "dealer": "ruri",
+      "support": "luna",
+      "godotAmpPct": 139.88,
+      "simAmpPct": 124.79,
+      "diffPp": -15.09
+    },
+    {
+      "dealer": "ruri",
+      "support": "batty",
+      "godotAmpPct": 158.16,
+      "simAmpPct": 172.53,
+      "diffPp": 14.37
+    },
+    {
+      "dealer": "ruri",
+      "support": "jupiter",
+      "godotAmpPct": 200.8,
+      "simAmpPct": 173,
+      "diffPp": -27.81
+    },
+    {
+      "dealer": "estea",
+      "support": "cecilia",
+      "godotAmpPct": 689.88,
+      "simAmpPct": 931,
+      "diffPp": 241.12
+    },
+    {
+      "dealer": "elise",
+      "support": "batty",
+      "godotAmpPct": 232.69,
+      "simAmpPct": 722.69,
+      "diffPp": 490
+    }
+  ],
+  "cases": [
+    {
+      "caseId": "wb_solo_alice",
+      "suite": "legacy-s1s4",
+      "source": "reused:실전판독_v1/ticket-008-solo.json.gz",
+      "mode": "worldSolo",
+      "members": [
+        "alice"
+      ],
+      "slots": [
+        0
+      ],
+      "seed": 11010000,
+      "entrySymmetry": false,
+      "worldBossInvincible": false,
+      "godot": {
+        "outcome": "wipe",
+        "elapsedSec": 61,
+        "wipeSec": 61,
+        "primaryDps": 117912.38333333333,
+        "partyDps": 117912.38333333333,
+        "sustainPct": 21.677618478695546,
+        "ownerDps": {
+          "alice": 117912.38333333333
+        }
+      },
+      "sim": {
+        "outcome": "wipe",
+        "elapsedSec": 61.516666666666666,
+        "wipeSec": 61.516666666666666,
+        "primaryDps": 124413.03333333334,
+        "partyDps": 124413.03333333334,
+        "sustainPct": 21.81565847114809,
+        "ownerDps": {
+          "alice": 124413.03333333334
+        },
+        "ownerDamage": {
+          "alice": 22394346
+        }
+      },
+      "err": {
+        "dpsPct": 5.51,
+        "elapsedSec": 0.52,
+        "sustainPp": 0.14,
+        "outcomeMatch": true
+      }
+    },
+    {
+      "caseId": "wb_duo_alice_jupiter",
+      "suite": "legacy-s1s4",
+      "source": "reused:실전판독_v1/ticket-009-duo.json.gz",
+      "mode": "worldDuo",
+      "members": [
+        "alice",
+        "jupiter"
+      ],
+      "slots": [
+        0,
+        1
+      ],
+      "seed": 11010000,
+      "entrySymmetry": false,
+      "worldBossInvincible": false,
+      "godot": {
+        "outcome": "window-complete",
+        "elapsedSec": 180,
+        "wipeSec": null,
+        "primaryDps": 377389.35555555555,
+        "partyDps": 1993420.4777777777,
+        "sustainPct": 57.274669730033224,
+        "ownerDps": {
+          "alice": 377389.35555555555,
+          "jupiter": 1616031.1222222222
+        }
+      },
+      "sim": {
+        "outcome": "wipe",
+        "elapsedSec": 135.3,
+        "wipeSec": 135.3,
+        "primaryDps": 236890.88333333333,
+        "partyDps": 1262274.2666666666,
+        "sustainPct": 44.91360044002048,
+        "ownerDps": {
+          "alice": 236890.88333333333,
+          "jupiter": 1025383.3833333333
+        },
+        "ownerDamage": {
+          "alice": 42640359,
+          "jupiter": 184569009
+        }
+      },
+      "err": {
+        "dpsPct": 37.23,
+        "elapsedSec": 44.7,
+        "sustainPp": 12.36,
+        "outcomeMatch": false
+      }
+    },
+    {
+      "caseId": "wb_solo_sia",
+      "suite": "legacy-s1s4",
+      "source": "reused:실전판독_v1/ticket-013-shadowSolo.json.gz",
+      "mode": "worldSolo",
+      "members": [
+        "sia"
+      ],
+      "slots": [
+        0
+      ],
+      "seed": 11010000,
+      "entrySymmetry": false,
+      "worldBossInvincible": false,
+      "godot": {
+        "outcome": "wipe",
+        "elapsedSec": 61,
+        "wipeSec": 61,
+        "primaryDps": 95529.76666666666,
+        "partyDps": 95529.76666666666,
+        "sustainPct": 21.7540322580663,
+        "ownerDps": {
+          "sia": 95529.76666666666
+        }
+      },
+      "sim": {
+        "outcome": "wipe",
+        "elapsedSec": 61.516666666666666,
+        "wipeSec": 61.516666666666666,
+        "primaryDps": 72939.77777777778,
+        "partyDps": 72939.77777777778,
+        "sustainPct": 21.98617137227979,
+        "ownerDps": {
+          "sia": 72939.77777777778
+        },
+        "ownerDamage": {
+          "sia": 13129160
+        }
+      },
+      "err": {
+        "dpsPct": 23.65,
+        "elapsedSec": 0.52,
+        "sustainPp": 0.23,
+        "outcomeMatch": true
+      }
+    },
+    {
+      "caseId": "wb_duo_sia_jupiter",
+      "suite": "legacy-s1s4",
+      "source": "reused:실전판독_v1/ticket-014-shadowDuo.json.gz",
+      "mode": "worldDuo",
+      "members": [
+        "sia",
+        "jupiter"
+      ],
+      "slots": [
+        0,
+        1
+      ],
+      "seed": 11010000,
+      "entrySymmetry": false,
+      "worldBossInvincible": false,
+      "godot": {
+        "outcome": "window-complete",
+        "elapsedSec": 180,
+        "wipeSec": null,
+        "primaryDps": 352549.1111111111,
+        "partyDps": 1937350.3444444444,
+        "sustainPct": 57.87335935595327,
+        "ownerDps": {
+          "jupiter": 1584801.2333333334,
+          "sia": 352549.1111111111
+        }
+      },
+      "sim": {
+        "outcome": "window-complete",
+        "elapsedSec": 180,
+        "wipeSec": null,
+        "primaryDps": 248758.61666666667,
+        "partyDps": 1638769.1444444444,
+        "sustainPct": 56.59090561054112,
+        "ownerDps": {
+          "sia": 248758.61666666667,
+          "jupiter": 1390010.5277777778
+        },
+        "ownerDamage": {
+          "sia": 44776551,
+          "jupiter": 250201895
+        }
+      },
+      "err": {
+        "dpsPct": 29.44,
+        "elapsedSec": 0,
+        "sustainPp": 1.28,
+        "outcomeMatch": true
+      }
+    },
+    {
+      "caseId": "wb_duo_alice_pina",
+      "suite": "legacy-s1s4",
+      "source": "reused:실전판독_v1/ticket-015-alicePina.json.gz",
+      "mode": "worldDuo",
+      "members": [
+        "alice",
+        "pina"
+      ],
+      "slots": [
+        0,
+        1
+      ],
+      "seed": 11010000,
+      "entrySymmetry": false,
+      "worldBossInvincible": false,
+      "godot": {
+        "outcome": "wipe",
+        "elapsedSec": 64,
+        "wipeSec": 64,
+        "primaryDps": 150925.09444444443,
+        "partyDps": 205363.5611111111,
+        "sustainPct": 33.782245860511274,
+        "ownerDps": {
+          "alice": 150925.09444444443,
+          "pina": 54438.46666666667
+        }
+      },
+      "sim": {
+        "outcome": "window-complete",
+        "elapsedSec": 180,
+        "wipeSec": null,
+        "primaryDps": 376899.3722222222,
+        "partyDps": 513649.5333333333,
+        "sustainPct": 85.12507710088258,
+        "ownerDps": {
+          "alice": 376899.3722222222,
+          "pina": 136750.1611111111
+        },
+        "ownerDamage": {
+          "alice": 67841887,
+          "pina": 24615029
+        }
+      },
+      "err": {
+        "dpsPct": 149.73,
+        "elapsedSec": 116,
+        "sustainPp": 51.34,
+        "outcomeMatch": false
+      }
+    },
+    {
+      "caseId": "rift4_alice_ruri_jupiter_cecilia",
+      "suite": "legacy-s1s4",
+      "source": "reused:실전판독_v1/ticket-010-four.json.gz",
+      "mode": "rift4",
+      "members": [
+        "alice",
+        "ruri",
+        "jupiter",
+        "cecilia"
+      ],
+      "slots": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "seed": 11010000,
+      "entrySymmetry": false,
+      "worldBossInvincible": false,
+      "godot": {
+        "outcome": "wipe",
+        "elapsedSec": 35.14999999999929,
+        "wipeSec": 35.14999999999929,
+        "primaryDps": 16679571.11946221,
+        "partyDps": 16679571.11946221,
+        "sustainPct": 5.079785785534187,
+        "ownerDps": {
+          "alice": 1658713.6632560303,
+          "cecilia": 2972120.8507300527,
+          "jupiter": 10804973.117566677,
+          "ruri": 1243763.48790945
+        }
+      },
+      "sim": {
+        "outcome": "wipe",
+        "elapsedSec": 30.75,
+        "wipeSec": 30.75,
+        "primaryDps": 17415016.595437072,
+        "partyDps": 17415016.595437072,
+        "sustainPct": 7.616503619742542,
+        "ownerDps": {
+          "alice": 1256459.3404391888,
+          "ruri": 1852945.05037757,
+          "jupiter": 7917740.411401218,
+          "cecilia": 6387871.793219098
+        },
+        "ownerDamage": {
+          "alice": 38636124.718505055,
+          "ruri": 56978060.29911028,
+          "jupiter": 243470517.65058744,
+          "cecilia": 196427057.64148727
+        }
+      },
+      "err": {
+        "dpsPct": 4.41,
+        "elapsedSec": 4.4,
+        "sustainPp": 2.54,
+        "outcomeMatch": true
+      }
+    },
+    {
+      "caseId": "rift3_alice_ruri_cecilia",
+      "suite": "legacy-s1s4",
+      "source": "reused:실전판독_v1/ticket-016-three.json.gz",
+      "mode": "rift3",
+      "members": [
+        "alice",
+        "ruri",
+        "cecilia"
+      ],
+      "slots": [
+        0,
+        1,
+        3
+      ],
+      "seed": 11010000,
+      "entrySymmetry": false,
+      "worldBossInvincible": false,
+      "godot": {
+        "outcome": "wipe",
+        "elapsedSec": 25.766666666666485,
+        "wipeSec": 25.766666666666485,
+        "primaryDps": 6466755.183189127,
+        "partyDps": 6466755.183189127,
+        "sustainPct": 3.919500334668092,
+        "ownerDps": {
+          "alice": 1995064.457991993,
+          "cecilia": 3171470.416525089,
+          "ruri": 1300220.308672045
+        }
+      },
+      "sim": {
+        "outcome": "wipe",
+        "elapsedSec": 15.566666666666666,
+        "wipeSec": 15.566666666666666,
+        "primaryDps": 9395592.248749359,
+        "partyDps": 9395592.248749359,
+        "sustainPct": 3.1700054224571974,
+        "ownerDps": {
+          "alice": 1243563.6378520792,
+          "ruri": 1888544.2435848357,
+          "cecilia": 6263484.367312445
+        },
+        "ownerDamage": {
+          "alice": 19358140.6292307,
+          "ruri": 29398338.725137275,
+          "cecilia": 97501573.3178304
+        }
+      },
+      "err": {
+        "dpsPct": 45.29,
+        "elapsedSec": 10.2,
+        "sustainPp": 0.75,
+        "outcomeMatch": true
+      }
+    },
+    {
+      "caseId": "rift4_alice_ruri_historie_cecilia",
+      "suite": "legacy-s1s4",
+      "source": "reused:실전판독_v1/ticket-017-swap.json.gz",
+      "mode": "rift4",
+      "members": [
+        "alice",
+        "ruri",
+        "historie",
+        "cecilia"
+      ],
+      "slots": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "seed": 11010000,
+      "entrySymmetry": false,
+      "worldBossInvincible": false,
+      "godot": {
+        "outcome": "wipe",
+        "elapsedSec": 79.39999999999678,
+        "wipeSec": 79.39999999999678,
+        "primaryDps": 7107601.514176523,
+        "partyDps": 7107601.514176523,
+        "sustainPct": 10.770220837770388,
+        "ownerDps": {
+          "alice": 3921862.488174138,
+          "cecilia": 1287954.7854694074,
+          "historie": 1142982.384834099,
+          "ruri": 754801.8556988796
+        }
+      },
+      "sim": {
+        "outcome": "wipe",
+        "elapsedSec": 92.81666666666666,
+        "wipeSec": 92.81666666666666,
+        "primaryDps": 15081531.27766841,
+        "partyDps": 15081531.27766841,
+        "sustainPct": 27.904394900846224,
+        "ownerDps": {
+          "alice": 1837300.6843675869,
+          "ruri": 2089094.6524768355,
+          "historie": 1008854.0616404935,
+          "cecilia": 10146281.879183495
+        },
+        "ownerDamage": {
+          "alice": 170532125.18738484,
+          "ruri": 193902801.99405828,
+          "historie": 93638471.15459846,
+          "cecilia": 941744063.0862147
+        }
+      },
+      "err": {
+        "dpsPct": 112.19,
+        "elapsedSec": 13.42,
+        "sustainPp": 17.13,
+        "outcomeMatch": true
+      }
+    },
+    {
+      "caseId": "wb_solo_estea",
+      "suite": "legacy-s1s4",
+      "source": "new:golden/raw/wb_solo_estea.json.gz",
+      "mode": "worldSolo",
+      "members": [
+        "estea"
+      ],
+      "slots": [
+        0
+      ],
+      "seed": 11010000,
+      "entrySymmetry": false,
+      "worldBossInvincible": false,
+      "godot": {
+        "outcome": "wipe",
+        "elapsedSec": 30,
+        "wipeSec": 30,
+        "primaryDps": 217669.26666666666,
+        "partyDps": 217669.26666666666,
+        "sustainPct": 9.923269194493129,
+        "ownerDps": {
+          "estea": 217669.26666666666
+        }
+      },
+      "sim": {
+        "outcome": "wipe",
+        "elapsedSec": 21.166666666666668,
+        "wipeSec": 21.166666666666668,
+        "primaryDps": 156054.80555555556,
+        "partyDps": 156054.80555555556,
+        "sustainPct": 6.671047391478927,
+        "ownerDps": {
+          "estea": 156054.80555555556
+        },
+        "ownerDamage": {
+          "estea": 28089865
+        }
+      },
+      "err": {
+        "dpsPct": 28.31,
+        "elapsedSec": 8.83,
+        "sustainPp": 3.25,
+        "outcomeMatch": true
+      }
+    },
+    {
+      "caseId": "wb_solo_ruri",
+      "suite": "legacy-s1s4",
+      "source": "new:golden/raw/wb_solo_ruri.json.gz",
+      "mode": "worldSolo",
+      "members": [
+        "ruri"
+      ],
+      "slots": [
+        0
+      ],
+      "seed": 11010000,
+      "entrySymmetry": false,
+      "worldBossInvincible": false,
+      "godot": {
+        "outcome": "wipe",
+        "elapsedSec": 61,
+        "wipeSec": 61,
+        "primaryDps": 111884.02777777778,
+        "partyDps": 111884.02777777778,
+        "sustainPct": 20.985898887004357,
+        "ownerDps": {
+          "ruri": 111884.02777777778
+        }
+      },
+      "sim": {
+        "outcome": "wipe",
+        "elapsedSec": 61.516666666666666,
+        "wipeSec": 61.516666666666666,
+        "primaryDps": 91886.57777777778,
+        "partyDps": 91886.57777777778,
+        "sustainPct": 21.513029512253492,
+        "ownerDps": {
+          "ruri": 91886.57777777778
+        },
+        "ownerDamage": {
+          "ruri": 16539584
+        }
+      },
+      "err": {
+        "dpsPct": 17.87,
+        "elapsedSec": 0.52,
+        "sustainPp": 0.53,
+        "outcomeMatch": true
+      }
+    },
+    {
+      "caseId": "wb_solo_chloe",
+      "suite": "legacy-s1s4",
+      "source": "new:golden/raw/wb_solo_chloe.json.gz",
+      "mode": "worldSolo",
+      "members": [
+        "chloe"
+      ],
+      "slots": [
+        0
+      ],
+      "seed": 11010000,
+      "entrySymmetry": false,
+      "worldBossInvincible": false,
+      "godot": {
+        "outcome": "wipe",
+        "elapsedSec": 61,
+        "wipeSec": 61,
+        "primaryDps": 487824.35,
+        "partyDps": 487824.35,
+        "sustainPct": 21.783285124401782,
+        "ownerDps": {
+          "chloe": 487824.35
+        }
+      },
+      "sim": {
+        "outcome": "wipe",
+        "elapsedSec": 61.016666666666666,
+        "wipeSec": 61.016666666666666,
+        "primaryDps": 696525.7611111111,
+        "partyDps": 696525.7611111111,
+        "sustainPct": 21.0535250162454,
+        "ownerDps": {
+          "chloe": 696525.7611111111
+        },
+        "ownerDamage": {
+          "chloe": 125374637
+        }
+      },
+      "err": {
+        "dpsPct": 42.78,
+        "elapsedSec": 0.02,
+        "sustainPp": 0.73,
+        "outcomeMatch": true
+      }
+    },
+    {
+      "caseId": "wb_solo_narang",
+      "suite": "legacy-s1s4",
+      "source": "new:golden/raw/wb_solo_narang.json.gz",
+      "mode": "worldSolo",
+      "members": [
+        "narang"
+      ],
+      "slots": [
+        0
+      ],
+      "seed": 11010000,
+      "entrySymmetry": false,
+      "worldBossInvincible": false,
+      "godot": {
+        "outcome": "wipe",
+        "elapsedSec": 61,
+        "wipeSec": 61,
+        "primaryDps": 595046.2555555556,
+        "partyDps": 595046.2555555556,
+        "sustainPct": 21.403652874718738,
+        "ownerDps": {
+          "narang": 595046.2555555556
+        }
+      },
+      "sim": {
+        "outcome": "wipe",
+        "elapsedSec": 61.016666666666666,
+        "wipeSec": 61.016666666666666,
+        "primaryDps": 676220.4611111111,
+        "partyDps": 676220.4611111111,
+        "sustainPct": 21.482545222074165,
+        "ownerDps": {
+          "narang": 676220.4611111111
+        },
+        "ownerDamage": {
+          "narang": 121719683
+        }
+      },
+      "err": {
+        "dpsPct": 13.64,
+        "elapsedSec": 0.02,
+        "sustainPp": 0.08,
+        "outcomeMatch": true
+      }
+    },
+    {
+      "caseId": "wb_solo_elise",
+      "suite": "legacy-s1s4",
+      "source": "new:golden/raw/wb_solo_elise.json.gz",
+      "mode": "worldSolo",
+      "members": [
+        "elise"
+      ],
+      "slots": [
+        0
+      ],
+      "seed": 11010000,
+      "entrySymmetry": false,
+      "worldBossInvincible": false,
+      "godot": {
+        "outcome": "wipe",
+        "elapsedSec": 61.5,
+        "wipeSec": 61.5,
+        "primaryDps": 70858.69444444444,
+        "partyDps": 70858.69444444444,
+        "sustainPct": 20.96475913669147,
+        "ownerDps": {
+          "elise": 70858.69444444444
+        }
+      },
+      "sim": {
+        "outcome": "wipe",
+        "elapsedSec": 30.016666666666666,
+        "wipeSec": 30.016666666666666,
+        "primaryDps": 37878.03888888889,
+        "partyDps": 37878.03888888889,
+        "sustainPct": 12.12540458944618,
+        "ownerDps": {
+          "elise": 37878.03888888889
+        },
+        "ownerDamage": {
+          "elise": 6818047
+        }
+      },
+      "err": {
+        "dpsPct": 46.54,
+        "elapsedSec": 31.48,
+        "sustainPp": 8.84,
+        "outcomeMatch": true
+      }
+    },
+    {
+      "caseId": "wb_solo_noah",
+      "suite": "legacy-s1s4",
+      "source": "new:golden/raw/wb_solo_noah.json.gz",
+      "mode": "worldSolo",
+      "members": [
+        "noah"
+      ],
+      "slots": [
+        0
+      ],
+      "seed": 11010000,
+      "entrySymmetry": false,
+      "worldBossInvincible": false,
+      "godot": {
+        "outcome": "wipe",
+        "elapsedSec": 30,
+        "wipeSec": 30,
+        "primaryDps": 146831.81666666668,
+        "partyDps": 146831.81666666668,
+        "sustainPct": 6.633942233123092,
+        "ownerDps": {
+          "noah": 146831.81666666668
+        }
+      },
+      "sim": {
+        "outcome": "wipe",
+        "elapsedSec": 21.066666666666666,
+        "wipeSec": 21.066666666666666,
+        "primaryDps": 92414.17222222222,
+        "partyDps": 92414.17222222222,
+        "sustainPct": 7.3246225380262375,
+        "ownerDps": {
+          "noah": 92414.17222222222
+        },
+        "ownerDamage": {
+          "noah": 16634551
+        }
+      },
+      "err": {
+        "dpsPct": 37.06,
+        "elapsedSec": 8.93,
+        "sustainPp": 0.69,
+        "outcomeMatch": true
+      }
+    },
+    {
+      "caseId": "wb_solo_suu",
+      "suite": "legacy-s1s4",
+      "source": "new:golden/raw/wb_solo_suu.json.gz",
+      "mode": "worldSolo",
+      "members": [
+        "suu"
+      ],
+      "slots": [
+        0
+      ],
+      "seed": 11010000,
+      "entrySymmetry": false,
+      "worldBossInvincible": false,
+      "godot": {
+        "outcome": "wipe",
+        "elapsedSec": 61.5,
+        "wipeSec": 61.5,
+        "primaryDps": 59017.85,
+        "partyDps": 59017.85,
+        "sustainPct": 21.673740803623794,
+        "ownerDps": {
+          "suu": 59017.85
+        }
+      },
+      "sim": {
+        "outcome": "wipe",
+        "elapsedSec": 61.516666666666666,
+        "wipeSec": 61.516666666666666,
+        "primaryDps": 67274.45555555556,
+        "partyDps": 67274.45555555556,
+        "sustainPct": 21.925949506385216,
+        "ownerDps": {
+          "suu": 67274.45555555556
+        },
+        "ownerDamage": {
+          "suu": 12109402
+        }
+      },
+      "err": {
+        "dpsPct": 13.99,
+        "elapsedSec": 0.02,
+        "sustainPp": 0.25,
+        "outcomeMatch": true
+      }
+    },
+    {
+      "caseId": "wb_solo_eliarnes",
+      "suite": "legacy-s1s4",
+      "source": "new:golden/raw/wb_solo_eliarnes.json.gz",
+      "mode": "worldSolo",
+      "members": [
+        "eliarnes"
+      ],
+      "slots": [
+        0
+      ],
+      "seed": 11010000,
+      "entrySymmetry": false,
+      "worldBossInvincible": false,
+      "godot": {
+        "outcome": "wipe",
+        "elapsedSec": 30,
+        "wipeSec": 30,
+        "primaryDps": 339148.1777777778,
+        "partyDps": 339148.1777777778,
+        "sustainPct": 5.864625472484059,
+        "ownerDps": {
+          "eliarnes": 339148.1777777778
+        }
+      },
+      "sim": {
+        "outcome": "wipe",
+        "elapsedSec": 30.016666666666666,
+        "wipeSec": 30.016666666666666,
+        "primaryDps": 264123.68888888886,
+        "partyDps": 264123.68888888886,
+        "sustainPct": 8.43173370503239,
+        "ownerDps": {
+          "eliarnes": 264123.68888888886
+        },
+        "ownerDamage": {
+          "eliarnes": 47542264
+        }
+      },
+      "err": {
+        "dpsPct": 22.12,
+        "elapsedSec": 0.02,
+        "sustainPp": 2.57,
+        "outcomeMatch": true
+      }
+    },
+    {
+      "caseId": "wb_solo_yuhaneul",
+      "suite": "legacy-s1s4",
+      "source": "new:golden/raw/wb_solo_yuhaneul.json.gz",
+      "mode": "worldSolo",
+      "members": [
+        "yuhaneul"
+      ],
+      "slots": [
+        0
+      ],
+      "seed": 11010000,
+      "entrySymmetry": false,
+      "worldBossInvincible": false,
+      "godot": {
+        "outcome": "wipe",
+        "elapsedSec": 14.7,
+        "wipeSec": 14.7,
+        "primaryDps": 142558.99444444446,
+        "partyDps": 142558.99444444446,
+        "sustainPct": 3.6902305295303734,
+        "ownerDps": {
+          "yuhaneul": 142558.99444444446
+        }
+      },
+      "sim": {
+        "outcome": "wipe",
+        "elapsedSec": 30.016666666666666,
+        "wipeSec": 30.016666666666666,
+        "primaryDps": 306885.27777777775,
+        "partyDps": 306885.27777777775,
+        "sustainPct": 7.8039590713153855,
+        "ownerDps": {
+          "yuhaneul": 306885.27777777775
+        },
+        "ownerDamage": {
+          "yuhaneul": 55239350
+        }
+      },
+      "err": {
+        "dpsPct": 115.27,
+        "elapsedSec": 15.32,
+        "sustainPp": 4.11,
+        "outcomeMatch": true
+      }
+    },
+    {
+      "caseId": "wb_solo_edes",
+      "suite": "legacy-s1s4",
+      "source": "new:golden/raw/wb_solo_edes.json.gz",
+      "mode": "worldSolo",
+      "members": [
+        "edes"
+      ],
+      "slots": [
+        0
+      ],
+      "seed": 11010000,
+      "entrySymmetry": false,
+      "worldBossInvincible": false,
+      "godot": {
+        "outcome": "wipe",
+        "elapsedSec": 61.5,
+        "wipeSec": 61.5,
+        "primaryDps": 388229.02222222224,
+        "partyDps": 388229.02222222224,
+        "sustainPct": 21.60601249240126,
+        "ownerDps": {
+          "edes": 388229.02222222224
+        }
+      },
+      "sim": {
+        "outcome": "wipe",
+        "elapsedSec": 61.016666666666666,
+        "wipeSec": 61.016666666666666,
+        "primaryDps": 379431.13333333336,
+        "partyDps": 379431.13333333336,
+        "sustainPct": 21.48135309899493,
+        "ownerDps": {
+          "edes": 379431.13333333336
+        },
+        "ownerDamage": {
+          "edes": 68297604
+        }
+      },
+      "err": {
+        "dpsPct": 2.27,
+        "elapsedSec": 0.48,
+        "sustainPp": 0.12,
+        "outcomeMatch": true
+      }
+    },
+    {
+      "caseId": "wb_solo_ami",
+      "suite": "legacy-s1s4",
+      "source": "new:golden/raw/wb_solo_ami.json.gz",
+      "mode": "worldSolo",
+      "members": [
+        "ami"
+      ],
+      "slots": [
+        0
+      ],
+      "seed": 11010000,
+      "entrySymmetry": false,
+      "worldBossInvincible": false,
+      "godot": {
+        "outcome": "window-complete",
+        "elapsedSec": 180,
+        "wipeSec": null,
+        "primaryDps": 1506223.4388888888,
+        "partyDps": 1506223.4388888888,
+        "sustainPct": 92.50066592956017,
+        "ownerDps": {
+          "ami": 1506223.4388888888
+        }
+      },
+      "sim": {
+        "outcome": "wipe",
+        "elapsedSec": 68.01666666666667,
+        "wipeSec": 68.01666666666667,
+        "primaryDps": 889329.4055555556,
+        "partyDps": 889329.4055555556,
+        "sustainPct": 35.86090674715491,
+        "ownerDps": {
+          "ami": 889329.4055555556
+        },
+        "ownerDamage": {
+          "ami": 160079293
+        }
+      },
+      "err": {
+        "dpsPct": 40.96,
+        "elapsedSec": 111.98,
+        "sustainPp": 56.64,
+        "outcomeMatch": false
+      }
+    },
+    {
+      "caseId": "wb_solo_goeunha",
+      "suite": "legacy-s1s4",
+      "source": "new:golden/raw/wb_solo_goeunha.json.gz",
+      "mode": "worldSolo",
+      "members": [
+        "goeunha"
+      ],
+      "slots": [
+        0
+      ],
+      "seed": 11010000,
+      "entrySymmetry": false,
+      "worldBossInvincible": false,
+      "godot": {
+        "outcome": "wipe",
+        "elapsedSec": 62,
+        "wipeSec": 62,
+        "primaryDps": 522304.4555555555,
+        "partyDps": 522304.4555555555,
+        "sustainPct": 24.215556813181404,
+        "ownerDps": {
+          "goeunha": 522304.4555555555
+        }
+      },
+      "sim": {
+        "outcome": "wipe",
+        "elapsedSec": 47.7,
+        "wipeSec": 47.7,
+        "primaryDps": 447273.06111111114,
+        "partyDps": 447273.06111111114,
+        "sustainPct": 19.433574727341448,
+        "ownerDps": {
+          "goeunha": 447273.06111111114
+        },
+        "ownerDamage": {
+          "goeunha": 80509151
+        }
+      },
+      "err": {
+        "dpsPct": 14.37,
+        "elapsedSec": 14.3,
+        "sustainPp": 4.78,
+        "outcomeMatch": true
+      }
+    },
+    {
+      "caseId": "wb_solo_hayeon",
+      "suite": "legacy-s1s4",
+      "source": "new:golden/raw/wb_solo_hayeon.json.gz",
+      "mode": "worldSolo",
+      "members": [
+        "hayeon"
+      ],
+      "slots": [
+        0
+      ],
+      "seed": 11010000,
+      "entrySymmetry": false,
+      "worldBossInvincible": false,
+      "godot": {
+        "outcome": "wipe",
+        "elapsedSec": 30,
+        "wipeSec": 30,
+        "primaryDps": 512649.5388888889,
+        "partyDps": 512649.5388888889,
+        "sustainPct": 9.851620790403746,
+        "ownerDps": {
+          "hayeon": 512649.5388888889
+        }
+      },
+      "sim": {
+        "outcome": "wipe",
+        "elapsedSec": 11.35,
+        "wipeSec": 11.35,
+        "primaryDps": 160154.22777777776,
+        "partyDps": 160154.22777777776,
+        "sustainPct": 4.895758661887886,
+        "ownerDps": {
+          "hayeon": 160154.22777777776
+        },
+        "ownerDamage": {
+          "hayeon": 28827761
+        }
+      },
+      "err": {
+        "dpsPct": 68.76,
+        "elapsedSec": 18.65,
+        "sustainPp": 4.96,
+        "outcomeMatch": true
+      }
+    },
+    {
+      "caseId": "wb_duo_ruri_rozelin",
+      "suite": "legacy-s1s4",
+      "source": "new:golden/raw/wb_duo_ruri_rozelin.json.gz",
+      "mode": "worldDuo",
+      "members": [
+        "ruri",
+        "rozelin"
+      ],
+      "slots": [
+        0,
+        1
+      ],
+      "seed": 11010000,
+      "entrySymmetry": false,
+      "worldBossInvincible": false,
+      "godot": {
+        "outcome": "window-complete",
+        "elapsedSec": 180,
+        "wipeSec": null,
+        "primaryDps": 258088.3388888889,
+        "partyDps": 389882.38333333336,
+        "sustainPct": 91.65279553745968,
+        "ownerDps": {
+          "rozelin": 131794.04444444444,
+          "ruri": 258088.3388888889
+        }
+      },
+      "sim": {
+        "outcome": "window-complete",
+        "elapsedSec": 180,
+        "wipeSec": null,
+        "primaryDps": 191931.26666666666,
+        "partyDps": 330605.4,
+        "sustainPct": 94.7780978598556,
+        "ownerDps": {
+          "ruri": 191931.26666666666,
+          "rozelin": 138674.13333333333
+        },
+        "ownerDamage": {
+          "ruri": 34547628,
+          "rozelin": 24961344
+        }
+      },
+      "err": {
+        "dpsPct": 25.63,
+        "elapsedSec": 0,
+        "sustainPp": 3.13,
+        "outcomeMatch": true
+      }
+    },
+    {
+      "caseId": "wb_duo_ruri_historie",
+      "suite": "legacy-s1s4",
+      "source": "new:golden/raw/wb_duo_ruri_historie.json.gz",
+      "mode": "worldDuo",
+      "members": [
+        "ruri",
+        "historie"
+      ],
+      "slots": [
+        0,
+        1
+      ],
+      "seed": 11010000,
+      "entrySymmetry": false,
+      "worldBossInvincible": false,
+      "godot": {
+        "outcome": "window-complete",
+        "elapsedSec": 180,
+        "wipeSec": null,
+        "primaryDps": 326352.68333333335,
+        "partyDps": 514903.80555555556,
+        "sustainPct": 91.86237033396071,
+        "ownerDps": {
+          "historie": 188551.1222222222,
+          "ruri": 326352.68333333335
+        }
+      },
+      "sim": {
+        "outcome": "window-complete",
+        "elapsedSec": 180,
+        "wipeSec": null,
+        "primaryDps": 221260.8,
+        "partyDps": 384793.2055555555,
+        "sustainPct": 95.42572521549994,
+        "ownerDps": {
+          "ruri": 221260.8,
+          "historie": 163532.40555555557
+        },
+        "ownerDamage": {
+          "ruri": 39826944,
+          "historie": 29435833
+        }
+      },
+      "err": {
+        "dpsPct": 32.2,
+        "elapsedSec": 0,
+        "sustainPp": 3.56,
+        "outcomeMatch": true
+      }
+    },
+    {
+      "caseId": "wb_duo_ruri_cecilia",
+      "suite": "legacy-s1s4",
+      "source": "new:golden/raw/wb_duo_ruri_cecilia.json.gz",
+      "mode": "worldDuo",
+      "members": [
+        "ruri",
+        "cecilia"
+      ],
+      "slots": [
+        0,
+        1
+      ],
+      "seed": 11010000,
+      "entrySymmetry": false,
+      "worldBossInvincible": false,
+      "godot": {
+        "outcome": "window-complete",
+        "elapsedSec": 180,
+        "wipeSec": null,
+        "primaryDps": 260270.8388888889,
+        "partyDps": 1493166.7666666666,
+        "sustainPct": 94.09615416203957,
+        "ownerDps": {
+          "cecilia": 1232895.927777778,
+          "ruri": 260270.8388888889
+        }
+      },
+      "sim": {
+        "outcome": "window-complete",
+        "elapsedSec": 180,
+        "wipeSec": null,
+        "primaryDps": 212190.67222222223,
+        "partyDps": 1355813.5833333333,
+        "sustainPct": 95.66831931850743,
+        "ownerDps": {
+          "ruri": 212190.67222222223,
+          "cecilia": 1143622.911111111
+        },
+        "ownerDamage": {
+          "ruri": 38194321,
+          "cecilia": 205852124
+        }
+      },
+      "err": {
+        "dpsPct": 18.47,
+        "elapsedSec": 0,
+        "sustainPp": 1.57,
+        "outcomeMatch": true
+      }
+    },
+    {
+      "caseId": "wb_duo_ruri_pina",
+      "suite": "legacy-s1s4",
+      "source": "new:golden/raw/wb_duo_ruri_pina.json.gz",
+      "mode": "worldDuo",
+      "members": [
+        "ruri",
+        "pina"
+      ],
+      "slots": [
+        0,
+        1
+      ],
+      "seed": 11010000,
+      "entrySymmetry": false,
+      "worldBossInvincible": false,
+      "godot": {
+        "outcome": "window-complete",
+        "elapsedSec": 180,
+        "wipeSec": null,
+        "primaryDps": 294434.7,
+        "partyDps": 479527.5,
+        "sustainPct": 90.06754316316206,
+        "ownerDps": {
+          "pina": 185092.8,
+          "ruri": 294434.7
+        }
+      },
+      "sim": {
+        "outcome": "wipe",
+        "elapsedSec": 125.01666666666667,
+        "wipeSec": 125.01666666666667,
+        "primaryDps": 155774.42777777778,
+        "partyDps": 261565.91666666666,
+        "sustainPct": 65.78664092698257,
+        "ownerDps": {
+          "ruri": 155774.42777777778,
+          "pina": 105791.48888888888
+        },
+        "ownerDamage": {
+          "ruri": 28039397,
+          "pina": 19042468
+        }
+      },
+      "err": {
+        "dpsPct": 47.09,
+        "elapsedSec": 54.98,
+        "sustainPp": 24.28,
+        "outcomeMatch": false
+      }
+    },
+    {
+      "caseId": "wb_duo_ruri_luna",
+      "suite": "legacy-s1s4",
+      "source": "new:golden/raw/wb_duo_ruri_luna.json.gz",
+      "mode": "worldDuo",
+      "members": [
+        "ruri",
+        "luna"
+      ],
+      "slots": [
+        0,
+        1
+      ],
+      "seed": 11010000,
+      "entrySymmetry": false,
+      "worldBossInvincible": false,
+      "godot": {
+        "outcome": "window-complete",
+        "elapsedSec": 180,
+        "wipeSec": null,
+        "primaryDps": 268391.4,
+        "partyDps": 375005.25,
+        "sustainPct": 95.49478842045323,
+        "ownerDps": {
+          "luna": 106613.85,
+          "ruri": 268391.4
+        }
+      },
+      "sim": {
+        "outcome": "window-complete",
+        "elapsedSec": 180,
+        "wipeSec": null,
+        "primaryDps": 206551.4611111111,
+        "partyDps": 289327.7166666667,
+        "sustainPct": 97.48118445775687,
+        "ownerDps": {
+          "ruri": 206551.4611111111,
+          "luna": 82776.25555555556
+        },
+        "ownerDamage": {
+          "ruri": 37179263,
+          "luna": 14899726
+        }
+      },
+      "err": {
+        "dpsPct": 23.04,
+        "elapsedSec": 0,
+        "sustainPp": 1.99,
+        "outcomeMatch": true
+      }
+    },
+    {
+      "caseId": "wb_duo_ruri_batty",
+      "suite": "legacy-s1s4",
+      "source": "new:golden/raw/wb_duo_ruri_batty.json.gz",
+      "mode": "worldDuo",
+      "members": [
+        "ruri",
+        "batty"
+      ],
+      "slots": [
+        0,
+        1
+      ],
+      "seed": 11010000,
+      "entrySymmetry": false,
+      "worldBossInvincible": false,
+      "godot": {
+        "outcome": "window-complete",
+        "elapsedSec": 180,
+        "wipeSec": null,
+        "primaryDps": 288842.2444444444,
+        "partyDps": 982147.0722222222,
+        "sustainPct": 92.93135991112823,
+        "ownerDps": {
+          "batty": 693304.8277777778,
+          "ruri": 288842.2444444444
+        }
+      },
+      "sim": {
+        "outcome": "wipe",
+        "elapsedSec": 124.01666666666667,
+        "wipeSec": 124.01666666666667,
+        "primaryDps": 250422.32222222222,
+        "partyDps": 838466.0333333333,
+        "sustainPct": 65.25529796090187,
+        "ownerDps": {
+          "ruri": 250422.32222222222,
+          "batty": 588043.7111111111
+        },
+        "ownerDamage": {
+          "ruri": 45076018,
+          "batty": 105847868
+        }
+      },
+      "err": {
+        "dpsPct": 13.3,
+        "elapsedSec": 55.98,
+        "sustainPp": 27.68,
+        "outcomeMatch": false
+      }
+    },
+    {
+      "caseId": "wb_duo_ruri_jupiter",
+      "suite": "legacy-s1s4",
+      "source": "new:golden/raw/wb_duo_ruri_jupiter.json.gz",
+      "mode": "worldDuo",
+      "members": [
+        "ruri",
+        "jupiter"
+      ],
+      "slots": [
+        0,
+        1
+      ],
+      "seed": 11010000,
+      "entrySymmetry": false,
+      "worldBossInvincible": false,
+      "godot": {
+        "outcome": "window-complete",
+        "elapsedSec": 180,
+        "wipeSec": null,
+        "primaryDps": 336552.3222222222,
+        "partyDps": 1880286.161111111,
+        "sustainPct": 54.7451574200251,
+        "ownerDps": {
+          "jupiter": 1543733.838888889,
+          "ruri": 336552.3222222222
+        }
+      },
+      "sim": {
+        "outcome": "window-complete",
+        "elapsedSec": 180,
+        "wipeSec": null,
+        "primaryDps": 250848.79444444444,
+        "partyDps": 1649655.911111111,
+        "sustainPct": 57.8879869052287,
+        "ownerDps": {
+          "ruri": 250848.79444444444,
+          "jupiter": 1398807.1166666667
+        },
+        "ownerDamage": {
+          "ruri": 45152783,
+          "jupiter": 251785281
+        }
+      },
+      "err": {
+        "dpsPct": 25.47,
+        "elapsedSec": 0,
+        "sustainPp": 3.14,
+        "outcomeMatch": true
+      }
+    },
+    {
+      "caseId": "wb_duo_estea_cecilia",
+      "suite": "legacy-s1s4",
+      "source": "new:golden/raw/wb_duo_estea_cecilia.json.gz",
+      "mode": "worldDuo",
+      "members": [
+        "estea",
+        "cecilia"
+      ],
+      "slots": [
+        0,
+        1
+      ],
+      "seed": 11010000,
+      "entrySymmetry": false,
+      "worldBossInvincible": false,
+      "godot": {
+        "outcome": "window-complete",
+        "elapsedSec": 180,
+        "wipeSec": null,
+        "primaryDps": 1719333.8666666667,
+        "partyDps": 2886322.8,
+        "sustainPct": 91.96979607446767,
+        "ownerDps": {
+          "cecilia": 1166988.9333333333,
+          "estea": 1719333.8666666667
+        }
+      },
+      "sim": {
+        "outcome": "window-complete",
+        "elapsedSec": 180,
+        "wipeSec": null,
+        "primaryDps": 1608928.5277777778,
+        "partyDps": 2801831.7555555557,
+        "sustainPct": 99.08527058731137,
+        "ownerDps": {
+          "estea": 1608928.5277777778,
+          "cecilia": 1192903.2277777777
+        },
+        "ownerDamage": {
+          "estea": 289607135,
+          "cecilia": 214722581
+        }
+      },
+      "err": {
+        "dpsPct": 6.42,
+        "elapsedSec": 0,
+        "sustainPp": 7.12,
+        "outcomeMatch": true
+      }
+    },
+    {
+      "caseId": "wb_duo_elise_batty",
+      "suite": "legacy-s1s4",
+      "source": "new:golden/raw/wb_duo_elise_batty.json.gz",
+      "mode": "worldDuo",
+      "members": [
+        "elise",
+        "batty"
+      ],
+      "slots": [
+        0,
+        1
+      ],
+      "seed": 11010000,
+      "entrySymmetry": false,
+      "worldBossInvincible": false,
+      "godot": {
+        "outcome": "window-complete",
+        "elapsedSec": 180,
+        "wipeSec": null,
+        "primaryDps": 235738.17777777778,
+        "partyDps": 925440.7777777778,
+        "sustainPct": 83.29669495809152,
+        "ownerDps": {
+          "batty": 689702.6,
+          "elise": 235738.17777777778
+        }
+      },
+      "sim": {
+        "outcome": "window-complete",
+        "elapsedSec": 180,
+        "wipeSec": null,
+        "primaryDps": 311619.80555555556,
+        "partyDps": 1098691.4222222222,
+        "sustainPct": 86.1065167669087,
+        "ownerDps": {
+          "elise": 311619.80555555556,
+          "batty": 787071.6166666667
+        },
+        "ownerDamage": {
+          "elise": 56091565,
+          "batty": 141672891
+        }
+      },
+      "err": {
+        "dpsPct": 32.19,
+        "elapsedSec": 0,
+        "sustainPp": 2.81,
+        "outcomeMatch": true
+      }
+    },
+    {
+      "caseId": "rift4_estea_ruri_noah_cecilia",
+      "suite": "legacy-s1s4",
+      "source": "new:golden/raw/rift4_estea_ruri_noah_cecilia.json.gz",
+      "mode": "rift4",
+      "members": [
+        "estea",
+        "ruri",
+        "noah",
+        "cecilia"
+      ],
+      "slots": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "seed": 11010000,
+      "entrySymmetry": false,
+      "worldBossInvincible": false,
+      "godot": {
+        "outcome": "wipe",
+        "elapsedSec": 48.083333333331886,
+        "wipeSec": 48.083333333331886,
+        "primaryDps": 25025412.58739245,
+        "partyDps": 25025412.58739245,
+        "sustainPct": 7.894251289589602,
+        "ownerDps": {
+          "cecilia": 8040340.454580923,
+          "estea": 4734188.013341234,
+          "noah": 10382888.892212838,
+          "ruri": 1867995.2272574564
+        }
+      },
+      "sim": {
+        "outcome": "wipe",
+        "elapsedSec": 57.25,
+        "wipeSec": 57.25,
+        "primaryDps": 22660334.553243034,
+        "partyDps": 22660334.553243034,
+        "sustainPct": 12.44104477027458,
+        "ownerDps": {
+          "estea": 2177614.258770626,
+          "ruri": 1308205.780405425,
+          "noah": 13195658.102268841,
+          "cecilia": 5978856.411798139
+        },
+        "ownerDamage": {
+          "estea": 124668416.31461833,
+          "ruri": 74894780.92821059,
+          "noah": 755451426.3548912,
+          "cecilia": 342289529.57544345
+        }
+      },
+      "err": {
+        "dpsPct": 9.45,
+        "elapsedSec": 9.17,
+        "sustainPp": 4.55,
+        "outcomeMatch": true
+      }
+    },
+    {
+      "caseId": "rift3_estea_ruri_noah",
+      "suite": "legacy-s1s4",
+      "source": "new:golden/raw/rift3_estea_ruri_noah.json.gz",
+      "mode": "rift3",
+      "members": [
+        "estea",
+        "ruri",
+        "noah"
+      ],
+      "slots": [
+        0,
+        1,
+        2
+      ],
+      "seed": 11010000,
+      "entrySymmetry": false,
+      "worldBossInvincible": false,
+      "godot": {
+        "outcome": "wipe",
+        "elapsedSec": 5.18333333333332,
+        "wipeSec": 5.18333333333332,
+        "primaryDps": 15258847.551607128,
+        "partyDps": 15258847.551607128,
+        "sustainPct": 1.4184293494588966,
+        "ownerDps": {
+          "estea": 5009275.755627022,
+          "noah": 8720189.827955458,
+          "ruri": 1529381.9680246476
+        }
+      },
+      "sim": {
+        "outcome": "wipe",
+        "elapsedSec": 8.233333333333333,
+        "wipeSec": 8.233333333333333,
+        "primaryDps": 13431566.513009632,
+        "partyDps": 13431566.513009632,
+        "sustainPct": 1.3524981310305495,
+        "ownerDps": {
+          "estea": 2814869.6645784574,
+          "ruri": 134107.4089068826,
+          "noah": 10482589.439524291
+        },
+        "ownerDamage": {
+          "estea": 23175760.23836263,
+          "ruri": 1104151,
+          "noah": 86306653.05208333
+        }
+      },
+      "err": {
+        "dpsPct": 11.98,
+        "elapsedSec": 3.05,
+        "sustainPp": 0.07,
+        "outcomeMatch": true
+      }
+    },
+    {
+      "caseId": "rift4_chloe_narang_edes_rozelin",
+      "suite": "legacy-s1s4",
+      "source": "new:golden/raw/rift4_chloe_narang_edes_rozelin.json.gz",
+      "mode": "rift4",
+      "members": [
+        "chloe",
+        "narang",
+        "edes",
+        "rozelin"
+      ],
+      "slots": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "seed": 11010000,
+      "entrySymmetry": false,
+      "worldBossInvincible": false,
+      "godot": {
+        "outcome": "wipe",
+        "elapsedSec": 67.3833333333308,
+        "wipeSec": 67.3833333333308,
+        "primaryDps": 14805473.205372075,
+        "partyDps": 14805473.205372075,
+        "sustainPct": 13.556040353266807,
+        "ownerDps": {
+          "chloe": 2821460.7459311835,
+          "edes": 3587435.941450163,
+          "narang": 7861777.54996522,
+          "rozelin": 534798.9680255088
+        }
+      },
+      "sim": {
+        "outcome": "wipe",
+        "elapsedSec": 8.466666666666667,
+        "wipeSec": 8.466666666666667,
+        "primaryDps": 19623040.314991947,
+        "partyDps": 19623040.314991947,
+        "sustainPct": 2.317231724360191,
+        "ownerDps": {
+          "chloe": 7109037.747389298,
+          "narang": 5329082.219202445,
+          "edes": 6866282.907455324,
+          "rozelin": 318637.4409448819
+        },
+        "ownerDamage": {
+          "chloe": 60189852.92789606,
+          "narang": 45119562.789247364,
+          "edes": 58134528.61645508,
+          "rozelin": 2697797
+        }
+      },
+      "err": {
+        "dpsPct": 32.54,
+        "elapsedSec": 58.92,
+        "sustainPp": 11.24,
+        "outcomeMatch": true
+      }
+    },
+    {
+      "caseId": "rift4_ami_sia_hayeon_batty",
+      "suite": "legacy-s1s4",
+      "source": "new:golden/raw/rift4_ami_sia_hayeon_batty.json.gz",
+      "mode": "rift4",
+      "members": [
+        "ami",
+        "sia",
+        "hayeon",
+        "batty"
+      ],
+      "slots": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "seed": 11010000,
+      "entrySymmetry": false,
+      "worldBossInvincible": false,
+      "godot": {
+        "outcome": "wipe",
+        "elapsedSec": 40.13333333333234,
+        "wipeSec": 40.13333333333234,
+        "primaryDps": 19091896.928357534,
+        "partyDps": 19091896.928357534,
+        "sustainPct": 6.411936725886392,
+        "ownerDps": {
+          "ami": 15579969.735202849,
+          "batty": 995272.6933837696,
+          "hayeon": 1561953.6512147516,
+          "sia": 954700.8485561666
+        }
+      },
+      "sim": {
+        "outcome": "wipe",
+        "elapsedSec": 13.883333333333333,
+        "wipeSec": 13.883333333333333,
+        "primaryDps": 23698671.639805086,
+        "partyDps": 23698671.639805086,
+        "sustainPct": 2.9865537686810475,
+        "ownerDps": {
+          "ami": 10941534.649790358,
+          "sia": 980022.5773160827,
+          "hayeon": 9691169.975623224,
+          "batty": 2085944.4370754187
+        },
+        "ownerDamage": {
+          "ami": 151904972.72125614,
+          "sia": 13605980.115071613,
+          "hayeon": 134545743.1615691,
+          "batty": 28959861.934730396
+        }
+      },
+      "err": {
+        "dpsPct": 24.13,
+        "elapsedSec": 26.25,
+        "sustainPp": 3.43,
+        "outcomeMatch": true
+      }
+    },
+    {
+      "caseId": "rift4_estea_chloe_rozelin_batty",
+      "suite": "legacy-s1s4",
+      "source": "new:golden/raw/rift4_estea_chloe_rozelin_batty.json.gz",
+      "mode": "rift4",
+      "members": [
+        "estea",
+        "chloe",
+        "rozelin",
+        "batty"
+      ],
+      "slots": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "seed": 11010000,
+      "entrySymmetry": false,
+      "worldBossInvincible": false,
+      "godot": {
+        "outcome": "wipe",
+        "elapsedSec": 29.499999999999606,
+        "wipeSec": 29.499999999999606,
+        "primaryDps": 11717013.41822778,
+        "partyDps": 11717013.41822778,
+        "sustainPct": 4.34541306268537,
+        "ownerDps": {
+          "batty": 2626362.0312996907,
+          "chloe": 2361241.1387050105,
+          "estea": 6071815.905060665,
+          "rozelin": 657594.3431624161
+        }
+      },
+      "sim": {
+        "outcome": "wipe",
+        "elapsedSec": 23.333333333333332,
+        "wipeSec": 23.333333333333332,
+        "primaryDps": 16879935.742351513,
+        "partyDps": 16879935.742351513,
+        "sustainPct": 5.917120468386621,
+        "ownerDps": {
+          "estea": 4642790.758927875,
+          "chloe": 8680080.613845302,
+          "rozelin": 343078.67142857146,
+          "batty": 3213985.698149765
+        },
+        "ownerDamage": {
+          "estea": 108331784.37498374,
+          "chloe": 202535214.32305703,
+          "rozelin": 8005169,
+          "batty": 74992999.6234945
+        }
+      },
+      "err": {
+        "dpsPct": 44.06,
+        "elapsedSec": 6.17,
+        "sustainPp": 1.57,
+        "outcomeMatch": true
+      }
+    },
+    {
+      "caseId": "rift4_ruri_rozelin_historie_cecilia",
+      "suite": "legacy-s1s4",
+      "source": "new:golden/raw/rift4_ruri_rozelin_historie_cecilia.json.gz",
+      "mode": "rift4",
+      "members": [
+        "ruri",
+        "rozelin",
+        "historie",
+        "cecilia"
+      ],
+      "slots": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "seed": 11010000,
+      "entrySymmetry": false,
+      "worldBossInvincible": false,
+      "godot": {
+        "outcome": "timeout",
+        "elapsedSec": 280.000000000074,
+        "wipeSec": null,
+        "primaryDps": 9239258.063034216,
+        "partyDps": 9239258.063034216,
+        "sustainPct": 84.45910091723381,
+        "ownerDps": {
+          "cecilia": 7032523.2137059625,
+          "historie": 696459.3189604395,
+          "rozelin": 734626.2316756443,
+          "ruri": 775649.2986921696
+        }
+      },
+      "sim": {
+        "outcome": "timeout",
+        "elapsedSec": 270,
+        "wipeSec": null,
+        "primaryDps": 10408386.633168647,
+        "partyDps": 10408386.633168647,
+        "sustainPct": 85.76400428003478,
+        "ownerDps": {
+          "ruri": 1331460.781306203,
+          "rozelin": 579263.5300199166,
+          "historie": 641348.5059835769,
+          "cecilia": 7856313.815858952
+        },
+        "ownerDamage": {
+          "ruri": 359494410.9526748,
+          "rozelin": 156401153.10537747,
+          "historie": 173164096.61556575,
+          "cecilia": 2121204730.2819169
+        }
+      },
+      "err": {
+        "dpsPct": 12.65,
+        "elapsedSec": 10,
+        "sustainPp": 1.3,
+        "outcomeMatch": true
+      }
+    },
+    {
+      "caseId": "wb_s5s8_ami",
+      "suite": "s5s8-ab",
+      "source": "godot-obt-r101-s5s8",
+      "mode": "worldSolo",
+      "members": [
+        "ami"
+      ],
+      "slots": [
+        0
+      ],
+      "seed": 11010000,
+      "entrySymmetry": true,
+      "worldBossInvincible": true,
+      "godot": {
+        "outcome": "window-complete",
+        "elapsedSec": 180,
+        "wipeSec": null,
+        "primaryDps": 3730388.6555555556,
+        "partyDps": 3730388.6555555556,
+        "sustainPct": 100,
+        "ownerDps": {
+          "ami": 3730388.6555555556
+        }
+      },
+      "sim": {
+        "outcome": "window-complete",
+        "elapsedSec": 180,
+        "wipeSec": null,
+        "primaryDps": 4063637.2333333334,
+        "partyDps": 4063637.2333333334,
+        "sustainPct": 100,
+        "ownerDps": {
+          "ami": 4063637.2333333334
+        },
+        "ownerDamage": {
+          "ami": 731454702
+        }
+      },
+      "err": {
+        "dpsPct": 8.93,
+        "elapsedSec": 0,
+        "sustainPp": 0,
+        "outcomeMatch": true
+      }
+    },
+    {
+      "caseId": "wb_s5s8_hayeon",
+      "suite": "s5s8-ab",
+      "source": "godot-obt-r101-s5s8",
+      "mode": "worldSolo",
+      "members": [
+        "hayeon"
+      ],
+      "slots": [
+        0
+      ],
+      "seed": 11010000,
+      "entrySymmetry": true,
+      "worldBossInvincible": true,
+      "godot": {
+        "outcome": "window-complete",
+        "elapsedSec": 180,
+        "wipeSec": null,
+        "primaryDps": 4580866.094444444,
+        "partyDps": 4580866.094444444,
+        "sustainPct": 100,
+        "ownerDps": {
+          "hayeon": 4580866.094444444
+        }
+      },
+      "sim": {
+        "outcome": "window-complete",
+        "elapsedSec": 180,
+        "wipeSec": null,
+        "primaryDps": 4296480.616666666,
+        "partyDps": 4296480.616666666,
+        "sustainPct": 100,
+        "ownerDps": {
+          "hayeon": 4296480.616666666
+        },
+        "ownerDamage": {
+          "hayeon": 773366511
+        }
+      },
+      "err": {
+        "dpsPct": 6.21,
+        "elapsedSec": 0,
+        "sustainPp": 0,
+        "outcomeMatch": true
+      }
+    },
+    {
+      "caseId": "wb_s5s8_eliarnes",
+      "suite": "s5s8-ab",
+      "source": "godot-obt-r101-s5s8",
+      "mode": "worldSolo",
+      "members": [
+        "eliarnes"
+      ],
+      "slots": [
+        0
+      ],
+      "seed": 11010000,
+      "entrySymmetry": true,
+      "worldBossInvincible": true,
+      "godot": {
+        "outcome": "window-complete",
+        "elapsedSec": 180,
+        "wipeSec": null,
+        "primaryDps": 4274020.866666666,
+        "partyDps": 4274020.866666666,
+        "sustainPct": 100,
+        "ownerDps": {
+          "eliarnes": 4274020.866666666
+        }
+      },
+      "sim": {
+        "outcome": "window-complete",
+        "elapsedSec": 180,
+        "wipeSec": null,
+        "primaryDps": 4471768.661111111,
+        "partyDps": 4471768.661111111,
+        "sustainPct": 100,
+        "ownerDps": {
+          "eliarnes": 4471768.661111111
+        },
+        "ownerDamage": {
+          "eliarnes": 804918359
+        }
+      },
+      "err": {
+        "dpsPct": 4.63,
+        "elapsedSec": 0,
+        "sustainPp": 0,
+        "outcomeMatch": true
+      }
+    },
+    {
+      "caseId": "wb_s5s8_ruri",
+      "suite": "s5s8-ab",
+      "source": "godot-obt-r101-s5s8",
+      "mode": "worldSolo",
+      "members": [
+        "ruri"
+      ],
+      "slots": [
+        0
+      ],
+      "seed": 11010000,
+      "entrySymmetry": true,
+      "worldBossInvincible": true,
+      "godot": {
+        "outcome": "window-complete",
+        "elapsedSec": 180,
+        "wipeSec": null,
+        "primaryDps": 4422633.633333334,
+        "partyDps": 4422633.633333334,
+        "sustainPct": 100,
+        "ownerDps": {
+          "ruri": 4422633.633333334
+        }
+      },
+      "sim": {
+        "outcome": "window-complete",
+        "elapsedSec": 180,
+        "wipeSec": null,
+        "primaryDps": 4389563.072222223,
+        "partyDps": 4389563.072222223,
+        "sustainPct": 100,
+        "ownerDps": {
+          "ruri": 4389563.072222223
+        },
+        "ownerDamage": {
+          "ruri": 790121353
+        }
+      },
+      "err": {
+        "dpsPct": 0.75,
+        "elapsedSec": 0,
+        "sustainPp": 0,
+        "outcomeMatch": true
+      }
+    },
+    {
+      "caseId": "wb_s5s8_seodohee",
+      "suite": "s5s8-ab",
+      "source": "godot-obt-r101-s5s8",
+      "mode": "worldSolo",
+      "members": [
+        "seodohee"
+      ],
+      "slots": [
+        0
+      ],
+      "seed": 11010000,
+      "entrySymmetry": true,
+      "worldBossInvincible": true,
+      "godot": {
+        "outcome": "window-complete",
+        "elapsedSec": 180,
+        "wipeSec": null,
+        "primaryDps": 4294493.566666666,
+        "partyDps": 4294493.566666666,
+        "sustainPct": 100,
+        "ownerDps": {
+          "seodohee": 4294493.566666666
+        }
+      },
+      "sim": {
+        "outcome": "window-complete",
+        "elapsedSec": 180,
+        "wipeSec": null,
+        "primaryDps": 3756504.894444444,
+        "partyDps": 3756504.894444444,
+        "sustainPct": 100,
+        "ownerDps": {
+          "seodohee": 3756504.894444444
+        },
+        "ownerDamage": {
+          "seodohee": 676170881
+        }
+      },
+      "err": {
+        "dpsPct": 12.53,
+        "elapsedSec": 0,
+        "sustainPp": 0,
+        "outcomeMatch": true
+      }
+    },
+    {
+      "caseId": "wb_s5s8_narang",
+      "suite": "s5s8-ab",
+      "source": "godot-obt-r101-s5s8",
+      "mode": "worldSolo",
+      "members": [
+        "narang"
+      ],
+      "slots": [
+        0
+      ],
+      "seed": 11010000,
+      "entrySymmetry": true,
+      "worldBossInvincible": true,
+      "godot": {
+        "outcome": "window-complete",
+        "elapsedSec": 180,
+        "wipeSec": null,
+        "primaryDps": 3762332.1666666665,
+        "partyDps": 3762332.1666666665,
+        "sustainPct": 100,
+        "ownerDps": {
+          "narang": 3762332.1666666665
+        }
+      },
+      "sim": {
+        "outcome": "window-complete",
+        "elapsedSec": 180,
+        "wipeSec": null,
+        "primaryDps": 3586274.9944444443,
+        "partyDps": 3586274.9944444443,
+        "sustainPct": 100,
+        "ownerDps": {
+          "narang": 3586274.9944444443
+        },
+        "ownerDamage": {
+          "narang": 645529499
+        }
+      },
+      "err": {
+        "dpsPct": 4.68,
+        "elapsedSec": 0,
+        "sustainPp": 0,
+        "outcomeMatch": true
+      }
+    },
+    {
+      "caseId": "wb_s5s8_alice",
+      "suite": "s5s8-ab",
+      "source": "godot-obt-r101-s5s8",
+      "mode": "worldSolo",
+      "members": [
+        "alice"
+      ],
+      "slots": [
+        0
+      ],
+      "seed": 11010000,
+      "entrySymmetry": true,
+      "worldBossInvincible": true,
+      "godot": {
+        "outcome": "window-complete",
+        "elapsedSec": 180,
+        "wipeSec": null,
+        "primaryDps": 4321043.883333334,
+        "partyDps": 4321043.883333334,
+        "sustainPct": 100,
+        "ownerDps": {
+          "alice": 4321043.883333334
+        }
+      },
+      "sim": {
+        "outcome": "window-complete",
+        "elapsedSec": 180,
+        "wipeSec": null,
+        "primaryDps": 3605334.511111111,
+        "partyDps": 3605334.511111111,
+        "sustainPct": 100,
+        "ownerDps": {
+          "alice": 3605334.511111111
+        },
+        "ownerDamage": {
+          "alice": 648960212
+        }
+      },
+      "err": {
+        "dpsPct": 16.56,
+        "elapsedSec": 0,
+        "sustainPp": 0,
+        "outcomeMatch": true
+      }
+    },
+    {
+      "caseId": "wb_s5s8_chloe",
+      "suite": "s5s8-ab",
+      "source": "godot-obt-r101-s5s8",
+      "mode": "worldSolo",
+      "members": [
+        "chloe"
+      ],
+      "slots": [
+        0
+      ],
+      "seed": 11010000,
+      "entrySymmetry": true,
+      "worldBossInvincible": true,
+      "godot": {
+        "outcome": "window-complete",
+        "elapsedSec": 180,
+        "wipeSec": null,
+        "primaryDps": 2440582.6277777776,
+        "partyDps": 2440582.6277777776,
+        "sustainPct": 100,
+        "ownerDps": {
+          "chloe": 2440582.6277777776
+        }
+      },
+      "sim": {
+        "outcome": "window-complete",
+        "elapsedSec": 180,
+        "wipeSec": null,
+        "primaryDps": 2924700.038888889,
+        "partyDps": 2924700.038888889,
+        "sustainPct": 100,
+        "ownerDps": {
+          "chloe": 2924700.038888889
+        },
+        "ownerDamage": {
+          "chloe": 526446007
+        }
+      },
+      "err": {
+        "dpsPct": 19.84,
+        "elapsedSec": 0,
+        "sustainPp": 0,
+        "outcomeMatch": true
+      }
+    },
+    {
+      "caseId": "wb_s5s8_moyongseol",
+      "suite": "s5s8-ab",
+      "source": "godot-obt-r101-s5s8",
+      "mode": "worldSolo",
+      "members": [
+        "moyongseol"
+      ],
+      "slots": [
+        0
+      ],
+      "seed": 11010000,
+      "entrySymmetry": true,
+      "worldBossInvincible": true,
+      "godot": {
+        "outcome": "window-complete",
+        "elapsedSec": 180,
+        "wipeSec": null,
+        "primaryDps": 3490365.9555555554,
+        "partyDps": 3490365.9555555554,
+        "sustainPct": 100,
+        "ownerDps": {
+          "moyongseol": 3490365.9555555554
+        }
+      },
+      "sim": {
+        "outcome": "window-complete",
+        "elapsedSec": 180,
+        "wipeSec": null,
+        "primaryDps": 3125711.2722222223,
+        "partyDps": 3125711.2722222223,
+        "sustainPct": 100,
+        "ownerDps": {
+          "moyongseol": 3125711.2722222223
+        },
+        "ownerDamage": {
+          "moyongseol": 562628029
+        }
+      },
+      "err": {
+        "dpsPct": 10.45,
+        "elapsedSec": 0,
+        "sustainPp": 0,
+        "outcomeMatch": true
+      }
+    },
+    {
+      "caseId": "wb_s5s8_lulu",
+      "suite": "s5s8-ab",
+      "source": "godot-obt-r101-s5s8",
+      "mode": "worldSolo",
+      "members": [
+        "lulu"
+      ],
+      "slots": [
+        0
+      ],
+      "seed": 11010000,
+      "entrySymmetry": true,
+      "worldBossInvincible": true,
+      "godot": {
+        "outcome": "window-complete",
+        "elapsedSec": 180,
+        "wipeSec": null,
+        "primaryDps": 2723492.7666666666,
+        "partyDps": 2723492.7666666666,
+        "sustainPct": 100,
+        "ownerDps": {
+          "lulu": 2723492.7666666666
+        }
+      },
+      "sim": {
+        "outcome": "window-complete",
+        "elapsedSec": 180,
+        "wipeSec": null,
+        "primaryDps": 2552832.4,
+        "partyDps": 2552832.4,
+        "sustainPct": 100,
+        "ownerDps": {
+          "lulu": 2552832.4
+        },
+        "ownerDamage": {
+          "lulu": 459509832
+        }
+      },
+      "err": {
+        "dpsPct": 6.27,
+        "elapsedSec": 0,
+        "sustainPp": 0,
+        "outcomeMatch": true
+      }
+    },
+    {
+      "caseId": "wb_s5s8_noah",
+      "suite": "s5s8-ab",
+      "source": "godot-obt-r101-s5s8",
+      "mode": "worldSolo",
+      "members": [
+        "noah"
+      ],
+      "slots": [
+        0
+      ],
+      "seed": 11010000,
+      "entrySymmetry": true,
+      "worldBossInvincible": true,
+      "godot": {
+        "outcome": "window-complete",
+        "elapsedSec": 180,
+        "wipeSec": null,
+        "primaryDps": 2813437.5222222223,
+        "partyDps": 2813437.5222222223,
+        "sustainPct": 100,
+        "ownerDps": {
+          "noah": 2813437.5222222223
+        }
+      },
+      "sim": {
+        "outcome": "window-complete",
+        "elapsedSec": 180,
+        "wipeSec": null,
+        "primaryDps": 2766679.7722222223,
+        "partyDps": 2766679.7722222223,
+        "sustainPct": 100,
+        "ownerDps": {
+          "noah": 2766679.7722222223
+        },
+        "ownerDamage": {
+          "noah": 498002359
+        }
+      },
+      "err": {
+        "dpsPct": 1.66,
+        "elapsedSec": 0,
+        "sustainPp": 0,
+        "outcomeMatch": true
+      }
+    },
+    {
+      "caseId": "wb_s5s8_ophelia",
+      "suite": "s5s8-ab",
+      "source": "godot-obt-r101-s5s8",
+      "mode": "worldSolo",
+      "members": [
+        "ophelia"
+      ],
+      "slots": [
+        0
+      ],
+      "seed": 11010000,
+      "entrySymmetry": true,
+      "worldBossInvincible": true,
+      "godot": {
+        "outcome": "window-complete",
+        "elapsedSec": 180,
+        "wipeSec": null,
+        "primaryDps": 2844237.3055555555,
+        "partyDps": 2844237.3055555555,
+        "sustainPct": 100,
+        "ownerDps": {
+          "ophelia": 2844237.3055555555
+        }
+      },
+      "sim": {
+        "outcome": "window-complete",
+        "elapsedSec": 180,
+        "wipeSec": null,
+        "primaryDps": 2460672.15,
+        "partyDps": 2460672.15,
+        "sustainPct": 100,
+        "ownerDps": {
+          "ophelia": 2460672.15
+        },
+        "ownerDamage": {
+          "ophelia": 442920987
+        }
+      },
+      "err": {
+        "dpsPct": 13.49,
+        "elapsedSec": 0,
+        "sustainPp": 0,
+        "outcomeMatch": true
+      }
+    }
+  ]
+}

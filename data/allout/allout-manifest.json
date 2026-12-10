@@ -1,0 +1,384 @@
+{
+  "schemaVersion": "allout-manifest.v1",
+  "edition": "OBT 1.12.3 r106",
+  "baseSimSchema": "voxelsim-next.v3",
+  "difficultyStep": 7,
+  "difficultyLabel": "왜곡 / 불가능 (대균열 100단)",
+  "matchupMults": {
+    "weak": 1.5,
+    "strong": 0.5,
+    "neutral": 1
+  },
+  "rulesSummary": {
+    "roundTimeLimitSec": 300,
+    "bossSpawnClockSec": 180,
+    "revivePenaltySec": 10,
+    "disjointPartiesRequired": true,
+    "aspectEliteDisabled": true,
+    "aspectVulnModelsPatched": 112,
+    "bossBenchmark": {
+      "id": "rift_boots",
+      "name": "발자국 도둑 한켤레",
+      "maxHp": 2974893842
+    }
+  },
+  "policy": {
+    "supportMin": 1,
+    "eligibleFormationsPerSlot": 31885,
+    "slotsCount": 10,
+    "topExpandPerSlot": 220,
+    "expandBuilds3Eng": 12,
+    "top1EngCompatPerSlot": 40,
+    "expandBuilds1Eng": 4,
+    "indexTopPerSlot": 2200,
+    "minHeroCoveragePerSlot": 50
+  },
+  "stages": [
+    {
+      "id": "a",
+      "name": "피의 사냥터",
+      "weekday": "월",
+      "slot1": {
+        "slotKey": "a_1",
+        "strong": [
+          "strife"
+        ],
+        "weak": [
+          "psionic"
+        ],
+        "strongName": "투쟁",
+        "weakName": "이능",
+        "boss": "발자국 도둑 한켤레 (대균열 100단)",
+        "clearCount": 437,
+        "bestClearTimeSec": 181.9,
+        "indexCount": 2269
+      },
+      "slot2": {
+        "slotKey": "a_2",
+        "strong": [
+          "nature"
+        ],
+        "weak": [
+          "holy"
+        ],
+        "strongName": "자연",
+        "weakName": "신성",
+        "boss": "발자국 도둑 한켤레 (대균열 100단)",
+        "clearCount": 396,
+        "bestClearTimeSec": 201.57,
+        "indexCount": 2257
+      }
+    },
+    {
+      "id": "b",
+      "name": "불타는 성소",
+      "weekday": "화",
+      "slot1": {
+        "slotKey": "b_1",
+        "strong": [
+          "element"
+        ],
+        "weak": [
+          "strife"
+        ],
+        "strongName": "원소",
+        "weakName": "투쟁",
+        "boss": "발자국 도둑 한켤레 (대균열 100단)",
+        "clearCount": 178,
+        "bestClearTimeSec": 227.53,
+        "indexCount": 2279
+      },
+      "slot2": {
+        "slotKey": "b_2",
+        "strong": [
+          "holy"
+        ],
+        "weak": [
+          "psionic"
+        ],
+        "strongName": "신성",
+        "weakName": "이능",
+        "boss": "발자국 도둑 한켤레 (대균열 100단)",
+        "clearCount": 383,
+        "bestClearTimeSec": 190.93,
+        "indexCount": 2230
+      }
+    },
+    {
+      "id": "c",
+      "name": "속삭이는 숲",
+      "weekday": "수",
+      "slot1": {
+        "slotKey": "c_1",
+        "strong": [
+          "nature"
+        ],
+        "weak": [
+          "element"
+        ],
+        "strongName": "자연",
+        "weakName": "원소",
+        "boss": "발자국 도둑 한켤레 (대균열 100단)",
+        "clearCount": 391,
+        "bestClearTimeSec": 198.87,
+        "indexCount": 2283
+      },
+      "slot2": {
+        "slotKey": "c_2",
+        "strong": [
+          "psionic"
+        ],
+        "weak": [
+          "strife"
+        ],
+        "strongName": "이능",
+        "weakName": "투쟁",
+        "boss": "발자국 도둑 한켤레 (대균열 100단)",
+        "clearCount": 149,
+        "bestClearTimeSec": 241.15,
+        "indexCount": 2319
+      }
+    },
+    {
+      "id": "d",
+      "name": "무너진 대성당",
+      "weekday": "목",
+      "slot1": {
+        "slotKey": "d_1",
+        "strong": [
+          "holy"
+        ],
+        "weak": [
+          "nature"
+        ],
+        "strongName": "신성",
+        "weakName": "자연",
+        "boss": "발자국 도둑 한켤레 (대균열 100단)",
+        "clearCount": 136,
+        "bestClearTimeSec": 219.88,
+        "indexCount": 2257
+      },
+      "slot2": {
+        "slotKey": "d_2",
+        "strong": [
+          "strife"
+        ],
+        "weak": [
+          "element"
+        ],
+        "strongName": "투쟁",
+        "weakName": "원소",
+        "boss": "발자국 도둑 한켤레 (대균열 100단)",
+        "clearCount": 390,
+        "bestClearTimeSec": 198.87,
+        "indexCount": 2323
+      }
+    },
+    {
+      "id": "e",
+      "name": "별이 지는 바다",
+      "weekday": "금",
+      "slot1": {
+        "slotKey": "e_1",
+        "strong": [
+          "psionic"
+        ],
+        "weak": [
+          "holy"
+        ],
+        "strongName": "이능",
+        "weakName": "신성",
+        "boss": "발자국 도둑 한켤레 (대균열 100단)",
+        "clearCount": 284,
+        "bestClearTimeSec": 213.13,
+        "indexCount": 2221
+      },
+      "slot2": {
+        "slotKey": "e_2",
+        "strong": [
+          "element"
+        ],
+        "weak": [
+          "nature"
+        ],
+        "strongName": "원소",
+        "weakName": "자연",
+        "boss": "발자국 도둑 한켤레 (대균열 100단)",
+        "clearCount": 138,
+        "bestClearTimeSec": 227.53,
+        "indexCount": 2274
+      }
+    }
+  ],
+  "support0Screening": [
+    {
+      "slotKey": "a_1",
+      "stageName": "피의 사냥터",
+      "weak": "이능",
+      "strong": "투쟁",
+      "sup0Tested": 300,
+      "sup0ClearCount": 0,
+      "sup0ClearRatePct": 0,
+      "sup0NoDeathCount": 0,
+      "sup0BestTimeSec": null,
+      "sup0BestParty": null,
+      "sup0BestDeaths": null,
+      "sup0AvgDeaths": 9.94,
+      "sup1Tested": 200,
+      "sup1ClearCount": 7,
+      "sup1ClearRatePct": 3.5,
+      "sup1NoDeathCount": 7,
+      "sup1BestTimeSec": 275.97,
+      "sup1BestParty": [
+        "historie",
+        "elise",
+        "batty",
+        "ami"
+      ],
+      "sup1BestDeaths": 0,
+      "sup1AvgDeaths": 0.96
+    },
+    {
+      "slotKey": "a_2",
+      "stageName": "피의 사냥터",
+      "weak": "신성",
+      "strong": "자연",
+      "sup0Tested": 300,
+      "sup0ClearCount": 0,
+      "sup0ClearRatePct": 0,
+      "sup0NoDeathCount": 0,
+      "sup0BestTimeSec": null,
+      "sup0BestParty": null,
+      "sup0BestDeaths": null,
+      "sup0AvgDeaths": 15.9,
+      "sup1Tested": 200,
+      "sup1ClearCount": 2,
+      "sup1ClearRatePct": 1,
+      "sup1NoDeathCount": 2,
+      "sup1BestTimeSec": 277.48,
+      "sup1BestParty": [
+        "rozelin",
+        "historie",
+        "luna",
+        "hayeon"
+      ],
+      "sup1BestDeaths": 0,
+      "sup1AvgDeaths": 1.11
+    },
+    {
+      "slotKey": "b_1",
+      "stageName": "불타는 성소",
+      "weak": "투쟁",
+      "strong": "원소",
+      "sup0Tested": 300,
+      "sup0ClearCount": 0,
+      "sup0ClearRatePct": 0,
+      "sup0NoDeathCount": 0,
+      "sup0BestTimeSec": null,
+      "sup0BestParty": null,
+      "sup0BestDeaths": null,
+      "sup0AvgDeaths": 9.19,
+      "sup1Tested": 200,
+      "sup1ClearCount": 0,
+      "sup1ClearRatePct": 0,
+      "sup1NoDeathCount": 0,
+      "sup1BestTimeSec": null,
+      "sup1BestParty": null,
+      "sup1BestDeaths": null,
+      "sup1AvgDeaths": 3.91
+    },
+    {
+      "slotKey": "c_1",
+      "stageName": "속삭이는 숲",
+      "weak": "원소",
+      "strong": "자연",
+      "sup0Tested": 300,
+      "sup0ClearCount": 0,
+      "sup0ClearRatePct": 0,
+      "sup0NoDeathCount": 0,
+      "sup0BestTimeSec": null,
+      "sup0BestParty": null,
+      "sup0BestDeaths": null,
+      "sup0AvgDeaths": 6.03,
+      "sup1Tested": 200,
+      "sup1ClearCount": 10,
+      "sup1ClearRatePct": 5,
+      "sup1NoDeathCount": 8,
+      "sup1BestTimeSec": 237.45,
+      "sup1BestParty": [
+        "historie",
+        "seodohee",
+        "suu",
+        "yuhaneul"
+      ],
+      "sup1BestDeaths": 0,
+      "sup1AvgDeaths": 2.92
+    },
+    {
+      "slotKey": "d_1",
+      "stageName": "무너진 대성당",
+      "weak": "자연",
+      "strong": "신성",
+      "sup0Tested": 300,
+      "sup0ClearCount": 0,
+      "sup0ClearRatePct": 0,
+      "sup0NoDeathCount": 0,
+      "sup0BestTimeSec": null,
+      "sup0BestParty": null,
+      "sup0BestDeaths": null,
+      "sup0AvgDeaths": 6.02,
+      "sup1Tested": 200,
+      "sup1ClearCount": 1,
+      "sup1ClearRatePct": 0.5,
+      "sup1NoDeathCount": 1,
+      "sup1BestTimeSec": 297.73,
+      "sup1BestParty": [
+        "chloe",
+        "baekriyeon",
+        "pina",
+        "batty"
+      ],
+      "sup1BestDeaths": 0,
+      "sup1AvgDeaths": 0.23
+    }
+  ],
+  "goldenAndBoundaryCheck": {
+    "rift100Parity": {
+      "passed": true,
+      "elapsedSec": 280,
+      "partyDps": 19668081
+    },
+    "matchupRatioCheck": {
+      "ruriWeakOverStrong": 2.804,
+      "noahWeakOverStrong": 1.835
+    },
+    "boundarySeed": 11010001,
+    "boundaryCases": 50,
+    "boundaryOutcomeMatchCount": 47,
+    "boundaryOutcomeMatchRatePct": 94,
+    "boundaryMedianTimeDiffSec": 5.64
+  },
+  "totalSimRuns": 358684,
+  "throughput": {
+    "workers": 30,
+    "wallSeconds": 361.32,
+    "passSeconds": {
+      "stage1Sweep": 0,
+      "stage2Expand": 332.51,
+      "stage3Amp": 23.96,
+      "stage4Boundary": 1.04
+    }
+  },
+  "scoringFormula": "복셀 총력전 점수 = 상위 파티 출전(38%, 순위가중 TOP100 + 8인 비중복 TOP50) + 전장 커버리지(17%) + 4v3 실측 딜증(15%) + 실전 DPS(15%) + 시간단축·간편성(15%) (1위 100점 정규화)",
+  "fileSizesBytes": {
+    "allout-heroes-summary.json": 254155,
+    "allout-stages.json": 4823556,
+    "allout-parties-index.json": 7174670
+  },
+  "fileHashes": {
+    "allout-heroes-summary.json": "59b3ae08fc85a23c54e30cba5513d3ade02247063cd1ccf2de1dee7c3d681db9",
+    "allout-stages.json": "7180e6edc40a1010e423607d9372d6d0af2293a4817470a9d8e104664971521d",
+    "allout-parties-index.json": "714d0353c830b9d0345084ba7205056fb3a49daa9471b0d66d4b3201c84036c0"
+  },
+  "generatedAt": "2026-12-10T19:12:41.664Z"
+}

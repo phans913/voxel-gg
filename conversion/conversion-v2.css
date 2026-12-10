@@ -1,0 +1,576 @@
+/* ==========================================================================
+   Voxel.GG v2 — No-JSON Spec Conversion Workbench Styles (Orbital Telemetry)
+   60% Visual Builder Left / 40% Live Sticky Delta Dashboard Right
+   ========================================================================== */
+
+body[data-page="conversion"] .app-shell,
+body[data-page="conversion"] .workspace-main,
+body[data-page="conversion"] .view-body,
+body[data-page="conversion"] .panel,
+body[data-page="conversion"] .toolbar,
+body[data-page="conversion"] .conv-left,
+body[data-page="conversion"] .conv-right,
+body[data-page="conversion"] #replacement,
+body[data-page="conversion"] .gear-duel,
+body[data-page="conversion"] .gear-side,
+body[data-page="conversion"] .lines-box,
+body[data-page="conversion"] .option-line-row,
+body[data-page="conversion"] .chip-builder,
+body[data-page="conversion"] .chip-row-editor,
+body[data-page="conversion"] .chip-row-fields {
+  min-width: 0;
+  max-width: 100%;
+}
+
+body[data-page="conversion"] select {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  text-overflow: ellipsis;
+}
+
+.conv-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1.45fr) minmax(300px, 1fr);
+  gap: 12px;
+  align-items: start;
+  min-width: 0;
+  max-width: 100%;
+}
+
+body[data-page="conversion"] .conversion-tabs {
+  flex-wrap: wrap;
+}
+
+body[data-page="conversion"] .conversion-tabs .seg-btn {
+  padding: 0 9px;
+  font-size: 12px;
+}
+
+@media (max-width: 560px) {
+  body[data-page="conversion"] .conversion-tabs {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    width: 100%;
+  }
+  body[data-page="conversion"] .conversion-tabs .seg-btn {
+    padding: 4px 6px;
+    font-size: 11px;
+    text-align: center;
+    white-space: normal;
+    line-height: 1.25;
+  }
+}
+
+.conv-left {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+}
+
+.conv-right {
+  min-width: 0;
+}
+
+.conv-sticky {
+  position: sticky;
+  top: calc(var(--topbar-h) + 12px);
+}
+
+.conv-body {
+  padding: 12px 14px;
+}
+
+.conv-fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(135px, 1fr));
+  gap: 8px 10px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.field > span {
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--ink-secondary);
+}
+
+.field input,
+.field select {
+  height: 34px;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  padding: 0 8px;
+  background: var(--bg-canvas);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-xs);
+  color: var(--ink-primary);
+  font-size: 12.5px;
+}
+
+.field input[type="file"] {
+  height: auto;
+  padding: 6px;
+  overflow: hidden;
+}
+
+.field select option {
+  background: var(--bg-surface);
+}
+
+.field input:focus,
+.field select:focus {
+  border-color: var(--accent-crystal);
+  outline: none;
+}
+
+/* Equipment A vs B Side-by-Side */
+.gear-duel {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.gear-side {
+  padding: 10px 12px;
+  background: var(--bg-rail);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+}
+
+.gear-side.candidate {
+  border-color: var(--accent-crystal-border);
+}
+
+.gear-side-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--border-subtle);
+  font-size: 13px;
+}
+
+/* Visual Chip Builder (Replaces Raw JSON Textareas!) */
+.chip-builder {
+  padding: 8px;
+  background: var(--bg-canvas);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-xs);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.chip-builder-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--ink-secondary);
+}
+
+.chip-list {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.chip-row-editor {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 5px;
+  padding: 6px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-xs);
+}
+
+.chip-row-fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(112px, 1fr));
+  gap: 5px;
+}
+
+.chip-row-fields [data-eng-field="ampAffix"] {
+  grid-column: span 2;
+}
+
+.chip-row-fields select,
+.chip-row-fields input {
+  height: 28px;
+  padding: 0 6px;
+  background: var(--bg-canvas);
+  border: 1px solid var(--border-hairline);
+  border-radius: 4px;
+  font-size: 11.5px;
+  min-width: 0;
+  width: 100%;
+}
+
+.conv-topbar-label {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--accent-crystal);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  min-width: 0;
+}
+
+@media (max-width: 480px) {
+  .conv-topbar-label,
+  body[data-page="conversion"] .topbar-right .meta-pill {
+    display: none;
+  }
+  .chip-row-fields [data-eng-field="ampAffix"] {
+    grid-column: auto;
+  }
+  .conv-body {
+    padding: 10px;
+  }
+  .conv-fields {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .gear-side {
+    padding: 8px;
+  }
+  .option-line-row {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .panel-head {
+    padding: 8px 10px;
+  }
+}
+
+.lines-box {
+  padding-top: 8px;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.option-line-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.8fr) minmax(0, 0.9fr) auto;
+  gap: 5px;
+  align-items: end;
+  margin-bottom: 6px;
+}
+
+.option-line-row select,
+.option-line-row input {
+  height: 30px;
+  padding: 0 6px;
+  background: var(--bg-canvas);
+  border: 1px solid var(--border-hairline);
+  border-radius: 4px;
+  font-size: 12px;
+  min-width: 0;
+}
+
+/* Live Delta Highlight Cards */
+.delta-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.delta-card {
+  padding: 10px;
+  background: var(--bg-canvas);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.delta-card.positive {
+  border-color: rgba(52, 211, 153, 0.4);
+  background: var(--accent-positive-bg);
+}
+
+.delta-card.negative {
+  border-color: rgba(251, 113, 133, 0.4);
+  background: var(--accent-negative-bg);
+}
+
+.delta-card.is-wide {
+  grid-column: 1 / -1;
+}
+
+.delta-label {
+  font-size: 11px;
+  color: var(--ink-secondary);
+}
+
+.delta-main {
+  font-family: var(--font-mono);
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.delta-sub {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--ink-muted);
+}
+
+/* Weapon Unique Impact Breakdown Block (A vs B in #character) */
+.unique-impact-box {
+  padding: 10px 11px;
+  background: var(--bg-canvas);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+
+.unique-impact-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.unique-impact-title {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--ink-primary);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.unique-impact-cols {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+
+.unique-side-col {
+  padding: 8px 9px;
+  background: var(--bg-rail);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-xs);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.unique-side-col.is-candidate {
+  border-color: var(--accent-crystal-border);
+}
+
+.unique-side-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  font-size: 11.5px;
+  color: var(--ink-secondary);
+}
+
+.unique-side-head strong {
+  color: var(--ink-primary);
+}
+
+.unique-detail-item {
+  padding: 6px 8px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+
+.unique-detail-item.is-inactive {
+  border-color: rgba(251, 191, 36, 0.35);
+  background: rgba(251, 191, 36, 0.05);
+}
+
+.unique-detail-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 4px 6px;
+}
+
+.unique-detail-name {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--ink-primary);
+  min-width: 0;
+}
+
+.unique-detail-meta {
+  font-size: 10.5px;
+  font-weight: 600;
+  color: var(--ink-muted);
+}
+
+.unique-detail-note {
+  font-size: 11px;
+  color: var(--ink-secondary);
+  line-height: 1.4;
+  word-break: keep-all;
+}
+
+.dps-scroll {
+  overflow-x: auto;
+}
+
+.dps-scroll table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+}
+
+.dps-scroll th,
+.dps-scroll td {
+  padding: 6px 8px;
+  border-bottom: 1px solid var(--border-subtle);
+  text-align: left;
+  white-space: nowrap;
+}
+
+.dps-scroll thead th {
+  background: var(--bg-rail);
+  color: var(--ink-secondary);
+}
+
+@media (max-width: 1080px) {
+  .conv-split {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .conv-sticky {
+    position: static;
+  }
+}
+
+@media (max-width: 720px) {
+  .gear-duel {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .option-line-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .delta-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* My All-Out 5-Stage Personal Recommendation & Drill-down (#allout tab) */
+.my-ao-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(310px, 1fr);
+  gap: 12px;
+  align-items: start;
+}
+
+.my-ao-stage-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.my-ao-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-md);
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.my-ao-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.my-ao-hero-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  padding: 6px 4px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-canvas);
+  color: var(--ink-primary);
+  font-size: 11px;
+  font-weight: 600;
+  min-width: 0;
+  transition: border-color var(--dur-fast) var(--ease-ui), background var(--dur-fast) var(--ease-ui);
+}
+
+.my-ao-hero-btn:hover {
+  border-color: var(--border-strong);
+  background: var(--bg-hover);
+}
+
+.my-ao-hero-btn[aria-pressed="true"] {
+  border-color: var(--accent-crystal);
+  background: var(--accent-crystal-dim);
+}
+
+.my-ao-hero-btn span {
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.my-ao-party-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.my-ao-cand-card {
+  padding: 9px 10px;
+  background: var(--bg-canvas);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 12px;
+}
+
+@media (max-width: 1080px) {
+  .my-ao-split {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

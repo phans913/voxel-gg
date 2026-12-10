@@ -1,0 +1,176 @@
+{
+  "schemaVersion": "voxelsim-next.v3",
+  "edition": "OBT 1.12.3 r106",
+  "releaseSha256": "808b1b0ebe774596aa237b8e44df099968e932b603a33d9c75558f6ea04062aa",
+  "seed": 11010000,
+  "boundarySeed": 11010001,
+  "scenario": "B-high-density",
+  "policy": {
+    "engravingCount": 1,
+    "engravingMode": "single-body",
+    "supportMin": 1,
+    "totalUniqueFormations": 52360,
+    "eligibleSupportGe1": 31885,
+    "baseBuildsPerFormation": 16,
+    "expandedTopPct": 10,
+    "expandedBuildsPerFormation": 32,
+    "topCutRatio": 0.25,
+    "minValidBuilds": 4,
+    "topPoolSize": 100,
+    "worldBossWindowSec": 180,
+    "worldBossId": "wb_vargon",
+    "worldBossStep": 7,
+    "worldBossInvincible": true,
+    "worldBossSupportScoring": "total-contrib-amp-plus-self-dps",
+    "riftInvincible": false,
+    "entrySymmetry": {
+      "enabled": true,
+      "physical": {
+        "count": 20,
+        "heroes": [
+          "estea",
+          "chloe",
+          "narang",
+          "moyongseol",
+          "yuri",
+          "seodohee",
+          "baekriyeon",
+          "citrina",
+          "cecilia",
+          "noah",
+          "eliarnes",
+          "yuhaneul",
+          "batty",
+          "edes",
+          "ami",
+          "goeunha",
+          "jupiter",
+          "hayeon",
+          "ariel",
+          "rene"
+        ],
+        "physicalAttack": 22303,
+        "magicAttack": 2659,
+        "physicalArea": 51,
+        "magicArea": 32
+      },
+      "magic": {
+        "count": 14,
+        "heroes": [
+          "ruri",
+          "rozelin",
+          "historie",
+          "dangnarin",
+          "ophelia",
+          "elise",
+          "suu",
+          "lulu",
+          "pina",
+          "luna",
+          "sia",
+          "alice",
+          "stella",
+          "via"
+        ],
+        "magicAttack": 22303,
+        "physicalAttack": 2659,
+        "magicArea": 51,
+        "physicalArea": 32
+      },
+      "hybrid": {
+        "count": 1,
+        "heroes": [
+          "seris"
+        ],
+        "serisSpecial": {
+          "heroId": "seris",
+          "rule": "runeblade dual atk + seris_p2 (mag_to_phys=0.25): exact native entry.before phys/mag ratio scaled to SYM_PRIMARY_ATK",
+          "physicalAttack": 19112,
+          "magicAttack": 22303,
+          "magToPhys": 0.25,
+          "physPreMagToPhys": 13536,
+          "beforeRatioPhysToMag": 0.856907,
+          "physicalArea": 32,
+          "magicArea": 51
+        }
+      },
+      "aliceSpecial": {
+        "heroId": "alice",
+        "rule": "cdr_to_mag (stat_block::recalc): 75% CDR -> 0% CDR, magicAttack = 22303 * 1.75",
+        "magicAttack": 39030.25,
+        "physicalAttack": 2659,
+        "cooldownReductionPct": 0,
+        "minCdRatio": 0.25
+      }
+    },
+    "exhaustiveLegalSkillCombos": 1400
+  },
+  "counts": {
+    "screenedIndividualBuilds": 17203200,
+    "rift4Runs": 561184,
+    "rift3ControlRuns": 122918,
+    "worldSoloRuns": 1064,
+    "worldDuoRuns": 4704,
+    "skillComboRuns": 4760,
+    "boundaryRuns": 72,
+    "totalSimRuns": 694702,
+    "haltedRuns": 0,
+    "goldenGodotRuns": 48
+  },
+  "throughput": {
+    "workers": 24,
+    "wallSeconds": 496.82,
+    "aggregationSeconds": 12.05,
+    "runsPerSecond": 1398.3,
+    "passSeconds": {
+      "worldBoss": 20.86,
+      "rift4Base": 10.14,
+      "rift4Expand": 439.72,
+      "rift3Controls": 1.03,
+      "skillCombos": 12.13,
+      "boundary": 1.94
+    }
+  },
+  "goldenSummary": {
+    "totalPairs": 12,
+    "totalCases": 48,
+    "medianDpsErrPct": 19.15,
+    "medianWorldDpsErrPct": 18.47,
+    "medianRiftDpsErrPct": 24.13,
+    "medianSustainErrPp": 1.44,
+    "outcomeMatchRatePct": 89.58,
+    "legacyS1S4": {
+      "totalCases": 36,
+      "worldCases": 27,
+      "riftCases": 9,
+      "outcomeMatches": 31,
+      "outcomeMatchRatePct": 86.11,
+      "medianDpsErrPct": 25.55,
+      "medianWorldDpsErrPct": 25.63,
+      "medianRiftDpsErrPct": 24.13,
+      "medianRiftTimeErrPct": 20.9,
+      "medianSustainErrPp": 2.97
+    },
+    "s5S8Ab": {
+      "totalCases": 12,
+      "worldCases": 12,
+      "riftCases": 0,
+      "outcomeMatches": 12,
+      "outcomeMatchRatePct": 100,
+      "medianDpsErrPct": 7.6,
+      "medianWorldDpsErrPct": 7.6,
+      "medianRiftDpsErrPct": null,
+      "medianRiftTimeErrPct": null,
+      "medianSustainErrPp": 0
+    }
+  },
+  "fileHashes": {
+    "heroes-summary.json": "46d3faf3e93f7a2f78611420d2b9786ea8b51f0969ed0c3a511a86ee5a795214",
+    "parties-s1plus-index.json": "f351186d3e324e73b0be5b532b82d0f0d21354d722b2de82fe9bf04a77d61b63",
+    "parties-top500-detail.json": "8fd821068e0a1e0bde7ebd392e225671981e7198c6c7c88b4ef299584decc24b",
+    "boss-rankings.json": "3c4f6046570ebe3d911bfd24961265b3d8d3e6e2eaca598c4e904af1696b51ee",
+    "golden-calibration.json": "93923212b944d855ca9a5692d621f07cbb8ffa755a776bd2052e8bf92a79d3d2",
+    "evidence-ledger/summary.json": "d4642a9e7bbe32996b0b753b06c74a44edfa4aeae2f77e36f0e7f364301a8a99"
+  },
+  "generatedAt": "2026-12-10T19:01:25.390Z"
+}
