@@ -1,0 +1,4151 @@
+{
+  "manifestRef": "manifest.json",
+  "topPoolSize": 100,
+  "totalPoolWeight": 400,
+  "characters": [
+    {
+      "id": "jupiter",
+      "name": "쥬피터",
+      "role": "healer",
+      "roleText": "신성 / 근거리 / 보조 (물리)",
+      "aspectId": "holy",
+      "aspectName": "신성",
+      "rift": {
+        "rank": 1,
+        "tier": "S",
+        "voxelScore": 100,
+        "top100Count": 81,
+        "top100RatePct": 81,
+        "top100Rank": 1,
+        "dps": {
+          "value": 5868957.24,
+          "rank": 37,
+          "tier": "D",
+          "validFormations": 9139,
+          "adoptedRows": 46860,
+          "triedRows": 187376
+        },
+        "sustain": {
+          "value": 99.49,
+          "rank": 12,
+          "tier": "A",
+          "validFormations": 9139,
+          "adoptedRows": 46844,
+          "triedRows": 187376
+        },
+        "amp": {
+          "value": 5.29,
+          "rank": 9,
+          "tier": "A",
+          "settingName": "영역 선포 - 태양신 솔라의 성검 · 심판의 사슬",
+          "memberBuildId": "f8ea7dcd66ab50f5427bfd3e",
+          "validPairs": 71352,
+          "validFormations": 8919,
+          "reason": null
+        },
+        "partyScore": {
+          "clearRatePct": 1.29,
+          "avgClearTimeSec": 283.26,
+          "avgPartyDps": 29780838.51,
+          "validFormations": 9139
+        },
+        "repBuildId": "120c03061c060487c12058ed",
+        "repSkills": [
+          "jupiter_s1",
+          "jupiter_s3",
+          "jupiter_s7",
+          "jupiter_s8"
+        ],
+        "repBranches": [
+          "0",
+          "B",
+          "A",
+          "B"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_holysword_tithe",
+            "name": "연쇄 천벌",
+            "grade": 8
+          }
+        ]
+      },
+      "worldBoss": {
+        "role": "healer",
+        "rank": 6,
+        "tier": "C",
+        "voxelScore": 58.91,
+        "metricValue": 82.36,
+        "metricUnit": "totalContribPct",
+        "bestSoloDps": 974130.42,
+        "avgDuoSelfDps": 1046927.03,
+        "avgAmpPct": 33.32,
+        "avgTotalContribPct": 82.36,
+        "commonDealersCount": 32,
+        "repBuildId": "120c03061c060487c12058ed",
+        "soloRepBuildId": "120c03061c060487c12058ed",
+        "repSkills": [
+          "jupiter_s1",
+          "jupiter_s3",
+          "jupiter_s7",
+          "jupiter_s8"
+        ],
+        "repBranches": [
+          "0",
+          "B",
+          "A",
+          "B"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_holysword_tithe",
+            "name": "연쇄 천벌",
+            "grade": 8
+          }
+        ],
+        "bestPairId": "wb_citrina_jupiter_120c0306",
+        "aspectRank": 3
+      }
+    },
+    {
+      "id": "rene",
+      "name": "레네",
+      "role": "dps",
+      "roleText": "신성 / 근거리 / 공격 (물리)",
+      "aspectId": "holy",
+      "aspectName": "신성",
+      "rift": {
+        "rank": 2,
+        "tier": "S",
+        "voxelScore": 95.43,
+        "top100Count": 51,
+        "top100RatePct": 51,
+        "top100Rank": 2,
+        "dps": {
+          "value": 15399573.8,
+          "rank": 1,
+          "tier": "S",
+          "validFormations": 4644,
+          "adoptedRows": 24066,
+          "triedRows": 96192
+        },
+        "sustain": {
+          "value": 99.58,
+          "rank": 5,
+          "tier": "S",
+          "validFormations": 4644,
+          "adoptedRows": 24048,
+          "triedRows": 96192
+        },
+        "amp": {
+          "value": -9.06,
+          "rank": 34,
+          "tier": "D",
+          "settingName": "깡! · 역진각",
+          "memberBuildId": "fd36da9e707f8a3a2ed70484",
+          "validPairs": 37104,
+          "validFormations": 4638,
+          "reason": null
+        },
+        "partyScore": {
+          "clearRatePct": 1.22,
+          "avgClearTimeSec": 282.31,
+          "avgPartyDps": 30483695.08,
+          "validFormations": 4644
+        },
+        "repBuildId": "da3872ac634c8f86459801f7",
+        "repSkills": [
+          "rene_s1",
+          "rene_s3",
+          "rene_s5",
+          "rene_s8"
+        ],
+        "repBranches": [
+          "A",
+          "B",
+          "AB",
+          "AB"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_maul_return",
+            "name": "되돌이 크래쉬",
+            "grade": 8
+          }
+        ]
+      },
+      "worldBoss": {
+        "role": "dps",
+        "rank": 4,
+        "tier": "S",
+        "voxelScore": 67.85,
+        "metricValue": 3429545.19,
+        "metricUnit": "dps",
+        "bestSoloDps": 3429545.19,
+        "avgAmpPct": null,
+        "commonDealersCount": null,
+        "repBuildId": "6b5d1b9d2ebe28ba2c3046e7",
+        "repSkills": [
+          "rene_s1",
+          "rene_s3",
+          "rene_s5",
+          "rene_s8"
+        ],
+        "repBranches": [
+          "A",
+          "B",
+          "AB",
+          "AB"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_maul_trail",
+            "name": "질주하는 신앙",
+            "grade": 8
+          }
+        ],
+        "bestPairId": "wb_rene_rozelin_ce4ae0a0",
+        "aspectRank": 1
+      }
+    },
+    {
+      "id": "hayeon",
+      "name": "하연",
+      "role": "dps",
+      "roleText": "신성 / 근거리 / 공격 (물리)",
+      "aspectId": "holy",
+      "aspectName": "신성",
+      "rift": {
+        "rank": 4,
+        "tier": "S",
+        "voxelScore": 77.85,
+        "top100Count": 41,
+        "top100RatePct": 41,
+        "top100Rank": 3,
+        "dps": {
+          "value": 10800563.28,
+          "rank": 11,
+          "tier": "A",
+          "validFormations": 4644,
+          "adoptedRows": 23399,
+          "triedRows": 93584
+        },
+        "sustain": {
+          "value": 99.49,
+          "rank": 11,
+          "tier": "A",
+          "validFormations": 4644,
+          "adoptedRows": 23396,
+          "triedRows": 93584
+        },
+        "amp": {
+          "value": 1.13,
+          "rank": 18,
+          "tier": "B",
+          "settingName": "각성 · 멈추지 않는 돌격",
+          "memberBuildId": "791f82fbb33921ae49733c69",
+          "validPairs": 36864,
+          "validFormations": 4608,
+          "reason": null
+        },
+        "partyScore": {
+          "clearRatePct": 1.06,
+          "avgClearTimeSec": 282.25,
+          "avgPartyDps": 30131294.38,
+          "validFormations": 4644
+        },
+        "repBuildId": "638bc0a415c2820807203809",
+        "repSkills": [
+          "hayeon_s1",
+          "hayeon_s5",
+          "hayeon_s6",
+          "hayeon_s8"
+        ],
+        "repBranches": [
+          "A",
+          "0",
+          "B",
+          "0"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_demonblade_ruin",
+            "name": "파멸의 부름",
+            "grade": 8
+          }
+        ]
+      },
+      "worldBoss": {
+        "role": "dps",
+        "rank": 10,
+        "tier": "A",
+        "voxelScore": 56.75,
+        "metricValue": 2868777.7,
+        "metricUnit": "dps",
+        "bestSoloDps": 2868777.7,
+        "avgAmpPct": null,
+        "commonDealersCount": null,
+        "repBuildId": "3c82a2b7620e377c1f1f154f",
+        "repSkills": [
+          "hayeon_s1",
+          "hayeon_s2",
+          "hayeon_s3",
+          "hayeon_s8"
+        ],
+        "repBranches": [
+          "A",
+          "0",
+          "0",
+          "0"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_demonblade_ruin",
+            "name": "파멸의 부름",
+            "grade": 8
+          }
+        ],
+        "bestPairId": "wb_hayeon_yangmira_808336cd",
+        "aspectRank": 3
+      }
+    },
+    {
+      "id": "narang",
+      "name": "묘나랑",
+      "role": "dps",
+      "roleText": "원거리 / 소환사 (물리)",
+      "aspectId": "nature",
+      "aspectName": "자연",
+      "rift": {
+        "rank": 3,
+        "tier": "S",
+        "voxelScore": 84.3,
+        "top100Count": 40,
+        "top100RatePct": 40,
+        "top100Rank": 4,
+        "dps": {
+          "value": 7186574.04,
+          "rank": 27,
+          "tier": "C",
+          "validFormations": 4644,
+          "adoptedRows": 23864,
+          "triedRows": 95456
+        },
+        "sustain": {
+          "value": 96.44,
+          "rank": 40,
+          "tier": "D",
+          "validFormations": 4644,
+          "adoptedRows": 23864,
+          "triedRows": 95456
+        },
+        "amp": {
+          "value": 30.28,
+          "rank": 2,
+          "tier": "S",
+          "settingName": "숲의 수호신 · 곰 두 마리",
+          "memberBuildId": "d16a165ddb7f3fc7e90bc025",
+          "validPairs": 6240,
+          "validFormations": 780,
+          "reason": null
+        },
+        "partyScore": {
+          "clearRatePct": 1.34,
+          "avgClearTimeSec": 281.32,
+          "avgPartyDps": 31411950.7,
+          "validFormations": 4644
+        },
+        "repBuildId": "f17b2707413e475b029c6b25",
+        "repSkills": [
+          "narang_s1",
+          "narang_s2",
+          "narang_s3",
+          "narang_s4"
+        ],
+        "repBranches": [
+          "AB",
+          "AB",
+          "AB",
+          "AB"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_tamer_whistle",
+            "name": "몰이꾼의 휘파람",
+            "grade": 8
+          }
+        ]
+      },
+      "worldBoss": {
+        "role": "dps",
+        "rank": 12,
+        "tier": "B",
+        "voxelScore": 52.68,
+        "metricValue": 2662697.17,
+        "metricUnit": "dps",
+        "bestSoloDps": 2662697.17,
+        "avgAmpPct": null,
+        "commonDealersCount": null,
+        "repBuildId": "fc66f8b5de383e5f2b6298f6",
+        "repSkills": [
+          "narang_s2",
+          "narang_s3",
+          "narang_s5",
+          "narang_s4"
+        ],
+        "repBranches": [
+          "AB",
+          "AB",
+          "A",
+          "AB"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_tamer_whistle",
+            "name": "몰이꾼의 휘파람",
+            "grade": 8
+          }
+        ],
+        "bestPairId": "wb_narang_historie_895394e0",
+        "aspectRank": 3
+      }
+    },
+    {
+      "id": "alice",
+      "name": "앨리스",
+      "role": "dps",
+      "roleText": "원소 / 원거리 / 공격 (마법)",
+      "aspectId": "element",
+      "aspectName": "원소",
+      "rift": {
+        "rank": 6,
+        "tier": "S",
+        "voxelScore": 70.17,
+        "top100Count": 33,
+        "top100RatePct": 33,
+        "top100Rank": 5,
+        "dps": {
+          "value": 10438152.7,
+          "rank": 13,
+          "tier": "A",
+          "validFormations": 4644,
+          "adoptedRows": 21969,
+          "triedRows": 87728
+        },
+        "sustain": {
+          "value": 99.37,
+          "rank": 19,
+          "tier": "B",
+          "validFormations": 4644,
+          "adoptedRows": 21932,
+          "triedRows": 87728
+        },
+        "amp": {
+          "value": -3.87,
+          "rank": 25,
+          "tier": "C",
+          "settingName": "앨리스의 이름으로 명한다 · 달빛 그물",
+          "memberBuildId": "9887d1d316440672898ff0a2",
+          "validPairs": 36792,
+          "validFormations": 4599,
+          "reason": null
+        },
+        "partyScore": {
+          "clearRatePct": 0.81,
+          "avgClearTimeSec": 282.92,
+          "avgPartyDps": 29396380.57,
+          "validFormations": 4644
+        },
+        "repBuildId": "d1df43730abc23c2bfd4fd05",
+        "repSkills": [
+          "alice_s1",
+          "alice_s2",
+          "alice_s3",
+          "alice_s8"
+        ],
+        "repBranches": [
+          "A",
+          "0",
+          "0",
+          "0"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_moonstaff_laplace",
+            "name": "결정된 미래",
+            "grade": 8
+          }
+        ]
+      },
+      "worldBoss": {
+        "role": "dps",
+        "rank": 2,
+        "tier": "S",
+        "voxelScore": 78.52,
+        "metricValue": 3969090.97,
+        "metricUnit": "dps",
+        "bestSoloDps": 3969090.97,
+        "avgAmpPct": null,
+        "commonDealersCount": null,
+        "repBuildId": "883387f4f5b03657e0c19a5b",
+        "repSkills": [
+          "alice_s1",
+          "alice_s2",
+          "alice_s6",
+          "alice_s8"
+        ],
+        "repBranches": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_moonstaff_love",
+            "name": "세 갈래 고백",
+            "grade": 8
+          }
+        ],
+        "bestPairId": "wb_alice_rozelin_ce4ae0a0",
+        "aspectRank": 1
+      }
+    },
+    {
+      "id": "noah",
+      "name": "노아",
+      "role": "dps",
+      "roleText": "근거리 / 광역 딜러 (물리)",
+      "aspectId": "strife",
+      "aspectName": "투쟁",
+      "rift": {
+        "rank": 5,
+        "tier": "S",
+        "voxelScore": 74.15,
+        "top100Count": 26,
+        "top100RatePct": 26,
+        "top100Rank": 6,
+        "dps": {
+          "value": 11447148.12,
+          "rank": 7,
+          "tier": "A",
+          "validFormations": 4644,
+          "adoptedRows": 22717,
+          "triedRows": 90864
+        },
+        "sustain": {
+          "value": 99.2,
+          "rank": 30,
+          "tier": "C",
+          "validFormations": 4644,
+          "adoptedRows": 22716,
+          "triedRows": 90864
+        },
+        "amp": {
+          "value": 13,
+          "rank": 5,
+          "tier": "S",
+          "settingName": "일섬 · 풀린 사슬",
+          "memberBuildId": "fabd7d40a20fe8426b593f14",
+          "validPairs": 28712,
+          "validFormations": 3589,
+          "reason": null
+        },
+        "partyScore": {
+          "clearRatePct": 0.71,
+          "avgClearTimeSec": 281.49,
+          "avgPartyDps": 30295118.73,
+          "validFormations": 4644
+        },
+        "repBuildId": "e5b25c3f273f821107cb85b0",
+        "repSkills": [
+          "noah_s1",
+          "noah_s3",
+          "noah_s7",
+          "noah_s8"
+        ],
+        "repBranches": [
+          "B",
+          "0",
+          "A",
+          "B"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_gsword_unchain",
+            "name": "풀린 사슬",
+            "grade": 8
+          }
+        ]
+      },
+      "worldBoss": {
+        "role": "dps",
+        "rank": 26,
+        "tier": "C",
+        "voxelScore": 32.57,
+        "metricValue": 1646491.03,
+        "metricUnit": "dps",
+        "bestSoloDps": 1646491.03,
+        "avgAmpPct": null,
+        "commonDealersCount": null,
+        "repBuildId": "4ea3428e76d7807f9085f5a1",
+        "repSkills": [
+          "noah_s3",
+          "noah_s5",
+          "noah_s7",
+          "noah_s8"
+        ],
+        "repBranches": [
+          "0",
+          "0",
+          "A",
+          "B"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_gsword_guillotine",
+            "name": "단두대",
+            "grade": 8
+          }
+        ],
+        "bestPairId": "wb_noah_historie_895394e0",
+        "aspectRank": 5
+      }
+    },
+    {
+      "id": "lucia",
+      "name": "루시아",
+      "role": "dps",
+      "roleText": "자연 / 원거리 / 공격 (마법)",
+      "aspectId": "nature",
+      "aspectName": "자연",
+      "rift": {
+        "rank": 10,
+        "tier": "A",
+        "voxelScore": 56.95,
+        "top100Count": 17,
+        "top100RatePct": 17,
+        "top100Rank": 7,
+        "dps": {
+          "value": 9283341.35,
+          "rank": 17,
+          "tier": "B",
+          "validFormations": 4644,
+          "adoptedRows": 21795,
+          "triedRows": 87072
+        },
+        "sustain": {
+          "value": 99.72,
+          "rank": 1,
+          "tier": "S",
+          "validFormations": 4644,
+          "adoptedRows": 21768,
+          "triedRows": 87072
+        },
+        "amp": {
+          "value": 3.17,
+          "rank": 12,
+          "tier": "A",
+          "settingName": "차원 관문 포격 · 담보 방벽",
+          "memberBuildId": "f20e92a9cf67edfb2a4e03fc",
+          "validPairs": 37144,
+          "validFormations": 4643,
+          "reason": null
+        },
+        "partyScore": {
+          "clearRatePct": 0.62,
+          "avgClearTimeSec": 283.3,
+          "avgPartyDps": 29448822.37,
+          "validFormations": 4644
+        },
+        "repBuildId": "65c909d7169a3254511e94b2",
+        "repSkills": [
+          "lucia_s1",
+          "lucia_s2",
+          "lucia_s6",
+          "lucia_s4"
+        ],
+        "repBranches": [
+          "A",
+          "B",
+          "0",
+          "AB"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_manarod_letter",
+            "name": "사략 면허",
+            "grade": 8
+          }
+        ]
+      },
+      "worldBoss": {
+        "role": "dps",
+        "rank": 1,
+        "tier": "S",
+        "voxelScore": 100,
+        "metricValue": 5054787.81,
+        "metricUnit": "dps",
+        "bestSoloDps": 5054787.81,
+        "avgAmpPct": null,
+        "commonDealersCount": null,
+        "repBuildId": "4ff5cfedd7c007ced2b49523",
+        "repSkills": [
+          "lucia_s2",
+          "lucia_s6",
+          "lucia_s7",
+          "lucia_s4"
+        ],
+        "repBranches": [
+          "B",
+          "0",
+          "0",
+          "AB"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_manarod_letter",
+            "name": "사략 면허",
+            "grade": 8
+          }
+        ],
+        "bestPairId": "wb_lucia_rozelin_ce4ae0a0",
+        "aspectRank": 1
+      }
+    },
+    {
+      "id": "rozelin",
+      "name": "로젤린",
+      "role": "healer",
+      "roleText": "원거리 / 치유사 (마법)",
+      "aspectId": "holy",
+      "aspectName": "신성",
+      "rift": {
+        "rank": 12,
+        "tier": "A",
+        "voxelScore": 54.99,
+        "top100Count": 13,
+        "top100RatePct": 13,
+        "top100Rank": 8,
+        "dps": {
+          "value": 7711378.92,
+          "rank": 26,
+          "tier": "C",
+          "validFormations": 8775,
+          "adoptedRows": 38615,
+          "triedRows": 154448
+        },
+        "sustain": {
+          "value": 99.55,
+          "rank": 7,
+          "tier": "A",
+          "validFormations": 8775,
+          "adoptedRows": 38612,
+          "triedRows": 154448
+        },
+        "amp": {
+          "value": 11.78,
+          "rank": 6,
+          "tier": "A",
+          "settingName": "성역 강림 · 달려가는 빛",
+          "memberBuildId": "934b40f2be6bb3df3b6208ac",
+          "validPairs": 20752,
+          "validFormations": 2594,
+          "reason": null
+        },
+        "partyScore": {
+          "clearRatePct": 0.25,
+          "avgClearTimeSec": 283.01,
+          "avgPartyDps": 28772300.69,
+          "validFormations": 8775
+        },
+        "repBuildId": "09365b7312e79606548ecc1c",
+        "repSkills": [
+          "rozelin_s1",
+          "rozelin_s6",
+          "rozelin_s7",
+          "rozelin_s4"
+        ],
+        "repBranches": [
+          "AB",
+          "0",
+          "0",
+          "B"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_staff_chosen",
+            "name": "선택받은 검",
+            "grade": 8
+          }
+        ]
+      },
+      "worldBoss": {
+        "role": "healer",
+        "rank": 2,
+        "tier": "A",
+        "voxelScore": 88.49,
+        "metricValue": 123.73,
+        "metricUnit": "totalContribPct",
+        "bestSoloDps": 2110324.95,
+        "avgDuoSelfDps": 1672610.64,
+        "avgAmpPct": 45.28,
+        "avgTotalContribPct": 123.73,
+        "commonDealersCount": 32,
+        "repBuildId": "ce4ae0a08e417ec172588b16",
+        "soloRepBuildId": "ce4ae0a08e417ec172588b16",
+        "repSkills": [
+          "rozelin_s1",
+          "rozelin_s6",
+          "rozelin_s7",
+          "rozelin_s8"
+        ],
+        "repBranches": [
+          "AB",
+          "0",
+          "0",
+          "B"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_staff_echo",
+            "name": "심판의 메아리",
+            "grade": 8
+          }
+        ],
+        "bestPairId": "wb_edes_rozelin_ce4ae0a0",
+        "aspectRank": 1
+      }
+    },
+    {
+      "id": "historie",
+      "name": "히스토리에",
+      "role": "healer",
+      "roleText": "원거리 / 치유사 (마법)",
+      "aspectId": "psionic",
+      "aspectName": "이능",
+      "rift": {
+        "rank": 20,
+        "tier": "B",
+        "voxelScore": 46.55,
+        "top100Count": 13,
+        "top100RatePct": 13,
+        "top100Rank": 8,
+        "dps": {
+          "value": 2825042.49,
+          "rank": 39,
+          "tier": "D",
+          "validFormations": 8775,
+          "adoptedRows": 40929,
+          "triedRows": 163584
+        },
+        "sustain": {
+          "value": 99.34,
+          "rank": 22,
+          "tier": "B",
+          "validFormations": 8775,
+          "adoptedRows": 40896,
+          "triedRows": 163584
+        },
+        "amp": {
+          "value": 16.64,
+          "rank": 4,
+          "tier": "S",
+          "settingName": "시스템 장악 · 핫픽스",
+          "memberBuildId": "b0687cedb73a3367a1684eb2",
+          "validPairs": 28312,
+          "validFormations": 3539,
+          "reason": null
+        },
+        "partyScore": {
+          "clearRatePct": 0.33,
+          "avgClearTimeSec": 283.57,
+          "avgPartyDps": 29225267.34,
+          "validFormations": 8775
+        },
+        "repBuildId": "c21bb7c60578ed927c4eccad",
+        "repSkills": [
+          "historie_s1",
+          "historie_s3",
+          "historie_s6",
+          "historie_s8"
+        ],
+        "repBranches": [
+          "0",
+          "0",
+          "A",
+          "A"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_term_loop",
+            "name": "무한 루프",
+            "grade": 8
+          }
+        ]
+      },
+      "worldBoss": {
+        "role": "healer",
+        "rank": 3,
+        "tier": "B",
+        "voxelScore": 75.15,
+        "metricValue": 105.07,
+        "metricUnit": "totalContribPct",
+        "bestSoloDps": 893703.33,
+        "avgDuoSelfDps": 855348.51,
+        "avgAmpPct": 64.86,
+        "avgTotalContribPct": 105.07,
+        "commonDealersCount": 32,
+        "repBuildId": "895394e03ab00c956c511e2d",
+        "soloRepBuildId": "25d05b93e5deca493fe02716",
+        "repSkills": [
+          "historie_s1",
+          "historie_s2",
+          "historie_s3",
+          "historie_s8"
+        ],
+        "repBranches": [
+          "0",
+          "0",
+          "0",
+          "A"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_term_loop",
+            "name": "무한 루프",
+            "grade": 8
+          }
+        ],
+        "bestPairId": "wb_suu_historie_895394e0",
+        "aspectRank": 1
+      }
+    },
+    {
+      "id": "ophelia",
+      "name": "오필리아",
+      "role": "dps",
+      "roleText": "원거리 / 소환사 (마법)",
+      "aspectId": "holy",
+      "aspectName": "신성",
+      "rift": {
+        "rank": 14,
+        "tier": "A",
+        "voxelScore": 51.1,
+        "top100Count": 11,
+        "top100RatePct": 11,
+        "top100Rank": 10,
+        "dps": {
+          "value": 8895734.81,
+          "rank": 21,
+          "tier": "B",
+          "validFormations": 4445,
+          "adoptedRows": 20789,
+          "triedRows": 83136
+        },
+        "sustain": {
+          "value": 99.37,
+          "rank": 21,
+          "tier": "B",
+          "validFormations": 4445,
+          "adoptedRows": 20784,
+          "triedRows": 83136
+        },
+        "amp": {
+          "value": 2.74,
+          "rank": 14,
+          "tier": "A",
+          "settingName": "제국의 군기 · 기마 서임",
+          "memberBuildId": "8637f62deaef3726b3d77dfc",
+          "validPairs": 21840,
+          "validFormations": 2730,
+          "reason": null
+        },
+        "partyScore": {
+          "clearRatePct": 0.56,
+          "avgClearTimeSec": 284.89,
+          "avgPartyDps": 29240995.23,
+          "validFormations": 4445
+        },
+        "repBuildId": "d42d07fe058b8ffabb3f64d0",
+        "repSkills": [
+          "ophelia_s1",
+          "ophelia_s6",
+          "ophelia_s7",
+          "ophelia_s8"
+        ],
+        "repBranches": [
+          "0",
+          "0",
+          "0",
+          "B"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_scepter_volley",
+            "name": "일제 포화",
+            "grade": 8
+          }
+        ]
+      },
+      "worldBoss": {
+        "role": "dps",
+        "rank": 7,
+        "tier": "A",
+        "voxelScore": 62.76,
+        "metricValue": 3172436.44,
+        "metricUnit": "dps",
+        "bestSoloDps": 3172436.44,
+        "avgAmpPct": null,
+        "commonDealersCount": null,
+        "repBuildId": "74dbeaf7cd9f76087c1992be",
+        "repSkills": [
+          "ophelia_s1",
+          "ophelia_s6",
+          "ophelia_s7",
+          "ophelia_s4"
+        ],
+        "repBranches": [
+          "0",
+          "0",
+          "0",
+          "B"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_scepter_guard",
+            "name": "근위대장의 휘장",
+            "grade": 8
+          }
+        ],
+        "bestPairId": "wb_ophelia_historie_895394e0",
+        "aspectRank": 2
+      }
+    },
+    {
+      "id": "yangmira",
+      "name": "양미라",
+      "role": "healer",
+      "roleText": "자연 / 근거리 / 보조 (물리)",
+      "aspectId": "nature",
+      "aspectName": "자연",
+      "rift": {
+        "rank": 18,
+        "tier": "B",
+        "voxelScore": 48.43,
+        "top100Count": 11,
+        "top100RatePct": 11,
+        "top100Rank": 10,
+        "dps": {
+          "value": 6490435.35,
+          "rank": 34,
+          "tier": "D",
+          "validFormations": 9139,
+          "adoptedRows": 41354,
+          "triedRows": 165408
+        },
+        "sustain": {
+          "value": 99.48,
+          "rank": 13,
+          "tier": "A",
+          "validFormations": 9139,
+          "adoptedRows": 41352,
+          "triedRows": 165408
+        },
+        "amp": {
+          "value": 7.74,
+          "rank": 8,
+          "tier": "A",
+          "settingName": "무극금강불괴(無極金剛不壞) · 되돌아오는 방패",
+          "memberBuildId": "a3a3ffa337d88703db9664be",
+          "validPairs": 73112,
+          "validFormations": 9139,
+          "reason": null
+        },
+        "partyScore": {
+          "clearRatePct": 0.28,
+          "avgClearTimeSec": 284.53,
+          "avgPartyDps": 28651466.72,
+          "validFormations": 9139
+        },
+        "repBuildId": "745ef857d98b5074a8c8bf0a",
+        "repSkills": [
+          "yangmira_s1",
+          "yangmira_s3",
+          "yangmira_s6",
+          "yangmira_s8"
+        ],
+        "repBranches": [
+          "A",
+          "0",
+          "A",
+          "0"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_roundshield_bash",
+            "name": "되돌아오는 방패",
+            "grade": 8
+          }
+        ]
+      },
+      "worldBoss": {
+        "role": "healer",
+        "rank": 1,
+        "tier": "S",
+        "voxelScore": 100,
+        "metricValue": 139.81,
+        "metricUnit": "totalContribPct",
+        "bestSoloDps": 2320115.91,
+        "avgDuoSelfDps": 2470208.26,
+        "avgAmpPct": 23.7,
+        "avgTotalContribPct": 139.81,
+        "commonDealersCount": 32,
+        "repBuildId": "808336cd323808d1d95e7894",
+        "soloRepBuildId": "808336cd323808d1d95e7894",
+        "repSkills": [
+          "yangmira_s1",
+          "yangmira_s3",
+          "yangmira_s6",
+          "yangmira_s8"
+        ],
+        "repBranches": [
+          "A",
+          "0",
+          "AB",
+          "A"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_roundshield_bash",
+            "name": "되돌아오는 방패",
+            "grade": 8
+          }
+        ],
+        "bestPairId": "wb_edes_yangmira_808336cd",
+        "aspectRank": 1
+      }
+    },
+    {
+      "id": "ariel",
+      "name": "아리엘",
+      "role": "dps",
+      "roleText": "투쟁 / 근거리 / 공격 (물리)",
+      "aspectId": "strife",
+      "aspectName": "투쟁",
+      "rift": {
+        "rank": 11,
+        "tier": "A",
+        "voxelScore": 56.58,
+        "top100Count": 9,
+        "top100RatePct": 9,
+        "top100Rank": 12,
+        "dps": {
+          "value": 12651593.79,
+          "rank": 4,
+          "tier": "S",
+          "validFormations": 4445,
+          "adoptedRows": 19843,
+          "triedRows": 79360
+        },
+        "sustain": {
+          "value": 99.46,
+          "rank": 17,
+          "tier": "B",
+          "validFormations": 4445,
+          "adoptedRows": 19840,
+          "triedRows": 79360
+        },
+        "amp": {
+          "value": -11.35,
+          "rank": 38,
+          "tier": "D",
+          "settingName": "힘을 실은 손날 · 걸으면서 가다듬기",
+          "memberBuildId": "58cd7f893471a0bc9f8ff628",
+          "validPairs": 35392,
+          "validFormations": 4424,
+          "reason": null
+        },
+        "partyScore": {
+          "clearRatePct": 0.35,
+          "avgClearTimeSec": 285.24,
+          "avgPartyDps": 29052102.81,
+          "validFormations": 4445
+        },
+        "repBuildId": "1a625fc30d914603f773e101",
+        "repSkills": [
+          "ariel_s1",
+          "ariel_s2",
+          "ariel_s7",
+          "ariel_s4"
+        ],
+        "repBranches": [
+          "A",
+          "AB",
+          "AB",
+          "AB"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_revolver_misfire",
+            "name": "드디어 발사",
+            "grade": 8
+          }
+        ]
+      },
+      "worldBoss": {
+        "role": "dps",
+        "rank": 5,
+        "tier": "A",
+        "voxelScore": 66.75,
+        "metricValue": 3373881.83,
+        "metricUnit": "dps",
+        "bestSoloDps": 3373881.83,
+        "avgAmpPct": null,
+        "commonDealersCount": null,
+        "repBuildId": "1249375782ac487e87661937",
+        "repSkills": [
+          "ariel_s1",
+          "ariel_s2",
+          "ariel_s7",
+          "ariel_s4"
+        ],
+        "repBranches": [
+          "A",
+          "AB",
+          "AB",
+          "AB"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_revolver_dessert",
+            "name": "티타임은 두 번",
+            "grade": 8
+          }
+        ],
+        "bestPairId": "wb_ariel_historie_895394e0",
+        "aspectRank": 1
+      }
+    },
+    {
+      "id": "suu",
+      "name": "스우",
+      "role": "dps",
+      "roleText": "원거리 / 광역 딜러 (마법)",
+      "aspectId": "element",
+      "aspectName": "원소",
+      "rift": {
+        "rank": 7,
+        "tier": "A",
+        "voxelScore": 62.38,
+        "top100Count": 8,
+        "top100RatePct": 8,
+        "top100Rank": 13,
+        "dps": {
+          "value": 6308993.79,
+          "rank": 35,
+          "tier": "D",
+          "validFormations": 4644,
+          "adoptedRows": 21009,
+          "triedRows": 83824
+        },
+        "sustain": {
+          "value": 99.51,
+          "rank": 9,
+          "tier": "A",
+          "validFormations": 4644,
+          "adoptedRows": 20956,
+          "triedRows": 83824
+        },
+        "amp": {
+          "value": 38.01,
+          "rank": 1,
+          "tier": "S",
+          "settingName": "브레스 · 사건의 지평선",
+          "memberBuildId": "968edc94a86d0b2a872d59a3",
+          "validPairs": 29512,
+          "validFormations": 3689,
+          "reason": null
+        },
+        "partyScore": {
+          "clearRatePct": 0.37,
+          "avgClearTimeSec": 283.47,
+          "avgPartyDps": 28863353.38,
+          "validFormations": 4644
+        },
+        "repBuildId": "968edc94a86d0b2a872d59a3",
+        "repSkills": [
+          "suu_s1",
+          "suu_s2",
+          "suu_s5",
+          "suu_s4"
+        ],
+        "repBranches": [
+          "A",
+          "AB",
+          "A",
+          "B"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_grim_horizon",
+            "name": "사건의 지평선",
+            "grade": 8
+          }
+        ]
+      },
+      "worldBoss": {
+        "role": "dps",
+        "rank": 24,
+        "tier": "C",
+        "voxelScore": 36.74,
+        "metricValue": 1856968.82,
+        "metricUnit": "dps",
+        "bestSoloDps": 1856968.82,
+        "avgAmpPct": null,
+        "commonDealersCount": null,
+        "repBuildId": "16fb201ba9e7de0814816dac",
+        "repSkills": [
+          "suu_s3",
+          "suu_s5",
+          "suu_s6",
+          "suu_s8"
+        ],
+        "repBranches": [
+          "AB",
+          "0",
+          "0",
+          "A"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_grimoire_phoenix",
+            "name": "불새",
+            "grade": 8
+          }
+        ],
+        "bestPairId": "wb_suu_historie_895394e0",
+        "aspectRank": 7
+      }
+    },
+    {
+      "id": "seris",
+      "name": "세리스",
+      "role": "dps",
+      "roleText": "원소 / 근거리 / 공격 (물리 · 마법)",
+      "aspectId": "element",
+      "aspectName": "원소",
+      "rift": {
+        "rank": 9,
+        "tier": "A",
+        "voxelScore": 57.22,
+        "top100Count": 8,
+        "top100RatePct": 8,
+        "top100Rank": 13,
+        "dps": {
+          "value": 13275182.14,
+          "rank": 3,
+          "tier": "S",
+          "validFormations": 4644,
+          "adoptedRows": 21281,
+          "triedRows": 85056
+        },
+        "sustain": {
+          "value": 99.48,
+          "rank": 15,
+          "tier": "B",
+          "validFormations": 4644,
+          "adoptedRows": 21264,
+          "triedRows": 85056
+        },
+        "amp": {
+          "value": -11.45,
+          "rank": 39,
+          "tier": "D",
+          "settingName": "극대소멸주문 · 잔향 소멸",
+          "memberBuildId": "40fdc063dae061d259d7b581",
+          "validPairs": 37072,
+          "validFormations": 4634,
+          "reason": null
+        },
+        "partyScore": {
+          "clearRatePct": 0.37,
+          "avgClearTimeSec": 285.02,
+          "avgPartyDps": 29235203.98,
+          "validFormations": 4644
+        },
+        "repBuildId": "b2d68ce2575df5c4e75cb035",
+        "repSkills": [
+          "seris_s2",
+          "seris_s3",
+          "seris_s5",
+          "seris_s8"
+        ],
+        "repBranches": [
+          "AB",
+          "AB",
+          "AB",
+          "AB"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_runeblade_resonance",
+            "name": "서클 공명",
+            "grade": 8
+          }
+        ]
+      },
+      "worldBoss": {
+        "role": "dps",
+        "rank": 11,
+        "tier": "A",
+        "voxelScore": 55.84,
+        "metricValue": 2822378.24,
+        "metricUnit": "dps",
+        "bestSoloDps": 2822378.24,
+        "avgAmpPct": null,
+        "commonDealersCount": null,
+        "repBuildId": "92991cb8a85d340fe347962d",
+        "repSkills": [
+          "seris_s2",
+          "seris_s3",
+          "seris_s5",
+          "seris_s4"
+        ],
+        "repBranches": [
+          "AB",
+          "AB",
+          "AB",
+          "AB"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_runeblade_resonance",
+            "name": "서클 공명",
+            "grade": 8
+          }
+        ],
+        "bestPairId": "wb_seris_historie_895394e0",
+        "aspectRank": 4
+      }
+    },
+    {
+      "id": "lily",
+      "name": "릴리",
+      "role": "dps",
+      "roleText": "자연 / 근거리 / 공격 (물리)",
+      "aspectId": "nature",
+      "aspectName": "자연",
+      "rift": {
+        "rank": 13,
+        "tier": "A",
+        "voxelScore": 51.17,
+        "top100Count": 7,
+        "top100RatePct": 7,
+        "top100Rank": 15,
+        "dps": {
+          "value": 10937672.96,
+          "rank": 9,
+          "tier": "A",
+          "validFormations": 4644,
+          "adoptedRows": 20635,
+          "triedRows": 82528
+        },
+        "sustain": {
+          "value": 99.59,
+          "rank": 3,
+          "tier": "S",
+          "validFormations": 4644,
+          "adoptedRows": 20632,
+          "triedRows": 82528
+        },
+        "amp": {
+          "value": -3.85,
+          "rank": 24,
+          "tier": "B",
+          "settingName": "일인 군단의 일도양단 · 거울 방패",
+          "memberBuildId": "83938e9252bb203d13ce1690",
+          "validPairs": 37128,
+          "validFormations": 4641,
+          "reason": null
+        },
+        "partyScore": {
+          "clearRatePct": 0.35,
+          "avgClearTimeSec": 283.73,
+          "avgPartyDps": 28581147.01,
+          "validFormations": 4644
+        },
+        "repBuildId": "5008a4fa750dd9f2938c9c02",
+        "repSkills": [
+          "lily_s1",
+          "lily_s2",
+          "lily_s5",
+          "lily_s8"
+        ],
+        "repBranches": [
+          "A",
+          "A",
+          "AB",
+          "0"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_knightblade_banner",
+            "name": "돌파의 깃발",
+            "grade": 8
+          }
+        ]
+      },
+      "worldBoss": {
+        "role": "dps",
+        "rank": 9,
+        "tier": "A",
+        "voxelScore": 57.39,
+        "metricValue": 2901009.19,
+        "metricUnit": "dps",
+        "bestSoloDps": 2901009.19,
+        "avgAmpPct": null,
+        "commonDealersCount": null,
+        "repBuildId": "801d0c1de5d6827a242e8946",
+        "repSkills": [
+          "lily_s2",
+          "lily_s5",
+          "lily_s6",
+          "lily_s8"
+        ],
+        "repBranches": [
+          "A",
+          "AB",
+          "A",
+          "0"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_knightblade_banner",
+            "name": "돌파의 깃발",
+            "grade": 8
+          }
+        ],
+        "bestPairId": "wb_lily_historie_895394e0",
+        "aspectRank": 2
+      }
+    },
+    {
+      "id": "cecilia",
+      "name": "세실리아",
+      "role": "healer",
+      "roleText": "근거리 / 치유사 (물리)",
+      "aspectId": "holy",
+      "aspectName": "신성",
+      "rift": {
+        "rank": 27,
+        "tier": "C",
+        "voxelScore": 41.99,
+        "top100Count": 7,
+        "top100RatePct": 7,
+        "top100Rank": 15,
+        "dps": {
+          "value": 6895672.14,
+          "rank": 29,
+          "tier": "C",
+          "validFormations": 9139,
+          "adoptedRows": 38166,
+          "triedRows": 152544
+        },
+        "sustain": {
+          "value": 99.53,
+          "rank": 8,
+          "tier": "A",
+          "validFormations": 9139,
+          "adoptedRows": 38136,
+          "triedRows": 152544
+        },
+        "amp": {
+          "value": -1.72,
+          "rank": 21,
+          "tier": "B",
+          "settingName": "천상의 성역 · 넘치는 자비",
+          "memberBuildId": "0fdfaccc936c7822954f8426",
+          "validPairs": 52312,
+          "validFormations": 6539,
+          "reason": null
+        },
+        "partyScore": {
+          "clearRatePct": 0.11,
+          "avgClearTimeSec": 284.74,
+          "avgPartyDps": 27366184.53,
+          "validFormations": 9139
+        },
+        "repBuildId": "30794d6712cb0a1d15c1599f",
+        "repSkills": [
+          "cecilia_s1",
+          "cecilia_s5",
+          "cecilia_s7",
+          "cecilia_s4"
+        ],
+        "repBranches": [
+          "0",
+          "AB",
+          "0",
+          "A"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_mace_banner",
+            "name": "꺾이지 않는 깃발",
+            "grade": 8
+          }
+        ]
+      },
+      "worldBoss": {
+        "role": "healer",
+        "rank": 7,
+        "tier": "D",
+        "voxelScore": 58.44,
+        "metricValue": 81.7,
+        "metricUnit": "totalContribPct",
+        "bestSoloDps": 989295.66,
+        "avgDuoSelfDps": 1062567.24,
+        "avgAmpPct": 32.07,
+        "avgTotalContribPct": 81.7,
+        "commonDealersCount": 32,
+        "repBuildId": "21b6990b879dc20404f12b18",
+        "soloRepBuildId": "21b6990b879dc20404f12b18",
+        "repSkills": [
+          "cecilia_s1",
+          "cecilia_s3",
+          "cecilia_s5",
+          "cecilia_s4"
+        ],
+        "repBranches": [
+          "0",
+          "0",
+          "AB",
+          "A"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_mace_banner",
+            "name": "꺾이지 않는 깃발",
+            "grade": 8
+          }
+        ],
+        "bestPairId": "wb_citrina_cecilia_21b6990b",
+        "aspectRank": 4
+      }
+    },
+    {
+      "id": "seodohee",
+      "name": "서도희",
+      "role": "dps",
+      "roleText": "근거리 / 공격 (물리)",
+      "aspectId": "element",
+      "aspectName": "원소",
+      "rift": {
+        "rank": 8,
+        "tier": "A",
+        "voxelScore": 58.79,
+        "top100Count": 5,
+        "top100RatePct": 5,
+        "top100Rank": 17,
+        "dps": {
+          "value": 14984026.96,
+          "rank": 2,
+          "tier": "S",
+          "validFormations": 4445,
+          "adoptedRows": 20656,
+          "triedRows": 82624
+        },
+        "sustain": {
+          "value": 99.59,
+          "rank": 4,
+          "tier": "S",
+          "validFormations": 4445,
+          "adoptedRows": 20656,
+          "triedRows": 82624
+        },
+        "amp": {
+          "value": -8.84,
+          "rank": 33,
+          "tier": "D",
+          "settingName": "거산 · 함께 두른 갑옷",
+          "memberBuildId": "fd8092487c5bb780b1e9c63c",
+          "validPairs": 18288,
+          "validFormations": 2286,
+          "reason": null
+        },
+        "partyScore": {
+          "clearRatePct": 0.38,
+          "avgClearTimeSec": 285.92,
+          "avgPartyDps": 29818126.8,
+          "validFormations": 4445
+        },
+        "repBuildId": "74e1a03c986802b8d6837aac",
+        "repSkills": [
+          "seodohee_s1",
+          "seodohee_s5",
+          "seodohee_s7",
+          "seodohee_s4"
+        ],
+        "repBranches": [
+          "AB",
+          "B",
+          "B",
+          "AB"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_axe_vein",
+            "name": "대지의 맥",
+            "grade": 8
+          }
+        ]
+      },
+      "worldBoss": {
+        "role": "dps",
+        "rank": 8,
+        "tier": "A",
+        "voxelScore": 57.72,
+        "metricValue": 2917582.23,
+        "metricUnit": "dps",
+        "bestSoloDps": 2917582.23,
+        "avgAmpPct": null,
+        "commonDealersCount": null,
+        "repBuildId": "dbfccf94a6d86f08ed306bf0",
+        "repSkills": [
+          "seodohee_s1",
+          "seodohee_s5",
+          "seodohee_s7",
+          "seodohee_s8"
+        ],
+        "repBranches": [
+          "AB",
+          "B",
+          "B",
+          "0"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_axe_vein",
+            "name": "대지의 맥",
+            "grade": 8
+          }
+        ],
+        "bestPairId": "wb_seodohee_historie_895394e0",
+        "aspectRank": 3
+      }
+    },
+    {
+      "id": "baekjagyeong",
+      "name": "백자경",
+      "role": "dps",
+      "roleText": "원소 / 근거리 · 원거리 / 공격 (마법)",
+      "aspectId": "element",
+      "aspectName": "원소",
+      "rift": {
+        "rank": 19,
+        "tier": "B",
+        "voxelScore": 46.7,
+        "top100Count": 4,
+        "top100RatePct": 4,
+        "top100Rank": 18,
+        "dps": {
+          "value": 10016637.57,
+          "rank": 16,
+          "tier": "B",
+          "validFormations": 4445,
+          "adoptedRows": 18792,
+          "triedRows": 75168
+        },
+        "sustain": {
+          "value": 99.37,
+          "rank": 20,
+          "tier": "B",
+          "validFormations": 4445,
+          "adoptedRows": 18792,
+          "triedRows": 75168
+        },
+        "amp": {
+          "value": -7.11,
+          "rank": 32,
+          "tier": "C",
+          "settingName": "뇌제강림(雷帝降臨) · 갈래 번개",
+          "memberBuildId": "a1e13970d53cfbc6ed39f690",
+          "validPairs": 35560,
+          "validFormations": 4445,
+          "reason": null
+        },
+        "partyScore": {
+          "clearRatePct": 0.16,
+          "avgClearTimeSec": 280.62,
+          "avgPartyDps": 28300955.7,
+          "validFormations": 4445
+        },
+        "repBuildId": "529ca053d8ea8c8491b8add3",
+        "repSkills": [
+          "baekjagyeong_s3",
+          "baekjagyeong_s6",
+          "baekjagyeong_s7",
+          "baekjagyeong_s4"
+        ],
+        "repBranches": [
+          "B",
+          "A",
+          "A",
+          "AB"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_wand_storm",
+            "name": "뇌운의 눈",
+            "grade": 8
+          }
+        ]
+      },
+      "worldBoss": {
+        "role": "dps",
+        "rank": 13,
+        "tier": "B",
+        "voxelScore": 52.61,
+        "metricValue": 2659501.16,
+        "metricUnit": "dps",
+        "bestSoloDps": 2659501.16,
+        "avgAmpPct": null,
+        "commonDealersCount": null,
+        "repBuildId": "b57b66b01a98796005ef47ee",
+        "repSkills": [
+          "baekjagyeong_s3",
+          "baekjagyeong_s5",
+          "baekjagyeong_s7",
+          "baekjagyeong_s4"
+        ],
+        "repBranches": [
+          "B",
+          "0",
+          "0",
+          "A"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_wand_field",
+            "name": "따라오는 전기장",
+            "grade": 8
+          }
+        ],
+        "bestPairId": "wb_baekjagyeong_historie_895394e0",
+        "aspectRank": 5
+      }
+    },
+    {
+      "id": "pina",
+      "name": "피나",
+      "role": "healer",
+      "roleText": "원거리 / 치유사 (마법)",
+      "aspectId": "nature",
+      "aspectName": "자연",
+      "rift": {
+        "rank": 29,
+        "tier": "C",
+        "voxelScore": 41.48,
+        "top100Count": 4,
+        "top100RatePct": 4,
+        "top100Rank": 18,
+        "dps": {
+          "value": 5138882.59,
+          "rank": 38,
+          "tier": "D",
+          "validFormations": 8775,
+          "adoptedRows": 36552,
+          "triedRows": 146208
+        },
+        "sustain": {
+          "value": 99.55,
+          "rank": 6,
+          "tier": "S",
+          "validFormations": 8775,
+          "adoptedRows": 36552,
+          "triedRows": 146208
+        },
+        "amp": {
+          "value": 10.52,
+          "rank": 7,
+          "tier": "A",
+          "settingName": "언령 : 멈춰랏! · 포개진 잎",
+          "memberBuildId": "aef81b7870c08a54b9ff21a3",
+          "validPairs": 62480,
+          "validFormations": 7810,
+          "reason": null
+        },
+        "partyScore": {
+          "clearRatePct": 0.11,
+          "avgClearTimeSec": 284.25,
+          "avgPartyDps": 27516301.42,
+          "validFormations": 8775
+        },
+        "repBuildId": "c1a4ba677c7d6ddd33abaee3",
+        "repSkills": [
+          "pina_s3",
+          "pina_s5",
+          "pina_s6",
+          "pina_s4"
+        ],
+        "repBranches": [
+          "0",
+          "B",
+          "B",
+          "A"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_spiritbell_cone",
+            "name": "구르는 솔방울",
+            "grade": 8
+          }
+        ]
+      },
+      "worldBoss": {
+        "role": "healer",
+        "rank": 4,
+        "tier": "B",
+        "voxelScore": 68.25,
+        "metricValue": 95.43,
+        "metricUnit": "totalContribPct",
+        "bestSoloDps": 1270974.81,
+        "avgDuoSelfDps": 1320831.74,
+        "avgAmpPct": 33.23,
+        "avgTotalContribPct": 95.43,
+        "commonDealersCount": 32,
+        "repBuildId": "e85c3dae66ac4c2938bc5ddf",
+        "soloRepBuildId": "e85c3dae66ac4c2938bc5ddf",
+        "repSkills": [
+          "pina_s3",
+          "pina_s6",
+          "pina_s7",
+          "pina_s8"
+        ],
+        "repBranches": [
+          "0",
+          "B",
+          "0",
+          "0"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_spiritbell_spore",
+            "name": "졸음 포자",
+            "grade": 8
+          }
+        ],
+        "bestPairId": "wb_edes_pina_e85c3dae",
+        "aspectRank": 2
+      }
+    },
+    {
+      "id": "moyongseol",
+      "name": "모용설",
+      "role": "dps",
+      "roleText": "근거리 / 공격 (물리)",
+      "aspectId": "element",
+      "aspectName": "원소",
+      "rift": {
+        "rank": 17,
+        "tier": "B",
+        "voxelScore": 48.74,
+        "top100Count": 3,
+        "top100RatePct": 3,
+        "top100Rank": 20,
+        "dps": {
+          "value": 11252063.9,
+          "rank": 8,
+          "tier": "A",
+          "validFormations": 4445,
+          "adoptedRows": 19457,
+          "triedRows": 77792
+        },
+        "sustain": {
+          "value": 99.41,
+          "rank": 18,
+          "tier": "B",
+          "validFormations": 4445,
+          "adoptedRows": 19448,
+          "triedRows": 77792
+        },
+        "amp": {
+          "value": -10.22,
+          "rank": 37,
+          "tier": "D",
+          "settingName": "팔방풍설 · 눈 속 발자국",
+          "memberBuildId": "7ad654b3be262ab698e888fd",
+          "validPairs": 12056,
+          "validFormations": 1507,
+          "reason": null
+        },
+        "partyScore": {
+          "clearRatePct": 0.19,
+          "avgClearTimeSec": 285.66,
+          "avgPartyDps": 28585514.05,
+          "validFormations": 4445
+        },
+        "repBuildId": "5e72f34953bd4f904c0fe6a3",
+        "repSkills": [
+          "moyongseol_s1",
+          "moyongseol_s6",
+          "moyongseol_s7",
+          "moyongseol_s4"
+        ],
+        "repBranches": [
+          "0",
+          "0",
+          "0",
+          "AB"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_sword_volley",
+            "name": "찬란한 기억",
+            "grade": 8
+          }
+        ]
+      },
+      "worldBoss": {
+        "role": "dps",
+        "rank": 20,
+        "tier": "B",
+        "voxelScore": 43.01,
+        "metricValue": 2174007.68,
+        "metricUnit": "dps",
+        "bestSoloDps": 2174007.68,
+        "avgAmpPct": null,
+        "commonDealersCount": null,
+        "repBuildId": "5e72f34953bd4f904c0fe6a3",
+        "repSkills": [
+          "moyongseol_s1",
+          "moyongseol_s6",
+          "moyongseol_s7",
+          "moyongseol_s4"
+        ],
+        "repBranches": [
+          "0",
+          "0",
+          "0",
+          "AB"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_sword_volley",
+            "name": "찬란한 기억",
+            "grade": 8
+          }
+        ],
+        "bestPairId": "wb_moyongseol_historie_895394e0",
+        "aspectRank": 6
+      }
+    },
+    {
+      "id": "via",
+      "name": "비아",
+      "role": "dps",
+      "roleText": "원소 / 원거리 / 공격 (마법)",
+      "aspectId": "element",
+      "aspectName": "원소",
+      "rift": {
+        "rank": 15,
+        "tier": "B",
+        "voxelScore": 50.72,
+        "top100Count": 2,
+        "top100RatePct": 2,
+        "top100Rank": 21,
+        "dps": {
+          "value": 12459556.03,
+          "rank": 5,
+          "tier": "S",
+          "validFormations": 4644,
+          "adoptedRows": 20680,
+          "triedRows": 82720
+        },
+        "sustain": {
+          "value": 99.5,
+          "rank": 10,
+          "tier": "A",
+          "validFormations": 4644,
+          "adoptedRows": 20680,
+          "triedRows": 82720
+        },
+        "amp": {
+          "value": -3.25,
+          "rank": 23,
+          "tier": "B",
+          "settingName": "별 헤는 밤 · 별자리 잇기",
+          "memberBuildId": "f14a063e310a563704084866",
+          "validPairs": 37032,
+          "validFormations": 4629,
+          "reason": null
+        },
+        "partyScore": {
+          "clearRatePct": 0.2,
+          "avgClearTimeSec": 284.8,
+          "avgPartyDps": 29138872.28,
+          "validFormations": 4644
+        },
+        "repBuildId": "a864c109f11b48a1ce3668b6",
+        "repSkills": [
+          "via_s1",
+          "via_s3",
+          "via_s5",
+          "via_s4"
+        ],
+        "repBranches": [
+          "A",
+          "AB",
+          "A",
+          "AB"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_witchring_frost",
+            "name": "되돌아 피는 서리",
+            "grade": 8
+          }
+        ]
+      },
+      "worldBoss": {
+        "role": "dps",
+        "rank": 6,
+        "tier": "A",
+        "voxelScore": 66.06,
+        "metricValue": 3339215.12,
+        "metricUnit": "dps",
+        "bestSoloDps": 3339215.12,
+        "avgAmpPct": null,
+        "commonDealersCount": null,
+        "repBuildId": "d4ecd73e4b2a2752a9329bd4",
+        "repSkills": [
+          "via_s3",
+          "via_s5",
+          "via_s7",
+          "via_s8"
+        ],
+        "repBranches": [
+          "AB",
+          "A",
+          "B",
+          "A"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_witchring_offering",
+            "name": "가시 성찬",
+            "grade": 8
+          }
+        ],
+        "bestPairId": "wb_via_historie_895394e0",
+        "aspectRank": 2
+      }
+    },
+    {
+      "id": "estea",
+      "name": "에스테아",
+      "role": "dps",
+      "roleText": "근거리 / 브루저 (물리)",
+      "aspectId": "strife",
+      "aspectName": "투쟁",
+      "rift": {
+        "rank": 16,
+        "tier": "B",
+        "voxelScore": 50.14,
+        "top100Count": 2,
+        "top100RatePct": 2,
+        "top100Rank": 21,
+        "dps": {
+          "value": 12187593.71,
+          "rank": 6,
+          "tier": "S",
+          "validFormations": 4644,
+          "adoptedRows": 20045,
+          "triedRows": 79824
+        },
+        "sustain": {
+          "value": 99.66,
+          "rank": 2,
+          "tier": "S",
+          "validFormations": 4644,
+          "adoptedRows": 19956,
+          "triedRows": 79824
+        },
+        "amp": {
+          "value": null,
+          "rank": null,
+          "tier": null,
+          "settingName": null,
+          "memberBuildId": null,
+          "validPairs": 0,
+          "validFormations": 0,
+          "reason": "리더 고정 위치(1번 슬롯)로 비리더 3인 퇴장 대조 미해당"
+        },
+        "partyScore": {
+          "clearRatePct": 0.13,
+          "avgClearTimeSec": 286.64,
+          "avgPartyDps": 28191725.12,
+          "validFormations": 4644
+        },
+        "repBuildId": "b0e66ed13356c72569d4ceee",
+        "repSkills": [
+          "estea_s1",
+          "estea_s3",
+          "estea_s6",
+          "estea_s8"
+        ],
+        "repBranches": [
+          "AB",
+          "AB",
+          "A",
+          "B"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_claw_chain",
+            "name": "뇌명",
+            "grade": 8
+          }
+        ]
+      },
+      "worldBoss": {
+        "role": "dps",
+        "rank": 19,
+        "tier": "B",
+        "voxelScore": 43.92,
+        "metricValue": 2219936.63,
+        "metricUnit": "dps",
+        "bestSoloDps": 2219936.63,
+        "avgAmpPct": null,
+        "commonDealersCount": null,
+        "repBuildId": "b0e66ed13356c72569d4ceee",
+        "repSkills": [
+          "estea_s1",
+          "estea_s3",
+          "estea_s6",
+          "estea_s8"
+        ],
+        "repBranches": [
+          "AB",
+          "AB",
+          "A",
+          "B"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_claw_chain",
+            "name": "뇌명",
+            "grade": 8
+          }
+        ],
+        "bestPairId": "wb_estea_historie_895394e0",
+        "aspectRank": 3
+      }
+    },
+    {
+      "id": "luna",
+      "name": "루나",
+      "role": "healer",
+      "roleText": "근거리 / 치유사 (마법)",
+      "aspectId": "holy",
+      "aspectName": "신성",
+      "rift": {
+        "rank": 26,
+        "tier": "C",
+        "voxelScore": 42.09,
+        "top100Count": 2,
+        "top100RatePct": 2,
+        "top100Rank": 21,
+        "dps": {
+          "value": 8336610.04,
+          "rank": 23,
+          "tier": "B",
+          "validFormations": 9139,
+          "adoptedRows": 38396,
+          "triedRows": 153584
+        },
+        "sustain": {
+          "value": 99.03,
+          "rank": 39,
+          "tier": "D",
+          "validFormations": 9139,
+          "adoptedRows": 38396,
+          "triedRows": 153584
+        },
+        "amp": {
+          "value": 1.5,
+          "rank": 17,
+          "tier": "B",
+          "settingName": "프나센시아 · 포근한 이불",
+          "memberBuildId": "beaf965d13a17c9a6068057b",
+          "validPairs": 66584,
+          "validFormations": 8323,
+          "reason": null
+        },
+        "partyScore": {
+          "clearRatePct": 0.09,
+          "avgClearTimeSec": 285.88,
+          "avgPartyDps": 28243068.25,
+          "validFormations": 9139
+        },
+        "repBuildId": "a2bc865ef3082895a78d3d92",
+        "repSkills": [
+          "luna_s2",
+          "luna_s6",
+          "luna_s7",
+          "luna_s4"
+        ],
+        "repBranches": [
+          "B",
+          "B",
+          "AB",
+          "A"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_warhammer_crack",
+            "name": "깨진 껍데기",
+            "grade": 8
+          }
+        ]
+      },
+      "worldBoss": {
+        "role": "healer",
+        "rank": 5,
+        "tier": "B",
+        "voxelScore": 59.62,
+        "metricValue": 83.36,
+        "metricUnit": "totalContribPct",
+        "bestSoloDps": 1401405.25,
+        "avgDuoSelfDps": 1484813.96,
+        "avgAmpPct": 13.7,
+        "avgTotalContribPct": 83.36,
+        "commonDealersCount": 32,
+        "repBuildId": "d8a8a065ed5162da133b512a",
+        "soloRepBuildId": "d8a8a065ed5162da133b512a",
+        "repSkills": [
+          "luna_s5",
+          "luna_s6",
+          "luna_s7",
+          "luna_s4"
+        ],
+        "repBranches": [
+          "0",
+          "0",
+          "A",
+          "0"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_warhammer_descend",
+            "name": "몸소 내려옴",
+            "grade": 8
+          }
+        ],
+        "bestPairId": "wb_edes_luna_d8a8a065",
+        "aspectRank": 2
+      }
+    },
+    {
+      "id": "eliarnes",
+      "name": "엘리아르네스",
+      "role": "dps",
+      "roleText": "근거리 / 연격 딜러 (물리)",
+      "aspectId": "strife",
+      "aspectName": "투쟁",
+      "rift": {
+        "rank": 22,
+        "tier": "B",
+        "voxelScore": 45.45,
+        "top100Count": 1,
+        "top100RatePct": 1,
+        "top100Rank": 24,
+        "dps": {
+          "value": 10499582.18,
+          "rank": 12,
+          "tier": "A",
+          "validFormations": 4644,
+          "adoptedRows": 19568,
+          "triedRows": 78208
+        },
+        "sustain": {
+          "value": 99.29,
+          "rank": 24,
+          "tier": "B",
+          "validFormations": 4644,
+          "adoptedRows": 19552,
+          "triedRows": 78208
+        },
+        "amp": {
+          "value": -6.1,
+          "rank": 31,
+          "tier": "C",
+          "settingName": "천변만화 · 금 간 자리",
+          "memberBuildId": "aef7a8481f7e8a322ddfc981",
+          "validPairs": 30272,
+          "validFormations": 3784,
+          "reason": null
+        },
+        "partyScore": {
+          "clearRatePct": 0.08,
+          "avgClearTimeSec": 284.92,
+          "avgPartyDps": 28058475.53,
+          "validFormations": 4644
+        },
+        "repBuildId": "2f815948642223e46b6a1f49",
+        "repSkills": [
+          "eliarnes_s1",
+          "eliarnes_s5",
+          "eliarnes_s6",
+          "eliarnes_s8"
+        ],
+        "repBranches": [
+          "AB",
+          "AB",
+          "AB",
+          "AB"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_havar_maw",
+            "name": "호랑이 아가리",
+            "grade": 8
+          }
+        ]
+      },
+      "worldBoss": {
+        "role": "dps",
+        "rank": 15,
+        "tier": "B",
+        "voxelScore": 48.41,
+        "metricValue": 2447045.73,
+        "metricUnit": "dps",
+        "bestSoloDps": 2447045.73,
+        "avgAmpPct": null,
+        "commonDealersCount": null,
+        "repBuildId": "3bde27abc6c402d90fa329a9",
+        "repSkills": [
+          "eliarnes_s1",
+          "eliarnes_s5",
+          "eliarnes_s6",
+          "eliarnes_s8"
+        ],
+        "repBranches": [
+          "AB",
+          "AB",
+          "AB",
+          "AB"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_havar_crack",
+            "name": "금 간 자리",
+            "grade": 8
+          }
+        ],
+        "bestPairId": "wb_eliarnes_historie_895394e0",
+        "aspectRank": 2
+      }
+    },
+    {
+      "id": "dangnarin",
+      "name": "당나린",
+      "role": "dps",
+      "roleText": "원거리 / 지속 딜러 (마법)",
+      "aspectId": "nature",
+      "aspectName": "자연",
+      "rift": {
+        "rank": 28,
+        "tier": "C",
+        "voxelScore": 41.52,
+        "top100Count": 1,
+        "top100RatePct": 1,
+        "top100Rank": 24,
+        "dps": {
+          "value": 8386513.54,
+          "rank": 22,
+          "tier": "B",
+          "validFormations": 4445,
+          "adoptedRows": 18670,
+          "triedRows": 74320
+        },
+        "sustain": {
+          "value": 99.17,
+          "rank": 32,
+          "tier": "C",
+          "validFormations": 4445,
+          "adoptedRows": 18580,
+          "triedRows": 74320
+        },
+        "amp": {
+          "value": 1.6,
+          "rank": 16,
+          "tier": "B",
+          "settingName": "만독진 · 화골산",
+          "memberBuildId": "89bda2e29ed3974f79d72e72",
+          "validPairs": 19496,
+          "validFormations": 2437,
+          "reason": null
+        },
+        "partyScore": {
+          "clearRatePct": 0.1,
+          "avgClearTimeSec": 286.11,
+          "avgPartyDps": 27149836.59,
+          "validFormations": 4445
+        },
+        "repBuildId": "3fb6c8cf921c94148edb05e3",
+        "repSkills": [
+          "dangnarin_s1",
+          "dangnarin_s2",
+          "dangnarin_s3",
+          "dangnarin_s4"
+        ],
+        "repBranches": [
+          "0",
+          "0",
+          "0",
+          "B"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_needle_bloom",
+            "name": "독화",
+            "grade": 8
+          }
+        ]
+      },
+      "worldBoss": {
+        "role": "dps",
+        "rank": 18,
+        "tier": "B",
+        "voxelScore": 47.68,
+        "metricValue": 2410061.12,
+        "metricUnit": "dps",
+        "bestSoloDps": 2410061.12,
+        "avgAmpPct": null,
+        "commonDealersCount": null,
+        "repBuildId": "d2758e1660946a30fdeab232",
+        "repSkills": [
+          "dangnarin_s1",
+          "dangnarin_s3",
+          "dangnarin_s5",
+          "dangnarin_s4"
+        ],
+        "repBranches": [
+          "0",
+          "0",
+          "0",
+          "B"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_needle_bloom",
+            "name": "독화",
+            "grade": 8
+          }
+        ],
+        "bestPairId": "wb_dangnarin_historie_895394e0",
+        "aspectRank": 5
+      }
+    },
+    {
+      "id": "yuhaneul",
+      "name": "유하늘",
+      "role": "dps",
+      "roleText": "근거리 / 돌격 딜러 (물리)",
+      "aspectId": "element",
+      "aspectName": "원소",
+      "rift": {
+        "rank": 21,
+        "tier": "B",
+        "voxelScore": 45.5,
+        "top100Count": 0,
+        "top100RatePct": 0,
+        "top100Rank": 26,
+        "dps": {
+          "value": 10848018.73,
+          "rank": 10,
+          "tier": "A",
+          "validFormations": 4445,
+          "adoptedRows": 18649,
+          "triedRows": 74464
+        },
+        "sustain": {
+          "value": 99.46,
+          "rank": 16,
+          "tier": "B",
+          "validFormations": 4445,
+          "adoptedRows": 18616,
+          "triedRows": 74464
+        },
+        "amp": {
+          "value": -9.32,
+          "rank": 35,
+          "tier": "D",
+          "settingName": "창궁무애검 · 먹구름",
+          "memberBuildId": "724649e5a3f9cbbd6a7c1034",
+          "validPairs": 29480,
+          "validFormations": 3685,
+          "reason": null
+        },
+        "partyScore": {
+          "clearRatePct": 0.07,
+          "avgClearTimeSec": 286.79,
+          "avgPartyDps": 28088891.89,
+          "validFormations": 4445
+        },
+        "repBuildId": "b7f1546c475bb9576ad96290",
+        "repSkills": [
+          "yuhaneul_s1",
+          "yuhaneul_s2",
+          "yuhaneul_s3",
+          "yuhaneul_s4"
+        ],
+        "repBranches": [
+          "AB",
+          "0",
+          "A",
+          "0"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_changcheon_flash",
+            "name": "번개 걸음",
+            "grade": 8
+          }
+        ]
+      },
+      "worldBoss": {
+        "role": "dps",
+        "rank": 25,
+        "tier": "C",
+        "voxelScore": 33.11,
+        "metricValue": 1673753.71,
+        "metricUnit": "dps",
+        "bestSoloDps": 1673753.71,
+        "avgAmpPct": null,
+        "commonDealersCount": null,
+        "repBuildId": "8a128761518c95753e21080a",
+        "repSkills": [
+          "yuhaneul_s1",
+          "yuhaneul_s3",
+          "yuhaneul_s7",
+          "yuhaneul_s8"
+        ],
+        "repBranches": [
+          "AB",
+          "0",
+          "AB",
+          "B"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_changcheon_cloud",
+            "name": "먹구름",
+            "grade": 8
+          }
+        ],
+        "bestPairId": "wb_yuhaneul_historie_895394e0",
+        "aspectRank": 8
+      }
+    },
+    {
+      "id": "elise",
+      "name": "엘리제",
+      "role": "dps",
+      "roleText": "근거리 / 광역 딜러 (마법)",
+      "aspectId": "psionic",
+      "aspectName": "이능",
+      "rift": {
+        "rank": 23,
+        "tier": "B",
+        "voxelScore": 44.51,
+        "top100Count": 0,
+        "top100RatePct": 0,
+        "top100Rank": 26,
+        "dps": {
+          "value": 10434240.77,
+          "rank": 14,
+          "tier": "A",
+          "validFormations": 4644,
+          "adoptedRows": 19000,
+          "triedRows": 76000
+        },
+        "sustain": {
+          "value": 99.22,
+          "rank": 29,
+          "tier": "C",
+          "validFormations": 4644,
+          "adoptedRows": 19000,
+          "triedRows": 76000
+        },
+        "amp": {
+          "value": -10.16,
+          "rank": 36,
+          "tier": "D",
+          "settingName": "붉은 달 · 쉼 없는 춤",
+          "memberBuildId": "e3019353e1076e5eb1d59710",
+          "validPairs": 27872,
+          "validFormations": 3484,
+          "reason": null
+        },
+        "partyScore": {
+          "clearRatePct": 0.02,
+          "avgClearTimeSec": 287.32,
+          "avgPartyDps": 27787235.14,
+          "validFormations": 4644
+        },
+        "repBuildId": "5ea8bcff0b32ee26538afc2c",
+        "repSkills": [
+          "elise_s1",
+          "elise_s2",
+          "elise_s5",
+          "elise_s4"
+        ],
+        "repBranches": [
+          "AB",
+          "B",
+          "0",
+          "AB"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_whip_night",
+            "name": "값을 치른 밤",
+            "grade": 8
+          }
+        ]
+      },
+      "worldBoss": {
+        "role": "dps",
+        "rank": 23,
+        "tier": "C",
+        "voxelScore": 38.69,
+        "metricValue": 1955786.26,
+        "metricUnit": "dps",
+        "bestSoloDps": 1955786.26,
+        "avgAmpPct": null,
+        "commonDealersCount": null,
+        "repBuildId": "9232d74320fb4e208e802d04",
+        "repSkills": [
+          "elise_s1",
+          "elise_s3",
+          "elise_s5",
+          "elise_s4"
+        ],
+        "repBranches": [
+          "AB",
+          "AB",
+          "0",
+          "AB"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_whip_thirst",
+            "name": "목마름",
+            "grade": 8
+          }
+        ],
+        "bestPairId": "wb_elise_historie_895394e0",
+        "aspectRank": 4
+      }
+    },
+    {
+      "id": "citrina",
+      "name": "시트리나",
+      "role": "dps",
+      "roleText": "원거리 / 광역 딜러 (물리)",
+      "aspectId": "element",
+      "aspectName": "원소",
+      "rift": {
+        "rank": 24,
+        "tier": "B",
+        "voxelScore": 44.31,
+        "top100Count": 0,
+        "top100RatePct": 0,
+        "top100Rank": 26,
+        "dps": {
+          "value": 10334709.3,
+          "rank": 15,
+          "tier": "B",
+          "validFormations": 4445,
+          "adoptedRows": 18305,
+          "triedRows": 73168
+        },
+        "sustain": {
+          "value": 99.34,
+          "rank": 23,
+          "tier": "B",
+          "validFormations": 4445,
+          "adoptedRows": 18292,
+          "triedRows": 73168
+        },
+        "amp": {
+          "value": -5.08,
+          "rank": 28,
+          "tier": "C",
+          "settingName": "연쇄 반응 · 봉인 코르크",
+          "memberBuildId": "0adf9cc6e2425b8caaa04964",
+          "validPairs": 22920,
+          "validFormations": 2865,
+          "reason": null
+        },
+        "partyScore": {
+          "clearRatePct": 0.03,
+          "avgClearTimeSec": 285.47,
+          "avgPartyDps": 27769564.6,
+          "validFormations": 4445
+        },
+        "repBuildId": "3a48c05b13eb97839f7aded7",
+        "repSkills": [
+          "citrina_s1",
+          "citrina_s2",
+          "citrina_s5",
+          "citrina_s4"
+        ],
+        "repBranches": [
+          "AB",
+          "AB",
+          "A",
+          "A"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_flask_cork",
+            "name": "봉인 코르크",
+            "grade": 8
+          }
+        ]
+      },
+      "worldBoss": {
+        "role": "dps",
+        "rank": 31,
+        "tier": "D",
+        "voxelScore": 20.91,
+        "metricValue": 1057176.93,
+        "metricUnit": "dps",
+        "bestSoloDps": 1057176.93,
+        "avgAmpPct": null,
+        "commonDealersCount": null,
+        "repBuildId": "95119553b41f0edf45db87bc",
+        "repSkills": [
+          "citrina_s2",
+          "citrina_s5",
+          "citrina_s7",
+          "citrina_s4"
+        ],
+        "repBranches": [
+          "AB",
+          "0",
+          "A",
+          "A"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_flask_still",
+            "name": "휴대 증류기",
+            "grade": 8
+          }
+        ],
+        "bestPairId": "wb_citrina_historie_895394e0",
+        "aspectRank": 9
+      }
+    },
+    {
+      "id": "stella",
+      "name": "스텔라",
+      "role": "dps",
+      "roleText": "신성 / 원거리 / 공격 (마법)",
+      "aspectId": "holy",
+      "aspectName": "신성",
+      "rift": {
+        "rank": 25,
+        "tier": "B",
+        "voxelScore": 44.06,
+        "top100Count": 0,
+        "top100RatePct": 0,
+        "top100Rank": 26,
+        "dps": {
+          "value": 9211800.8,
+          "rank": 18,
+          "tier": "B",
+          "validFormations": 4644,
+          "adoptedRows": 20162,
+          "triedRows": 80624
+        },
+        "sustain": {
+          "value": 99.26,
+          "rank": 25,
+          "tier": "B",
+          "validFormations": 4644,
+          "adoptedRows": 20156,
+          "triedRows": 80624
+        },
+        "amp": {
+          "value": 4.19,
+          "rank": 11,
+          "tier": "A",
+          "settingName": "룬 문자 각인 · 전이하는 룬",
+          "memberBuildId": "74ceebdca296fe1016d7ffe1",
+          "validPairs": 36928,
+          "validFormations": 4616,
+          "reason": null
+        },
+        "partyScore": {
+          "clearRatePct": 0.23,
+          "avgClearTimeSec": 285.38,
+          "avgPartyDps": 28326271.94,
+          "validFormations": 4644
+        },
+        "repBuildId": "5166fb5948716b7537dcac20",
+        "repSkills": [
+          "stella_s1",
+          "stella_s2",
+          "stella_s7",
+          "stella_s4"
+        ],
+        "repBranches": [
+          "A",
+          "AB",
+          "AB",
+          "0"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_armillary_shard",
+            "name": "귀환하는 태양",
+            "grade": 8
+          }
+        ]
+      },
+      "worldBoss": {
+        "role": "dps",
+        "rank": 22,
+        "tier": "C",
+        "voxelScore": 40.46,
+        "metricValue": 2045056.42,
+        "metricUnit": "dps",
+        "bestSoloDps": 2045056.42,
+        "avgAmpPct": null,
+        "commonDealersCount": null,
+        "repBuildId": "e2aa5de83e017b0aaf10eb22",
+        "repSkills": [
+          "stella_s2",
+          "stella_s5",
+          "stella_s7",
+          "stella_s4"
+        ],
+        "repBranches": [
+          "AB",
+          "0",
+          "AB",
+          "0"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_armillary_shard",
+            "name": "귀환하는 태양",
+            "grade": 8
+          }
+        ],
+        "bestPairId": "wb_stella_historie_895394e0",
+        "aspectRank": 4
+      }
+    },
+    {
+      "id": "baekriyeon",
+      "name": "백리연",
+      "role": "dps",
+      "roleText": "근거리 / 광역 딜러 (물리)",
+      "aspectId": "nature",
+      "aspectName": "자연",
+      "rift": {
+        "rank": 30,
+        "tier": "C",
+        "voxelScore": 41.19,
+        "top100Count": 0,
+        "top100RatePct": 0,
+        "top100Rank": 26,
+        "dps": {
+          "value": 8969629.51,
+          "rank": 19,
+          "tier": "B",
+          "validFormations": 4644,
+          "adoptedRows": 19277,
+          "triedRows": 77072
+        },
+        "sustain": {
+          "value": 99.19,
+          "rank": 31,
+          "tier": "C",
+          "validFormations": 4644,
+          "adoptedRows": 19268,
+          "triedRows": 77072
+        },
+        "amp": {
+          "value": -4.01,
+          "rank": 27,
+          "tier": "C",
+          "settingName": "만화방창 · 곁가지",
+          "memberBuildId": "20a462c5517d48fe3dd2994d",
+          "validPairs": 22088,
+          "validFormations": 2761,
+          "reason": null
+        },
+        "partyScore": {
+          "clearRatePct": 0.05,
+          "avgClearTimeSec": 285.08,
+          "avgPartyDps": 27561955.14,
+          "validFormations": 4644
+        },
+        "repBuildId": "20a462c5517d48fe3dd2994d",
+        "repSkills": [
+          "baekriyeon_s1",
+          "baekriyeon_s2",
+          "baekriyeon_s5",
+          "baekriyeon_s4"
+        ],
+        "repBranches": [
+          "0",
+          "B",
+          "B",
+          "A"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_soft_branch",
+            "name": "곁가지",
+            "grade": 8
+          }
+        ]
+      },
+      "worldBoss": {
+        "role": "dps",
+        "rank": 17,
+        "tier": "B",
+        "voxelScore": 47.68,
+        "metricValue": 2410092.63,
+        "metricUnit": "dps",
+        "bestSoloDps": 2410092.63,
+        "avgAmpPct": null,
+        "commonDealersCount": null,
+        "repBuildId": "bc7d99c7fe429a7780b36bca",
+        "repSkills": [
+          "baekriyeon_s3",
+          "baekriyeon_s6",
+          "baekriyeon_s7",
+          "baekriyeon_s4"
+        ],
+        "repBranches": [
+          "AB",
+          "A",
+          "B",
+          "A"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_soft_star",
+            "name": "붉은 별",
+            "grade": 8
+          }
+        ],
+        "bestPairId": "wb_baekriyeon_historie_895394e0",
+        "aspectRank": 4
+      }
+    },
+    {
+      "id": "ami",
+      "name": "아미",
+      "role": "dps",
+      "roleText": "이능 / 근거리 / 공격 (물리)",
+      "aspectId": "psionic",
+      "aspectName": "이능",
+      "rift": {
+        "rank": 31,
+        "tier": "C",
+        "voxelScore": 41.18,
+        "top100Count": 0,
+        "top100RatePct": 0,
+        "top100Rank": 26,
+        "dps": {
+          "value": 8961184.71,
+          "rank": 20,
+          "tier": "B",
+          "validFormations": 4644,
+          "adoptedRows": 19319,
+          "triedRows": 77248
+        },
+        "sustain": {
+          "value": 99.24,
+          "rank": 26,
+          "tier": "C",
+          "validFormations": 4644,
+          "adoptedRows": 19312,
+          "triedRows": 77248
+        },
+        "amp": {
+          "value": -5.22,
+          "rank": 29,
+          "tier": "C",
+          "settingName": "광룡화 · 멈추지 않는 팽이",
+          "memberBuildId": "993609e766b389403aa595f3",
+          "validPairs": 35800,
+          "validFormations": 4475,
+          "reason": null
+        },
+        "partyScore": {
+          "clearRatePct": 0.06,
+          "avgClearTimeSec": 286.62,
+          "avgPartyDps": 27521112.06,
+          "validFormations": 4644
+        },
+        "repBuildId": "993609e766b389403aa595f3",
+        "repSkills": [
+          "ami_s3",
+          "ami_s5",
+          "ami_s7",
+          "ami_s4"
+        ],
+        "repBranches": [
+          "B",
+          "0",
+          "0",
+          "A"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_knuckle_step",
+            "name": "멈추지 않는 팽이",
+            "grade": 8
+          }
+        ]
+      },
+      "worldBoss": {
+        "role": "dps",
+        "rank": 16,
+        "tier": "B",
+        "voxelScore": 47.99,
+        "metricValue": 2425803.65,
+        "metricUnit": "dps",
+        "bestSoloDps": 2425803.65,
+        "avgAmpPct": null,
+        "commonDealersCount": null,
+        "repBuildId": "e8866c5bb1b3a34476fda2f2",
+        "repSkills": [
+          "ami_s1",
+          "ami_s2",
+          "ami_s5",
+          "ami_s8"
+        ],
+        "repBranches": [
+          "A",
+          "A",
+          "0",
+          "0"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_knuckle_kick",
+            "name": "다음 출동",
+            "grade": 8
+          }
+        ],
+        "bestPairId": "wb_ami_historie_895394e0",
+        "aspectRank": 3
+      }
+    },
+    {
+      "id": "batty",
+      "name": "배티",
+      "role": "healer",
+      "roleText": "원거리 / 보조 (물리)",
+      "aspectId": "psionic",
+      "aspectName": "이능",
+      "rift": {
+        "rank": 32,
+        "tier": "C",
+        "voxelScore": 39.41,
+        "top100Count": 0,
+        "top100RatePct": 0,
+        "top100Rank": 26,
+        "dps": {
+          "value": 2791591.44,
+          "rank": 40,
+          "tier": "D",
+          "validFormations": 9139,
+          "adoptedRows": 37224,
+          "triedRows": 148848
+        },
+        "sustain": {
+          "value": 99.11,
+          "rank": 36,
+          "tier": "D",
+          "validFormations": 9139,
+          "adoptedRows": 37212,
+          "triedRows": 148848
+        },
+        "amp": {
+          "value": 22.23,
+          "rank": 3,
+          "tier": "S",
+          "settingName": "각성 · 리필 캔",
+          "memberBuildId": "6ce9f683f8859b85a3212fc9",
+          "validPairs": 67672,
+          "validFormations": 8459,
+          "reason": null
+        },
+        "partyScore": {
+          "clearRatePct": 0.01,
+          "avgClearTimeSec": 290.63,
+          "avgPartyDps": 27351025.59,
+          "validFormations": 9139
+        },
+        "repBuildId": "257a6cbb14997c4b283f0e5a",
+        "repSkills": [
+          "batty_s1",
+          "batty_s2",
+          "batty_s3",
+          "batty_s4"
+        ],
+        "repBranches": [
+          "0",
+          "A",
+          "B",
+          "A"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_spraygun_trouble",
+            "name": "말썽꾸러기",
+            "grade": 8
+          }
+        ]
+      },
+      "worldBoss": {
+        "role": "healer",
+        "rank": 8,
+        "tier": "D",
+        "voxelScore": 30.74,
+        "metricValue": 42.97,
+        "metricUnit": "totalContribPct",
+        "bestSoloDps": 539905.56,
+        "avgDuoSelfDps": 483218.95,
+        "avgAmpPct": 20.3,
+        "avgTotalContribPct": 42.97,
+        "commonDealersCount": 32,
+        "repBuildId": "a1b018cfa6dfee20106c4a84",
+        "soloRepBuildId": "7d9b647551acfe4dab4fc2c8",
+        "repSkills": [
+          "batty_s1",
+          "batty_s2",
+          "batty_s3",
+          "batty_s8"
+        ],
+        "repBranches": [
+          "0",
+          "A",
+          "B",
+          "0"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_spraygun_night",
+            "name": "끝나지 않는 밤",
+            "grade": 8
+          }
+        ],
+        "bestPairId": "wb_citrina_batty_a1b018cf",
+        "aspectRank": 2
+      }
+    },
+    {
+      "id": "lulu",
+      "name": "루루",
+      "role": "dps",
+      "roleText": "원거리 / 광역 딜러 (마법)",
+      "aspectId": "psionic",
+      "aspectName": "이능",
+      "rift": {
+        "rank": 33,
+        "tier": "C",
+        "voxelScore": 38.94,
+        "top100Count": 0,
+        "top100RatePct": 0,
+        "top100Rank": 26,
+        "dps": {
+          "value": 6911670.27,
+          "rank": 28,
+          "tier": "C",
+          "validFormations": 4445,
+          "adoptedRows": 18167,
+          "triedRows": 72400
+        },
+        "sustain": {
+          "value": 99.23,
+          "rank": 27,
+          "tier": "C",
+          "validFormations": 4445,
+          "adoptedRows": 18100,
+          "triedRows": 72400
+        },
+        "amp": {
+          "value": 4.37,
+          "rank": 10,
+          "tier": "A",
+          "settingName": "루루용mk-3 · 과열 회로",
+          "memberBuildId": "c15fc3d2f6ea305c3801bd31",
+          "validPairs": 30128,
+          "validFormations": 3766,
+          "reason": null
+        },
+        "partyScore": {
+          "clearRatePct": 0.01,
+          "avgClearTimeSec": 289.77,
+          "avgPartyDps": 27040229.31,
+          "validFormations": 4445
+        },
+        "repBuildId": "9bc0994b56e131ba3efc34a2",
+        "repSkills": [
+          "lulu_s1",
+          "lulu_s3",
+          "lulu_s6",
+          "lulu_s4"
+        ],
+        "repBranches": [
+          "AB",
+          "A",
+          "AB",
+          "AB"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_catalyst_slime",
+            "name": "끈끈한 원액",
+            "grade": 8
+          }
+        ]
+      },
+      "worldBoss": {
+        "role": "dps",
+        "rank": 28,
+        "tier": "D",
+        "voxelScore": 30.16,
+        "metricValue": 1524498.66,
+        "metricUnit": "dps",
+        "bestSoloDps": 1524498.66,
+        "avgAmpPct": null,
+        "commonDealersCount": null,
+        "repBuildId": "a3f87e5669b9ecba709b760e",
+        "repSkills": [
+          "lulu_s1",
+          "lulu_s2",
+          "lulu_s6",
+          "lulu_s8"
+        ],
+        "repBranches": [
+          "AB",
+          "B",
+          "AB",
+          "AB"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_catalyst_perch",
+            "name": "눌러앉은 용",
+            "grade": 8
+          }
+        ],
+        "bestPairId": "wb_lulu_historie_895394e0",
+        "aspectRank": 6
+      }
+    },
+    {
+      "id": "yuyerang",
+      "name": "유예랑",
+      "role": "dps",
+      "roleText": "이능 / 근거리 / 공격 (물리)",
+      "aspectId": "psionic",
+      "aspectName": "이능",
+      "rift": {
+        "rank": 34,
+        "tier": "D",
+        "voxelScore": 38.61,
+        "top100Count": 0,
+        "top100RatePct": 0,
+        "top100Rank": 26,
+        "dps": {
+          "value": 7840941.62,
+          "rank": 24,
+          "tier": "B",
+          "validFormations": 4445,
+          "adoptedRows": 18262,
+          "triedRows": 72896
+        },
+        "sustain": {
+          "value": 99.12,
+          "rank": 35,
+          "tier": "D",
+          "validFormations": 4445,
+          "adoptedRows": 18224,
+          "triedRows": 72896
+        },
+        "amp": {
+          "value": -5.7,
+          "rank": 30,
+          "tier": "C",
+          "settingName": "검무: 월하(月下) · 떨어져 나간 초승달",
+          "memberBuildId": "f74c753e4a635d2d3edd5752",
+          "validPairs": 35560,
+          "validFormations": 4445,
+          "reason": null
+        },
+        "partyScore": {
+          "clearRatePct": 0.03,
+          "avgClearTimeSec": 286.04,
+          "avgPartyDps": 26777511.93,
+          "validFormations": 4445
+        },
+        "repBuildId": "0c89ba5659ab5a898173ab38",
+        "repSkills": [
+          "yuyerang_s3",
+          "yuyerang_s5",
+          "yuyerang_s7",
+          "yuyerang_s4"
+        ],
+        "repBranches": [
+          "B",
+          "B",
+          "0",
+          "A"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_longsword_wave",
+            "name": "갈라지는 반달",
+            "grade": 8
+          }
+        ]
+      },
+      "worldBoss": {
+        "role": "dps",
+        "rank": 3,
+        "tier": "S",
+        "voxelScore": 72.35,
+        "metricValue": 3657181.81,
+        "metricUnit": "dps",
+        "bestSoloDps": 3657181.81,
+        "avgAmpPct": null,
+        "commonDealersCount": null,
+        "repBuildId": "a5b84017187b908d1762b10c",
+        "repSkills": [
+          "yuyerang_s3",
+          "yuyerang_s5",
+          "yuyerang_s7",
+          "yuyerang_s4"
+        ],
+        "repBranches": [
+          "B",
+          "B",
+          "0",
+          "A"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_longsword_flash",
+            "name": "되돌아 긋는 일섬",
+            "grade": 8
+          }
+        ],
+        "bestPairId": "wb_yuyerang_rozelin_ce4ae0a0",
+        "aspectRank": 1
+      }
+    },
+    {
+      "id": "yuri",
+      "name": "천유리",
+      "role": "dps",
+      "roleText": "근거리 / 암살자 (물리)",
+      "aspectId": "strife",
+      "aspectName": "투쟁",
+      "rift": {
+        "rank": 35,
+        "tier": "D",
+        "voxelScore": 38.35,
+        "top100Count": 0,
+        "top100RatePct": 0,
+        "top100Rank": 26,
+        "dps": {
+          "value": 7726952.12,
+          "rank": 25,
+          "tier": "B",
+          "validFormations": 4445,
+          "adoptedRows": 18215,
+          "triedRows": 72800
+        },
+        "sustain": {
+          "value": 99.1,
+          "rank": 37,
+          "tier": "D",
+          "validFormations": 4445,
+          "adoptedRows": 18200,
+          "triedRows": 72800
+        },
+        "amp": {
+          "value": -2.1,
+          "rank": 22,
+          "tier": "B",
+          "settingName": "일섬 · 낙화 · 그림자 발톱",
+          "memberBuildId": "6dcb62ca73b602f3ec26e50f",
+          "validPairs": 17040,
+          "validFormations": 2130,
+          "reason": null
+        },
+        "partyScore": {
+          "clearRatePct": 0.04,
+          "avgClearTimeSec": 286.27,
+          "avgPartyDps": 27430845.19,
+          "validFormations": 4445
+        },
+        "repBuildId": "fc82282d4a2923024dc143fc",
+        "repSkills": [
+          "yuri_s1",
+          "yuri_s2",
+          "yuri_s3",
+          "yuri_s4"
+        ],
+        "repBranches": [
+          "B",
+          "0",
+          "B",
+          "A"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_dagger_fall",
+            "name": "낙화유수",
+            "grade": 8
+          }
+        ]
+      },
+      "worldBoss": {
+        "role": "dps",
+        "rank": 30,
+        "tier": "D",
+        "voxelScore": 21.56,
+        "metricValue": 1089713.29,
+        "metricUnit": "dps",
+        "bestSoloDps": 1089713.29,
+        "avgAmpPct": null,
+        "commonDealersCount": null,
+        "repBuildId": "a4845b4f1caa0d745ffb8d7c",
+        "repSkills": [
+          "yuri_s1",
+          "yuri_s5",
+          "yuri_s6",
+          "yuri_s4"
+        ],
+        "repBranches": [
+          "B",
+          "B",
+          "0",
+          "A"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_dagger_wound",
+            "name": "덧나는 상처",
+            "grade": 8
+          }
+        ],
+        "bestPairId": "wb_yuri_historie_895394e0",
+        "aspectRank": 6
+      }
+    },
+    {
+      "id": "edes",
+      "name": "에데스",
+      "role": "dps",
+      "roleText": "원거리 / 화력 딜러 (물리)",
+      "aspectId": "strife",
+      "aspectName": "투쟁",
+      "rift": {
+        "rank": 36,
+        "tier": "D",
+        "voxelScore": 37.96,
+        "top100Count": 0,
+        "top100RatePct": 0,
+        "top100Rank": 26,
+        "dps": {
+          "value": 6873332.62,
+          "rank": 31,
+          "tier": "C",
+          "validFormations": 4644,
+          "adoptedRows": 19151,
+          "triedRows": 76512
+        },
+        "sustain": {
+          "value": 99.17,
+          "rank": 33,
+          "tier": "C",
+          "validFormations": 4644,
+          "adoptedRows": 19128,
+          "triedRows": 76512
+        },
+        "amp": {
+          "value": 2.78,
+          "rank": 13,
+          "tier": "A",
+          "settingName": "새틀라이트 · 연속 장전",
+          "memberBuildId": "315c68bd4618d49f098cbb0c",
+          "validPairs": 35584,
+          "validFormations": 4448,
+          "reason": null
+        },
+        "partyScore": {
+          "clearRatePct": 0.03,
+          "avgClearTimeSec": 289.79,
+          "avgPartyDps": 27382847.49,
+          "validFormations": 4644
+        },
+        "repBuildId": "65be71ac04bddba1a35855ce",
+        "repSkills": [
+          "edes_s2",
+          "edes_s3",
+          "edes_s6",
+          "edes_s4"
+        ],
+        "repBranches": [
+          "AB",
+          "B",
+          "0",
+          "A"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_railcannon_orbit",
+            "name": "궤도 보정",
+            "grade": 8
+          }
+        ]
+      },
+      "worldBoss": {
+        "role": "dps",
+        "rank": 32,
+        "tier": "D",
+        "voxelScore": 20.36,
+        "metricValue": 1029231.72,
+        "metricUnit": "dps",
+        "bestSoloDps": 1029231.72,
+        "avgAmpPct": null,
+        "commonDealersCount": null,
+        "repBuildId": "ff42b9e678906491584b213c",
+        "repSkills": [
+          "edes_s2",
+          "edes_s3",
+          "edes_s7",
+          "edes_s4"
+        ],
+        "repBranches": [
+          "AB",
+          "B",
+          "AB",
+          "A"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_railcannon_selfdestruct",
+            "name": "초점 강화",
+            "grade": 8
+          }
+        ],
+        "bestPairId": "wb_edes_historie_895394e0",
+        "aspectRank": 7
+      }
+    },
+    {
+      "id": "chloe",
+      "name": "클로에",
+      "role": "dps",
+      "roleText": "원거리 / 지속 딜러 (물리)",
+      "aspectId": "nature",
+      "aspectName": "자연",
+      "rift": {
+        "rank": 37,
+        "tier": "D",
+        "voxelScore": 37.69,
+        "top100Count": 0,
+        "top100RatePct": 0,
+        "top100Rank": 26,
+        "dps": {
+          "value": 6834400.11,
+          "rank": 32,
+          "tier": "C",
+          "validFormations": 4644,
+          "adoptedRows": 18954,
+          "triedRows": 75744
+        },
+        "sustain": {
+          "value": 99.48,
+          "rank": 14,
+          "tier": "A",
+          "validFormations": 4644,
+          "adoptedRows": 18936,
+          "triedRows": 75744
+        },
+        "amp": {
+          "value": 2.34,
+          "rank": 15,
+          "tier": "B",
+          "settingName": "폭풍의 화살 · 메아리 화살",
+          "memberBuildId": "5242e63f540f773d30c8aebe",
+          "validPairs": 4224,
+          "validFormations": 528,
+          "reason": null
+        },
+        "partyScore": {
+          "clearRatePct": 0.01,
+          "avgClearTimeSec": 285.68,
+          "avgPartyDps": 27088651.38,
+          "validFormations": 4644
+        },
+        "repBuildId": "a8962677ae2fd99f1763101a",
+        "repSkills": [
+          "chloe_s2",
+          "chloe_s5",
+          "chloe_s7",
+          "chloe_s8"
+        ],
+        "repBranches": [
+          "B",
+          "A",
+          "0",
+          "0"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_bow_trio",
+            "name": "정령의 삼중주",
+            "grade": 8
+          }
+        ]
+      },
+      "worldBoss": {
+        "role": "dps",
+        "rank": 29,
+        "tier": "D",
+        "voxelScore": 26.27,
+        "metricValue": 1327669.46,
+        "metricUnit": "dps",
+        "bestSoloDps": 1327669.46,
+        "avgAmpPct": null,
+        "commonDealersCount": null,
+        "repBuildId": "884e3ef97795fb21b97740f2",
+        "repSkills": [
+          "chloe_s1",
+          "chloe_s2",
+          "chloe_s3",
+          "chloe_s8"
+        ],
+        "repBranches": [
+          "AB",
+          "B",
+          "A",
+          "0"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_bow_return",
+            "name": "메아리 화살",
+            "grade": 8
+          }
+        ],
+        "bestPairId": "wb_chloe_historie_895394e0",
+        "aspectRank": 6
+      }
+    },
+    {
+      "id": "sia",
+      "name": "시아",
+      "role": "dps",
+      "roleText": "이능 / 원거리 / 공격 (마법)",
+      "aspectId": "psionic",
+      "aspectName": "이능",
+      "rift": {
+        "rank": 38,
+        "tier": "D",
+        "voxelScore": 36.76,
+        "top100Count": 0,
+        "top100RatePct": 0,
+        "top100Rank": 26,
+        "dps": {
+          "value": 6874209.87,
+          "rank": 30,
+          "tier": "C",
+          "validFormations": 4644,
+          "adoptedRows": 18918,
+          "triedRows": 75616
+        },
+        "sustain": {
+          "value": 99.12,
+          "rank": 34,
+          "tier": "D",
+          "validFormations": 4644,
+          "adoptedRows": 18904,
+          "triedRows": 75616
+        },
+        "amp": {
+          "value": 0.61,
+          "rank": 19,
+          "tier": "B",
+          "settingName": "마총 오베론 · 값싼 거울",
+          "memberBuildId": "92665a7facbaf8e6c590aae5",
+          "validPairs": 36184,
+          "validFormations": 4523,
+          "reason": null
+        },
+        "partyScore": {
+          "clearRatePct": 0.01,
+          "avgClearTimeSec": 289.22,
+          "avgPartyDps": 26928266.81,
+          "validFormations": 4644
+        },
+        "repBuildId": "fdf8d7183a2a0be1e96b4431",
+        "repSkills": [
+          "sia_s2",
+          "sia_s5",
+          "sia_s7",
+          "sia_s8"
+        ],
+        "repBranches": [
+          "AB",
+          "A",
+          "B",
+          "AB"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_sniper_nullify",
+            "name": "끝나지 않는 영멸",
+            "grade": 8
+          }
+        ]
+      },
+      "worldBoss": {
+        "role": "dps",
+        "rank": 14,
+        "tier": "B",
+        "voxelScore": 48.8,
+        "metricValue": 2466809.65,
+        "metricUnit": "dps",
+        "bestSoloDps": 2466809.65,
+        "avgAmpPct": null,
+        "commonDealersCount": null,
+        "repBuildId": "9990e6ccbec5af01bcc8e434",
+        "repSkills": [
+          "sia_s2",
+          "sia_s5",
+          "sia_s6",
+          "sia_s4"
+        ],
+        "repBranches": [
+          "AB",
+          "A",
+          "B",
+          "AB"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_sniper_oberon",
+            "name": "오베론의 눈",
+            "grade": 8
+          }
+        ],
+        "bestPairId": "wb_sia_historie_895394e0",
+        "aspectRank": 2
+      }
+    },
+    {
+      "id": "ruri",
+      "name": "천루리",
+      "role": "dps",
+      "roleText": "원거리 / 광역 딜러 (마법)",
+      "aspectId": "psionic",
+      "aspectName": "이능",
+      "rift": {
+        "rank": 39,
+        "tier": "D",
+        "voxelScore": 35.83,
+        "top100Count": 0,
+        "top100RatePct": 0,
+        "top100Rank": 26,
+        "dps": {
+          "value": 6507516.22,
+          "rank": 33,
+          "tier": "C",
+          "validFormations": 4644,
+          "adoptedRows": 19054,
+          "triedRows": 75584
+        },
+        "sustain": {
+          "value": 99.22,
+          "rank": 28,
+          "tier": "C",
+          "validFormations": 4644,
+          "adoptedRows": 18896,
+          "triedRows": 75584
+        },
+        "amp": {
+          "value": 0.4,
+          "rank": 20,
+          "tier": "B",
+          "settingName": "소멸의 빛 · 달아오르는 수정",
+          "memberBuildId": "54ceaf5faa75e6a6c59b7284",
+          "validPairs": 2144,
+          "validFormations": 268,
+          "reason": null
+        },
+        "partyScore": {
+          "clearRatePct": 0.01,
+          "avgClearTimeSec": 290.66,
+          "avgPartyDps": 26922073.82,
+          "validFormations": 4644
+        },
+        "repBuildId": "b0a2447a4ef8618f242273c5",
+        "repSkills": [
+          "ruri_s1",
+          "ruri_s3",
+          "ruri_s5",
+          "ruri_s8"
+        ],
+        "repBranches": [
+          "AB",
+          "0",
+          "A",
+          "A"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_orb_charge",
+            "name": "달아오르는 수정",
+            "grade": 8
+          }
+        ]
+      },
+      "worldBoss": {
+        "role": "dps",
+        "rank": 27,
+        "tier": "D",
+        "voxelScore": 32.16,
+        "metricValue": 1625372.27,
+        "metricUnit": "dps",
+        "bestSoloDps": 1625372.27,
+        "avgAmpPct": null,
+        "commonDealersCount": null,
+        "repBuildId": "df97d8ee7917f83508f4a7df",
+        "repSkills": [
+          "ruri_s1",
+          "ruri_s5",
+          "ruri_s6",
+          "ruri_s8"
+        ],
+        "repBranches": [
+          "AB",
+          "A",
+          "B",
+          "A"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_orb_echo",
+            "name": "별의 잔향",
+            "grade": 8
+          }
+        ],
+        "bestPairId": "wb_ruri_rozelin_ce4ae0a0",
+        "aspectRank": 5
+      }
+    },
+    {
+      "id": "goeunha",
+      "name": "고은하",
+      "role": "dps",
+      "roleText": "투쟁 / 근거리 / 공격 (물리)",
+      "aspectId": "strife",
+      "aspectName": "투쟁",
+      "rift": {
+        "rank": 40,
+        "tier": "D",
+        "voxelScore": 34.78,
+        "top100Count": 0,
+        "top100RatePct": 0,
+        "top100Rank": 26,
+        "dps": {
+          "value": 6155883.47,
+          "rank": 36,
+          "tier": "D",
+          "validFormations": 4445,
+          "adoptedRows": 18360,
+          "triedRows": 73440
+        },
+        "sustain": {
+          "value": 99.08,
+          "rank": 38,
+          "tier": "D",
+          "validFormations": 4445,
+          "adoptedRows": 18360,
+          "triedRows": 73440
+        },
+        "amp": {
+          "value": -3.9,
+          "rank": 26,
+          "tier": "C",
+          "settingName": "살웅권·웅두분쇄 · 카운터 타이밍",
+          "memberBuildId": "8697913e8135f204383ca0d1",
+          "validPairs": 34408,
+          "validFormations": 4301,
+          "reason": null
+        },
+        "partyScore": {
+          "clearRatePct": 0.04,
+          "avgClearTimeSec": 286.23,
+          "avgPartyDps": 26221956.25,
+          "validFormations": 4445
+        },
+        "repBuildId": "90803f8968674ee2faee2e49",
+        "repSkills": [
+          "goeunha_s1",
+          "goeunha_s2",
+          "goeunha_s3",
+          "goeunha_s4"
+        ],
+        "repBranches": [
+          "A",
+          "A",
+          "0",
+          "A"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_handwrap_shin",
+            "name": "단련된 정강이",
+            "grade": 8
+          }
+        ]
+      },
+      "worldBoss": {
+        "role": "dps",
+        "rank": 21,
+        "tier": "C",
+        "voxelScore": 40.6,
+        "metricValue": 2052130.78,
+        "metricUnit": "dps",
+        "bestSoloDps": 2052130.78,
+        "avgAmpPct": null,
+        "commonDealersCount": null,
+        "repBuildId": "2b6f83ebcf3e8d5363765066",
+        "repSkills": [
+          "goeunha_s1",
+          "goeunha_s5",
+          "goeunha_s6",
+          "goeunha_s4"
+        ],
+        "repBranches": [
+          "A",
+          "A",
+          "B",
+          "0"
+        ],
+        "repEngravings": [
+          {
+            "slot": "body",
+            "id": "u_handwrap_counter",
+            "name": "카운터 타이밍",
+            "grade": 8
+          }
+        ],
+        "bestPairId": "wb_goeunha_historie_895394e0",
+        "aspectRank": 4
+      }
+    }
+  ]
+}

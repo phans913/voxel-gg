@@ -1,0 +1,107 @@
+{
+  "gameVersion": "1.11.1",
+  "release": "101",
+  "patchSha256": "bb6222d09be807e88487b2c4f0301e8e3a41a563976ebe34e52e7ab0cc21982c",
+  "heroId": "alice",
+  "level": 99,
+  "content": "worldBoss",
+  "bossId": "wb_vargon",
+  "step": 0,
+  "maxLineSlot": "weapon",
+  "maxLineEnhancement": 0,
+  "maxLineIndex": 0,
+  "swap": {
+    "slot": "weapon",
+    "equipped": {
+      "weapon": {
+        "baseId": "common_mag",
+        "grade": 6,
+        "itemLevel": 99,
+        "enhancement": 0,
+        "lines": [
+          {
+            "affixId": "mag_flat",
+            "amount": 545,
+            "amountKind": "roll"
+          },
+          {
+            "affixId": "mag_pct",
+            "amount": 25,
+            "amountKind": "roll"
+          },
+          {
+            "affixId": "crit_chance",
+            "amount": 12,
+            "amountKind": "roll"
+          },
+          {
+            "affixId": "boss_dmg",
+            "amount": 20,
+            "amountKind": "roll"
+          }
+        ],
+        "setId": null,
+        "uniqueId": "u_cw_giant",
+        "engravings": [],
+        "seals": []
+      },
+      "helmet": null,
+      "armor": null,
+      "gloves": null,
+      "boots": null,
+      "accessory": null
+    },
+    "candidate": {
+      "baseId": "moonstaff",
+      "grade": 6,
+      "itemLevel": 99,
+      "enhancement": 0,
+      "lines": [
+        {
+          "affixId": "mag_flat",
+          "amount": 545,
+          "amountKind": "roll"
+        },
+        {
+          "affixId": "mag_pct",
+          "amount": 25,
+          "amountKind": "roll"
+        },
+        {
+          "affixId": "crit_chance",
+          "amount": 12,
+          "amountKind": "roll"
+        },
+        {
+          "affixId": "boss_dmg",
+          "amount": 20,
+          "amountKind": "roll"
+        }
+      ],
+      "setId": null,
+      "uniqueId": "u_moonstaff_comet",
+      "engravings": [
+        {
+          "id": "u_moonstaff_luna",
+          "grade": 7,
+          "awaken": 5,
+          "amplification": {
+            "affixId": "cdr",
+            "amount": 8,
+            "amountKind": "effective"
+          }
+        }
+      ],
+      "seals": []
+    },
+    "allocated": {
+      "strength": 0,
+      "intelligence": 10,
+      "agility": 0,
+      "vitality": 0,
+      "luck": 0,
+      "intuition": 0
+    },
+    "otherModifiers": []
+  }
+}

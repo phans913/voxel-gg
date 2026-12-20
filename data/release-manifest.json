@@ -1,0 +1,27 @@
+{
+  "schema": "voxelgg.release.v2",
+  "edition": "OBT 1.16.0 r111",
+  "engravingPolicy": "1-option-only",
+  "hasAlloutData": false,
+  "theme": "Orbital Telemetry (v2)",
+  "generatedAt": "2026-12-20T06:34:51.395Z",
+  "supportMin": 1,
+  "eligibleFormations": 54560,
+  "totalSimRuns": 1245605,
+  "v2Files": 1390,
+  "v14ArchiveFiles": 289,
+  "totalFiles": 1680,
+  "keyHashes": {
+    "index.html": "724eb1bfb54f3c9c379b47d6cda3237a3f64ea8fdb7eea9c1b12c384dbde97f0",
+    "party-rankings.html": "7a85d598eb1510e79663157383e05f3e207c76fac26df91a42b818bc36df2e09",
+    "conversion/index.html": "55401775b6e261577de75ea40948da36c4816825f2434a501d003bb3ee0fc94e",
+    "data/site-manifest.json": "ca82acb9ec806d8a38d13e6b75e211c2b4e61ef08970e4ab4b469ef179e4661b",
+    "data/catalog.json": "0e59bac88c70884f1288b5bb1ac9ab43cfc8a94487f44c5a33226d7a74b2eb5e",
+    "data/sim/manifest.json": "b443438d40702be4e4a9d4725a6be028cf85b0173faed5e57a2af105863da577",
+    "data/sim/heroes-summary.json": "8d5ca039dcc29c9d4959f4fb193f5b4f7dc5e5c9cb855599b56fe94b0b24d771",
+    "data/sim/parties-s1plus-index.json": "c1e28becae44703b7e21e642e6f7658cba4c57011211c034e81b20beedf5844f",
+    "data/sim/boss-rankings.json": "617eb8f98bc9b9b0db798db7ebec10e1034e938b8ef2aed930dd9a17db14040f",
+    "data/sim/golden-calibration.json": "93923212b944d855ca9a5692d621f07cbb8ffa755a776bd2052e8bf92a79d3d2",
+    "history/v14/index.html": "286ab14464426bd0ee0ebbe5490df922a0d8d7b8cfd06e7c1ee0ea9703730626"
+  }
+}
